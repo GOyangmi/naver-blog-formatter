@@ -11,6 +11,8 @@ npm run build
 npm test
 ```
 
+`robin-black-hole/` holds the finished Robin Black Hole pages (introduction in Korean and English, support, privacy policy, terms, box odds). They are generated in the game project, copied here unchanged and listed in `tools/robin-black-hole.mjs`. Do not edit them by hand. Clips are silent animated AVIF/WebP images because the CSP allows no video or scripts; visitors who prefer reduced motion get still pictures.
+
 Edit `tools/content.mjs`, `tools/build.mjs` and `assets/styles.css`. The root HTML, CNAME, robots and sitemap are generated. Open `index.html` locally for a preview.
 
 ## Deployment
@@ -29,6 +31,7 @@ The old blog is preserved in Git history. The operator also has a byte-verified 
 
 - Byeongyeokfit: pre-release military-life organizer. Screenshots are the project's September 28, 2026 QA/demo images, not live personal information.
 - Freeze Tag: Penguins vs Seals: pre-release multiplayer game. Actual gameplay image from `https://superjumpchallenger.com/img/shot-1.webp`, accessed October 8, 2026.
+- 의적 블랙홀 (Robin Black Hole): pre-release pixel-art idle RPG. Artwork is the game's own; clips are actual gameplay recorded on December 23, 2026.
 - Product dates, store availability, subscriptions, unverified statistics and unnamed projects are deliberately omitted.
 - Existing company artwork has not yet been located. The site uses the company name as text; no replacement logo is presented as official artwork.
 - Privacy statement reference: GitHub Pages documentation, https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection.

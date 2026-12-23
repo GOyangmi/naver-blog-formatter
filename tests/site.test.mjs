@@ -7,6 +7,7 @@ import { createHash } from 'node:crypto';
 import { content, domain, email, publicName } from '../tools/content.mjs';
 import { contentPolicy, responseHeaders } from '../tools/security.mjs';
 import { listFiles, preparePublish, publicFiles } from '../tools/publish.mjs';
+import { robinFiles, robinPages } from '../tools/robin-black-hole.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const pages = ['index.html', 'en.html', 'privacy.html', 'privacy-en.html', '404.html'];
@@ -20,7 +21,9 @@ test('both languages identify real products and pre-release status', async () =>
     assert.match(html, /Penguins vs Seals/);
     assert.match(html, /href="https:\/\/byeongyeokfit.com\/"/);
     assert.match(html, /href="https:\/\/superjumpchallenger.com\/"/);
-    assert.equal((html.match(/class="status"/g) ?? []).length, 2);
+    assert.equal((html.match(/class="status"/g) ?? []).length, 3);
+    assert.match(html, /의적 블랙홀/);
+    assert.ok(html.includes(`href="./robin-black-hole/${name}"`));
     assert.match(html, name === 'index.html' ? /출시 준비 중/ : /Preparing for release/);
     assert.doesNotMatch(html, /Plus|스테이지|HD.?2D|App Store|Google Play|다운로드|download now/i);
   }
@@ -67,7 +70,7 @@ test('domain metadata and sitemap match Pages CNAME', async () => {
     assert.match(html, /hreflang="ko"/);
   }
   const sitemap = await read('sitemap.xml');
-  assert.equal((sitemap.match(/<loc>/g) ?? []).length, 4);
+  assert.equal((sitemap.match(/<loc>/g) ?? []).length, 4 + robinPages.length);
   assert.ok((await read('robots.txt')).includes(`https://${domain}/sitemap.xml`));
   assert.match(await read('404.html'), /name="robots" content="noindex"/);
 });
@@ -190,4 +193,36 @@ test('publish refuses unknown output files and symlinks', async () => {
 test('every page busts stale blog CSS caches with a content hash', async () => {
   const hash = createHash('sha256').update(await readFile(resolve(root, 'assets/styles.css'))).digest('hex').slice(0, 16);
   for (const page of pages) assert.ok((await read(page)).includes(`assets/styles.css?v=${hash}`));
+});
+
+test('the Robin Black Hole pages are self-contained, script-free and fully listed', async () => {
+  const folder = resolve(root, 'robin-black-hole');
+  assert.deepEqual((await listFiles(folder)).map((file) => `robin-black-hole/${file}`), [...robinFiles].sort());
+  const used = new Set();
+  const css = await readFile(resolve(folder, 'style.css'), 'utf8');
+  for (const [, file] of css.matchAll(/url\(([^)]+)\)/g)) used.add(file);
+  for (const file of robinFiles.filter((name) => name.endsWith('.html'))) {
+    const html = await read(file);
+    assert.ok(html.includes(`<meta http-equiv="Content-Security-Policy" content="${contentPolicy}">`), file);
+    assert.doesNotMatch(html, /<script|<style|\sstyle=|\son\w+\s*=|<iframe|<form|<input|<video|javascript:|<base\b/i, file);
+    if (/(?:index|en)\.html$/.test(file)) assert.doesNotMatch(html, /App Store|Google Play|다운로드|download now/i, file);
+    assert.equal((html.match(/<h1\b/g) ?? []).length, 1, file);
+    assert.match(html, /201-22-70135/);
+    for (const [, value] of html.matchAll(/(?:href|src|srcset)="([^"]+)"/g)) {
+      if (/^(?:https:|mailto:)/.test(value)) continue;
+      const [pathname, fragment] = value.split('#');
+      const target = pathname ? resolve(folder, pathname.split('?')[0]) : resolve(root, file);
+      assert.ok(target.startsWith(root) && (await stat(target)).isFile(), `${file}: ${value}`);
+      if (fragment) assert.ok((await readFile(target, 'utf8')).includes(`id="${fragment}"`), `${file}: ${value}`);
+      if (pathname.startsWith('./media/')) used.add(pathname.slice(2));
+    }
+    for (const [, name] of html.matchAll(/content="https:\/\/subpathlabo\.com\/robin-black-hole\/(media\/[^"]+)"/g)) used.add(name);
+    for (const image of html.matchAll(/<img\b[^>]+>/g)) {
+      assert.match(image[0], /alt="[^"]*"/);
+      assert.match(image[0], /width="\d+"/);
+      assert.match(image[0], /height="\d+"/);
+    }
+  }
+  const unused = robinFiles.map((file) => file.replace('robin-black-hole/', '')).filter((file) => file.startsWith('media/') && !used.has(file));
+  assert.deepEqual(unused, []);
 });

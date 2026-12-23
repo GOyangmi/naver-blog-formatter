@@ -1,5 +1,6 @@
 import { copyFile, lstat, mkdir, readdir } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
+import { robinFiles } from './robin-black-hole.mjs';
 
 export const publicFiles = [
   '.nojekyll', 'CNAME', 'index.html', 'en.html', 'privacy.html', 'privacy-en.html',
@@ -7,6 +8,7 @@ export const publicFiles = [
   'assets/products/byeongyeokfit-home.png',
   'assets/products/byeongyeokfit-calendar.png',
   'assets/products/freeze-tag-gameplay.webp',
+  ...robinFiles,
 ];
 
 export async function listFiles(root, relative = '') {

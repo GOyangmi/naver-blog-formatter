@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { content, domain, email } from './content.mjs';
 import { contentPolicy } from './security.mjs';
 import { preparePublish } from './publish.mjs';
+import { robinPages } from './robin-black-hole.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const styleVersion = createHash('sha256').update(await readFile(`${root}assets/styles.css`)).digest('hex').slice(0, 16);
@@ -106,6 +107,12 @@ function home(lang) {
           </figure>
           ${projectText(t.game, t, 'https://superjumpchallenger.com/').replace('<h3>', '<h3 id="game-title">')}
         </article>
+        <article class="project wide" aria-labelledby="robin-title">
+          <figure>
+            <a class="robin-art" href="./robin-black-hole/${paths[lang]}"><img src="./robin-black-hole/media/share-${lang}.jpg" width="1200" height="630" alt="${t.robin.alt}"></a>
+          </figure>
+          ${projectText(t.robin, t, `./robin-black-hole/${paths[lang]}`).replace('<h3>', '<h3 id="robin-title">')}
+        </article>
       </div>
     </section>
     <section id="about" class="about info-row" aria-labelledby="about-title">
@@ -141,7 +148,7 @@ for (const lang of ['ko', 'en']) {
 await writeFile(`${root}404.html`, shell('ko', `<main id="main" class="wrap document"><p class="eyebrow">404</p><h1>${content.ko.notFound}</h1><p>${content.ko.notFoundBody}</p><a class="text-link" href="/">${content.ko.back}</a><p lang="en">${content.en.notFoundBody}</p></main>`, { missing: true }));
 await writeFile(`${root}CNAME`, `${domain}\n`);
 await writeFile(`${root}robots.txt`, `# Search indexing and AI-assisted information retrieval are allowed.\n# Content use: ${origin}/privacy-en.html#content-use\nUser-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
-await writeFile(`${root}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'en.html', 'privacy.html', 'privacy-en.html'].map((path) => `  <url><loc>${origin}/${path}</loc></url>`).join('\n')}\n</urlset>\n`);
+await writeFile(`${root}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'en.html', 'privacy.html', 'privacy-en.html', ...robinPages].map((path) => `  <url><loc>${origin}/${path}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`Built 5 pages for ${origin}`);
 await preparePublish(root, `${root}docs`);
 console.log('Prepared allowlisted GitHub Pages /docs output');

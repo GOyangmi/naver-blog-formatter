@@ -5,7 +5,7 @@ export const publicName = 'jaesic';
 export const content = {
   ko: {
     title: 'Subpath Laboratory | 앱·게임 개발',
-    description: '서브패스 래버러토리는 앱과 게임을 만드는 1인 개발 스튜디오입니다. 병역핏과 Freeze Tag: Penguins vs Seals를 개발하고 있습니다.',
+    description: '서브패스 래버러토리는 앱과 게임을 만드는 1인 개발 스튜디오입니다. 병역핏, Freeze Tag: Penguins vs Seals, 의적 블랙홀을 개발하고 있습니다.',
     skip: '본문으로 건너뛰기', nav: ['프로젝트', '소개', '문의'],
     intro: '앱·게임 개발 스튜디오',
     projects: '만들고 있는 서비스', status: '출시 준비 중',
@@ -25,6 +25,13 @@ export const content = {
       features: ['펭귄은 황금 생선을 모으고, 물범은 펭귄을 추격', '스스로 얼어 위기를 피하고, 동료가 닿으면 해제', '배 미끄럼과 썰매 레이스'],
       link: 'Freeze Tag 사이트', caption: '개발 중인 게임의 실제 플레이 화면',
       alt: 'Freeze Tag의 눈 덮인 맵에서 물범이 펭귄을 추격하는 실제 플레이 화면'
+    },
+    robin: {
+      category: '도트 방치형 RPG', name: '의적 블랙홀', subtitle: 'Robin Black Hole',
+      description: '빛을 쓰면 세금을 내야 하는 도시. 낮에는 바닥을 쓸고, 밤에는 갓을 눌러쓰고 나가 빼앗긴 빛을 되찾아 옵니다.',
+      features: ['폐기장 청소부에서 임원까지 오르는 낮의 직장', '방송을 켜고 탑의 보스와 맞붙는 밤', '칸이 움직이는 만화 컷신'],
+      link: '의적 블랙홀 보기',
+      alt: '갓을 쓰고 꽃무늬 이불을 망토로 두른 블랙홀이 달동네 위를 나는 의적 블랙홀 대표 그림'
     },
     aboutTitle: '소개',
     about: `Subpath Laboratory는 ${publicName}이 운영하는 1인 앱·게임 개발 스튜디오입니다.`,
@@ -54,7 +61,7 @@ export const content = {
   },
   en: {
     title: 'Subpath Laboratory | Apps & Games',
-    description: 'Subpath Laboratory is a one-person studio developing Byeongyeokfit and Freeze Tag: Penguins vs Seals.',
+    description: 'Subpath Laboratory is a one-person studio developing Byeongyeokfit, Freeze Tag: Penguins vs Seals and Robin Black Hole.',
     skip: 'Skip to content', nav: ['Projects', 'About', 'Contact'],
     intro: 'App and game development',
     projects: 'Projects in development', status: 'Preparing for release',
@@ -73,6 +80,13 @@ export const content = {
       features: ['Penguins collect golden fish while seals give chase', 'Freeze to stay safe; a teammate can unfreeze you', 'Belly sliding and sled racing'],
       link: 'Visit Freeze Tag', caption: 'Actual gameplay from the game in development',
       alt: 'Actual Freeze Tag gameplay showing a seal chasing penguins through a snowy map'
+    },
+    robin: {
+      category: 'Pixel-art idle RPG', name: 'Robin Black Hole', subtitle: '의적 블랙홀',
+      description: 'In this city, you pay a tax to use light. By day he sweeps the floors. By night he puts on his hat and steals the light back.',
+      features: ['Day jobs, from dump janitor to executive', 'Nights spent fighting tower bosses on a live stream', 'Comic cutscenes with moving panels'],
+      link: 'See Robin Black Hole',
+      alt: 'Robin Black Hole key art: a black hole in a Korean horsehair hat and a floral blanket cape flying over the rooftops'
     },
     aboutTitle: 'About',
     about: `Subpath Laboratory is a one-person app and game studio run by ${publicName}.`,
