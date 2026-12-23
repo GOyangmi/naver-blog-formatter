@@ -4,7 +4,7 @@ import { robinFiles } from './robin-black-hole.mjs';
 
 export const publicFiles = [
   '.nojekyll', 'CNAME', 'index.html', 'en.html', 'privacy.html', 'privacy-en.html',
-  '404.html', 'robots.txt', 'sitemap.xml', 'assets/styles.css',
+  '404.html', 'app-ads.txt', 'robots.txt', 'sitemap.xml', 'assets/styles.css',
   'assets/products/byeongyeokfit-home.png',
   'assets/products/byeongyeokfit-calendar.png',
   'assets/products/freeze-tag-gameplay.webp',

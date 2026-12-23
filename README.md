@@ -11,7 +11,7 @@ npm run build
 npm test
 ```
 
-`robin-black-hole/` holds the finished Robin Black Hole pages (introduction in Korean and English, support, privacy policy, terms, box odds). They are generated in the game project, copied here unchanged and listed in `tools/robin-black-hole.mjs`. Do not edit them by hand. Clips are silent animated AVIF/WebP images because the CSP allows no video or scripts; visitors who prefer reduced motion get still pictures.
+`robin-black-hole/` holds the finished Robin Black Hole pages (introduction in Korean and English, support, privacy policy, terms, box odds). They are generated in the game project, copied here unchanged and listed in `tools/robin-black-hole.mjs`. Do not edit them by hand. `app-ads.txt` names the AdMob account that may sell ads in the game. Clips are silent animated AVIF/WebP images because the CSP allows no video or scripts; visitors who prefer reduced motion get still pictures.
 
 Edit `tools/content.mjs`, `tools/build.mjs` and `assets/styles.css`. The root HTML, CNAME, robots and sitemap are generated. Open `index.html` locally for a preview.
 
