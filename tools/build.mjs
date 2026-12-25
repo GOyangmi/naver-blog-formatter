@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { content, domain, email, links } from './content.mjs';
+import { content, domain, email, indexNowKey, links } from './content.mjs';
 import { contentPolicy } from './security.mjs';
 import { preparePublish } from './publish.mjs';
 import { bloomIntro, introPaths, words } from './bloom-intro.mjs';
@@ -141,6 +141,7 @@ for (const lang of ['ko', 'en']) {
 }
 for (const id of Object.keys(words)) await writeFile(`${root}bloom-or-gloom/${introPaths[id]}`, bloomIntro(id, { domain, email, stores: links.bloom.stores }));
 await writeFile(`${root}404.html`, shell('ko', `<main id="main" class="wrap document"><p class="eyebrow">404</p><h1>${content.ko.notFound}</h1><p>${content.ko.notFoundBody}</p><a class="text-link" href="/">${content.ko.back}</a><p lang="en">${content.en.notFoundBody}</p></main>`, { missing: true }));
+await writeFile(`${root}${indexNowKey}.txt`, `${indexNowKey}\n`);
 await writeFile(`${root}CNAME`, `${domain}\n`);
 await writeFile(`${root}robots.txt`, `# Search indexing and AI-assisted information retrieval are allowed.\n# Content use: ${origin}/privacy-en.html#content-use\nUser-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
 await writeFile(`${root}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'en.html', 'privacy.html', 'privacy-en.html', ...robinPages, ...bloomIntroPages.map((path) => path.replace(/index\.html$/, '')), ...bloomPages].map((path) => `  <url><loc>${origin}/${path}</loc></url>`).join('\n')}\n</urlset>\n`);

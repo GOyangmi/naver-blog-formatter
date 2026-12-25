@@ -27,6 +27,8 @@ The script-free site uses a restrictive CSP meta tag. `tools/security.mjs` also 
 
 The old blog is preserved in Git history. The operator also has a byte-verified local backup outside the public website repository. Do not publish backups, credentials, business identity documents or home-address information.
 
+After a deployment that adds or changes pages, `node tools/indexnow.mjs` tells Bing, Naver, Yandex and the other IndexNow search engines about every address in the sitemap. Google does not take part: its way is the sitemap and URL inspection in Search Console.
+
 ## Content and assets
 
 Release status, store links and images were checked against the public store pages on December 25, 2026. When a product is released or renamed, change `tools/content.mjs` and the status test together.

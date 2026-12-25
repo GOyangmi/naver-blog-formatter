@@ -1,6 +1,8 @@
 export const domain = 'subpathlabo.com';
 export const email = 'jaesic@subpathlabo.com';
 export const publicName = 'jaesic';
+// IndexNow (Bing, Naver, Yandex and others): public by design, it only shows that who submits an address owns the site.
+export const indexNowKey = '2054f96f33002032c4a515270784d0ad';
 
 // Official pages only. The app is sold in the Korean App Store alone.
 // A link given per language opens the Korean store from the Korean page and the visitor's own store from the English page.

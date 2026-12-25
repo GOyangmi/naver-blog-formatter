@@ -1,11 +1,12 @@
 import { copyFile, lstat, mkdir, readdir } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
+import { indexNowKey } from './content.mjs';
 import { bloomFiles } from './bloom-or-gloom.mjs';
 import { robinFiles } from './robin-black-hole.mjs';
 
 export const publicFiles = [
   '.nojekyll', 'CNAME', 'index.html', 'en.html', 'privacy.html', 'privacy-en.html',
-  '404.html', 'app-ads.txt', 'robots.txt', 'sitemap.xml', 'assets/styles.css',
+  '404.html', 'app-ads.txt', 'robots.txt', 'sitemap.xml', `${indexNowKey}.txt`, 'assets/styles.css',
   'assets/products/byeongyeokfit-home.webp',
   'assets/products/byeongyeokfit-lessons.webp',
   'assets/products/byeongyeokfit-workout.webp',
