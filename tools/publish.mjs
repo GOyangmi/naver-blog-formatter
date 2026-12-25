@@ -6,7 +6,7 @@ import { robinFiles } from './robin-black-hole.mjs';
 
 export const publicFiles = [
   '.nojekyll', 'CNAME', 'index.html', 'en.html', 'privacy.html', 'privacy-en.html',
-  '404.html', 'app-ads.txt', 'favicon.ico', 'llms.txt', 'robots.txt', 'sitemap.xml', `${indexNowKey}.txt`, 'assets/icon.png', 'assets/share.jpg', 'assets/styles.css',
+  '404.html', 'app-ads.txt', 'BingSiteAuth.xml', 'favicon.ico', 'llms.txt', 'robots.txt', 'sitemap.xml', `${indexNowKey}.txt`, 'assets/icon.png', 'assets/share.jpg', 'assets/styles.css',
   'assets/products/byeongyeokfit-home.webp',
   'assets/products/byeongyeokfit-lessons.webp',
   'assets/products/byeongyeokfit-workout.webp',
