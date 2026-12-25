@@ -7,7 +7,8 @@ import { createHash } from 'node:crypto';
 import { content, domain, email, links, publicName } from '../tools/content.mjs';
 import { contentPolicy, responseHeaders } from '../tools/security.mjs';
 import { listFiles, preparePublish, publicFiles } from '../tools/publish.mjs';
-import { bloomFiles, bloomPages } from '../tools/bloom-or-gloom.mjs';
+import { bloomIntro, introPaths, words } from '../tools/bloom-intro.mjs';
+import { bloomFiles, bloomIntroPages, bloomPages } from '../tools/bloom-or-gloom.mjs';
 import { robinFiles, robinPages } from '../tools/robin-black-hole.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -21,10 +22,11 @@ test('both languages show each product with its release status and official stor
     assert.match(html, /의적 블랙홀/);
     assert.match(html, /PENGULP/);
     assert.doesNotMatch(html, /Freeze Tag|Penguins vs Seals|출시 준비 중|개발 중|Preparing for release|in development/);
-    assert.equal((html.match(/class="status"/g) ?? []).length, 3);
-    assert.equal((html.match(name === 'index.html' ? /class="status">출시</g : /class="status">Out now</g) ?? []).length, 2);
+    assert.equal((html.match(/class="status"/g) ?? []).length, 4);
+    assert.equal((html.match(name === 'index.html' ? /class="status">출시</g : /class="status">Out now</g) ?? []).length, links.bloom.stores.length ? 3 : 2);
     assert.match(html, name === 'index.html' ? /12월 30일 Steam 출시 예정/ : /Coming to Steam on December 30/);
     assert.ok(html.includes(`href="./robin-black-hole/${name}"`));
+    assert.ok(html.includes(`href="./bloom-or-gloom/${name}"`));
     for (const { site, stores } of Object.values(links)) {
       if (site) assert.ok(html.includes(`href="${site}"`), site);
       for (const [, url] of stores) assert.ok(html.includes(`href="${url[name === 'index.html' ? 'ko' : 'en'] ?? url}"`), name);
@@ -74,7 +76,7 @@ test('domain metadata and sitemap match Pages CNAME', async () => {
     assert.match(html, /hreflang="ko"/);
   }
   const sitemap = await read('sitemap.xml');
-  assert.equal((sitemap.match(/<loc>/g) ?? []).length, 4 + robinPages.length + bloomPages.length);
+  assert.equal((sitemap.match(/<loc>/g) ?? []).length, 4 + robinPages.length + bloomIntroPages.length + bloomPages.length);
   assert.ok((await read('robots.txt')).includes(`https://${domain}/sitemap.xml`));
   assert.match(await read('404.html'), /name="robots" content="noindex"/);
 });
@@ -247,5 +249,46 @@ test('the Bloom or Gloom pages are self-contained, script-free, filled in and fu
       assert.ok(target.startsWith(root) && (await stat(target)).isFile(), `${file}: ${value}`);
       if (fragment) assert.ok((await readFile(target, 'utf8')).includes(`id="${fragment}"`), `${file}: ${value}`);
     }
+  }
+});
+
+test('the Bloom or Gloom introduction stands in every language, linked both ways, with no part left out', async () => {
+  const folder = resolve(root, 'bloom-or-gloom'), base = `https://${domain}/bloom-or-gloom/`, sitemap = await read('sitemap.xml');
+  const address = (id) => base + (id === 'ko' ? '' : introPaths[id]), used = new Set(), shapes = new Set();
+  assert.equal(Object.keys(words).length, 32);
+  assert.equal(new Set(bloomIntroPages).size, 32);
+  for (const [id, { tag, rtl }] of Object.entries(words)) {
+    const file = `bloom-or-gloom/${introPaths[id]}`, html = await read(file);
+    assert.ok(html.includes(`<html lang="${tag}"${rtl ? ' dir="rtl"' : ''}>`), file);
+    assert.ok(html.includes(`<meta http-equiv="Content-Security-Policy" content="${contentPolicy}">`), file);
+    assert.doesNotMatch(html, /<script|<style|\sstyle=|\son\w+\s*=|<iframe|<form|<input|<video|javascript:|<base\b|undefined|\[\[|noindex/i, file);
+    assert.ok(html.includes(`rel="canonical" href="${address(id)}"`), file);
+    for (const other of Object.keys(words)) assert.ok(html.includes(`hreflang="${words[other].tag}" href="${address(other)}"`), `${file}: ${other}`);
+    assert.ok(html.includes(`hreflang="x-default" href="${address('en')}"`), file);
+    assert.ok(sitemap.includes(`<loc>${address(id)}</loc>`), file);
+    assert.equal((html.match(/<h1\b/g) ?? []).length, 1, file);
+    assert.equal((html.match(/<h2\b/g) ?? []).length, 7, file);
+    assert.match(html, /201-22-70135/, file);
+    shapes.add(html.replace(/ dir="\w+"| lang="[^"]*"| aria-current="page"|<small.*?<\/small>/g, '').replace(/="[^"]*"/g, '').replace(/>[^<]*/g, '>'));
+    for (const [, value] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+      if (/^(?:https:|mailto:)/.test(value)) continue;
+      const [pathname, fragment] = value.split('#'), target = pathname ? resolve(folder, pathname.split('?')[0]) : resolve(root, file);
+      assert.ok(target.startsWith(root) && (await stat(target)).isFile(), `${file}: ${value}`);
+      if (fragment) assert.ok((await readFile(target, 'utf8')).includes(`id="${fragment}"`), `${file}: ${value}`);
+      if (pathname.startsWith('./media/')) used.add(pathname.slice(2));
+    }
+    for (const image of html.matchAll(/<img\b[^>]+>/g)) assert.match(image[0], / width="\d+" height="\d+" alt="[^"]+"/, file);
+  }
+  assert.equal(shapes.size, 1);
+  for (const [, file] of (await read('index.html') + await read('en.html') + await read('bloom-or-gloom/index.html')).matchAll(/bloom-or-gloom\/(media\/[^"]+)"/g)) used.add(file);
+  assert.deepEqual(bloomFiles.map((file) => file.replace('bloom-or-gloom/', '')).filter((file) => file.startsWith('media/') && !used.has(file)), []);
+});
+
+test('the Bloom or Gloom pages turn into released ones with the store addresses alone', () => {
+  const play = 'https://play.google.com/store/apps/details?id=com.subpathlab.bloomorgloom';
+  for (const id of Object.keys(words)) {
+    const before = bloomIntro(id, { domain, email, stores: [] }), after = bloomIntro(id, { domain, email, stores: [['Google Play', play]] });
+    assert.ok(before.includes('class="soon"') && !before.includes('class="stores"'), id);
+    assert.ok(!after.includes('class="soon"') && after.includes(`<a href="${play}">Google Play</a>`), id);
   }
 });

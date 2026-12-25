@@ -1,0 +1,2244 @@
+{
+ "ko": {
+  "tag": "ko",
+  "name": "한국어",
+  "lead": "습관이 키우는 식물",
+  "short": "하루 한 번 습관을 기록하면 토분 속 식물이 그만큼 자라요.",
+  "about": "하루 한 번 습관을 기록하면 토분 속 식물이 그날의 돌봄을 받고 조금 달라져요. 무슨 식물인지는 키워 봐야 알아요.",
+  "plants": {
+   "dandelion": "민들레",
+   "rice": "벼",
+   "opuntia": "부채선인장",
+   "shiitake": "표고",
+   "sunflower": "해바라기"
+  },
+  "nth": {
+   "3": "3번째 기록",
+   "11": "11번째 기록",
+   "18": "18번째 기록",
+   "21": "21번째 기록"
+  },
+  "mode": {
+   "clear": "맑음",
+   "storm": "폭풍"
+  },
+  "caps": [
+   "하루 한 번, 기록하면 자라요",
+   "기록할 때마다 조금씩 달라져요",
+   "무엇인지는 키워 봐야 알아요",
+   "창밖의 하루가 함께 흘러요",
+   "맑음은 쉬엄쉬엄, 폭풍은 진지하게",
+   "키운 식물은 표본첩에 남아요",
+   "홈 화면에서 오늘 목표를 봐요"
+  ],
+  "grow": [
+   "기록할 때마다 보여요",
+   "기록 한 번에 식물이 조금씩 달라져요. 다음 단계까지 기다리지 않아도 돼요.",
+   "민들레, 해바라기, 벼, 부채선인장, 표고. 실물을 3D로 스캔해 그렸고, 돌보는 법도 종마다 달라요.",
+   "손가락으로 돌려 보고, 잎을 톡 치고, 민들레 홀씨를 날려 보세요."
+  ],
+  "seed": [
+   "씨앗 봉투 셋 중 하나를 고르면, 기록이 쌓이면서 정체가 드러나요. 코스가 길수록 드문 씨앗이 나올 수 있어요."
+  ],
+  "two": [
+   "두 가지 정원",
+   "맑음: 여러 날 놓쳐도 시들지 않고 잠들어 기다려요.",
+   "폭풍: 여러 날 놓치면 시들어요. 72시간 안에 돌보기 시작해 3번 연속 기록하면 되살아나요. 30일에 두 번까지요."
+  ],
+  "end": [
+   "코스는 7일부터 365일까지. 60% 이상 지키면 등급이 붙고, 키운 모습에 따라 특별한 이름도 얻어요.",
+   "키운 식물은 사진과 함께 표본첩에 남고, 그림 한 장으로 나눌 수 있어요."
+  ],
+  "calm": [
+   "마음 편하게",
+   "매일 알림은 하루 한 번, 식물이 기다리는 날에만. 폭풍 속 식물이 위태로울 때와 정체가 드러나기 전날에는 따로 알려요.",
+   "휴가를 쓰면 모든 화분의 시간이 멈춰요.",
+   "하늘은 지금 시각과 계절을 따라가요. 위치는 묻지 않아요.",
+   "32개 언어, 다섯 가지 글자 크기.",
+   "계정이 없어요. 기록과 일기는 이 기기에 남고, 백업 파일은 내가 가져요."
+  ],
+  "widget": "홈 화면 위젯에 날짜와 목표, 식물의 모습이 보여요.",
+  "free": [
+   "무료로 쓰는 앱이에요 (광고 있음)",
+   "처음 7일은 모두 열려 있어요. 그 뒤에도 화분 3개까지 무료로 계속 키워요.",
+   "저절로 나오는 전면 광고는 하루 한 번까지, 기록하는 동안에는 나오지 않아요. 다른 광고는 시든 식물을 살리거나 봉투를 다시 받으려고 고를 때만 나와요.",
+   "Bloom Pass(유료, 구독 또는 한 번 결제): 광고 없이, 화분은 마음껏, 시든 식물 살리기와 봉투 다시 받기도 바로.",
+   "구독은 해지할 때까지 자동으로 갱신되고, 스토어 계정에서 언제든 해지할 수 있어요. 처음 7일이 지나도 저절로 결제되지 않아요."
+  ],
+  "contact": "문의하기",
+  "privacy": "개인정보처리방침",
+  "terms": "이용약관"
+ },
+ "en": {
+  "tag": "en",
+  "name": "English",
+  "lead": "Habit Garden",
+  "short": "Record your habit once a day, and the plant in the clay pot grows with you.",
+  "about": "Record your habit once a day. The plant gets that day's care and changes a little every time. What it is, you find out by growing it.",
+  "plants": {
+   "dandelion": "Dandelion",
+   "rice": "Rice",
+   "opuntia": "Prickly Pear",
+   "shiitake": "Shiitake",
+   "sunflower": "Sunflower"
+  },
+  "nth": {
+   "3": "3rd record",
+   "11": "11th record",
+   "18": "18th record",
+   "21": "21st record"
+  },
+  "mode": {
+   "clear": "Clear",
+   "storm": "Storm"
+  },
+  "caps": [
+   "One record a day, and it grows",
+   "Every record changes it a little",
+   "Grow it to find out what it is",
+   "Its day passes along with yours",
+   "Clear for ease, Storm for resolve",
+   "What you grew stays with you",
+   "Today's goal on your home screen"
+  ],
+  "grow": [
+   "Every record shows",
+   "Each record changes the plant a little. There is no waiting for the next stage.",
+   "Dandelion, sunflower, rice, prickly pear and shiitake, drawn from 3D scans of real ones. Each is cared for in its own way.",
+   "Turn it with a finger, tap a leaf, send the dandelion's seeds flying."
+  ],
+  "seed": [
+   "Choose one of three seed envelopes. What it is shows as your records add up. Longer courses can hold rarer seeds."
+  ],
+  "two": [
+   "Two gardens",
+   "Clear: miss several days and the plant only falls asleep and waits for you.",
+   "Storm: miss several days and it withers. Start caring for it within 72 hours, record 3 times in a row, and it comes back, up to twice in 30 days."
+  ],
+  "end": [
+   "A course is 7 to 365 days. Keep 60% of it or more and the plant earns a grade and, depending on how you grew it, a special name.",
+   "What you grew stays in your specimen book with its photo, and can be shared as a picture."
+  ],
+  "calm": [
+   "Calm by design",
+   "One daily reminder, only when a plant is waiting. A Storm plant in danger, or a plant about to show what it is, gets a notice of its own.",
+   "A vacation stops time for every pot.",
+   "The sky follows the hour and the season. It never asks where you are.",
+   "32 languages and five text sizes.",
+   "No account. Your records and diary stay on your device, and the backup file is yours."
+  ],
+  "widget": "A home screen widget shows the date, your goal and the plant.",
+  "free": [
+   "Free, with ads",
+   "For the first 7 days everything is open. After that, you can keep growing up to 3 pots for free.",
+   "At most one full-screen ad a day comes up by itself, never while you record. Other ads appear only when you choose one, to revive a withered plant or get new envelopes.",
+   "Bloom Pass (paid: a subscription or a one-time purchase): no ads, as many pots as you like, withered plants revived and new envelopes at once.",
+   "The subscription renews automatically until you cancel it in your store account. Nothing is charged when the first 7 days end."
+  ],
+  "contact": "Contact us",
+  "privacy": "Privacy Policy",
+  "terms": "Terms"
+ },
+ "ja": {
+  "tag": "ja",
+  "name": "日本語",
+  "lead": "習慣で育つ植物",
+  "short": "1日1回、習慣を記録すると、素焼き鉢の植物がその分だけ育ちます。",
+  "about": "1日1回、習慣を記録すると、鉢の植物がその日の世話を受けて少し変わります。何の植物かは、育ててみてのお楽しみです。",
+  "plants": {
+   "dandelion": "タンポポ",
+   "rice": "イネ",
+   "opuntia": "ウチワサボテン",
+   "shiitake": "シイタケ",
+   "sunflower": "ヒマワリ"
+  },
+  "nth": {
+   "3": "3回目の記録",
+   "11": "11回目の記録",
+   "18": "18回目の記録",
+   "21": "21回目の記録"
+  },
+  "mode": {
+   "clear": "晴れ",
+   "storm": "嵐"
+  },
+  "caps": [
+   "1日1回の記録で育ちます",
+   "記録するたびに少し変わります",
+   "何の植物かは育ててのお楽しみ",
+   "窓の外の一日がいっしょに流れます",
+   "のんびりの晴れ、本気の嵐",
+   "育てた植物は標本帳に残ります",
+   "ホーム画面で今日の目標が見えます"
+  ],
+  "grow": [
+   "記録するたびに見える",
+   "1回の記録ごとに、植物が少しずつ変わります。次の段階を待つ必要はありません。",
+   "タンポポ、ヒマワリ、イネ、ウチワサボテン、シイタケ。実物の3Dスキャンから描き、世話のしかたも種類ごとに違います。",
+   "指で回したり、葉に触れたり、タンポポの綿毛を飛ばしたりできます。"
+  ],
+  "seed": [
+   "3つの種の袋からひとつ選ぶと、記録が重なるにつれて正体が見えてきます。コースが長いほど、珍しい種が出ることがあります。"
+  ],
+  "two": [
+   "ふたつの庭",
+   "晴れ：何日か抜けても、植物は枯れずに眠って待ちます。",
+   "嵐：何日も抜けると枯れます。72時間以内に世話を始めて3回連続で記録すれば、よみがえります。30日に2回までです。"
+  ],
+  "end": [
+   "コースは7日から365日まで。60%以上続けると評価がつき、育て方によっては特別な名前ももらえます。",
+   "育てた植物は写真といっしょに標本帳に残り、1枚の画像にして共有できます。"
+  ],
+  "calm": [
+   "心おだやかに",
+   "毎日の通知は1日1回、植物が待っている日だけ。嵐の植物が危ないときと、正体がわかる前の日は、別にお知らせします。",
+   "休暇にすると、すべての鉢の時間が止まります。",
+   "空は今の時刻と季節に合わせて変わります。今いる場所をたずねることはありません。",
+   "32言語、5段階の文字サイズ。",
+   "アカウントは不要です。記録と日記はこの端末に残り、バックアップファイルは自分で持てます。"
+  ],
+  "widget": "ホーム画面ウィジェットに、日付と目標、植物の姿が出ます。",
+  "free": [
+   "無料で使えます（広告あり）",
+   "最初の7日間はすべて使えます。そのあとも、3鉢までは無料で育てられます。",
+   "自動で出る全画面広告は1日1回まで。記録している間には出ません。ほかの広告は、枯れた植物の復活や別の袋のために自分で選んだときだけ流れます。",
+   "Bloom Pass（有料：定期購入または買い切り）：広告なし、鉢は好きなだけ、枯れた植物の復活も別の袋もすぐに。",
+   "定期購入は解約するまで自動で更新され、ストアのアカウントからいつでも解約できます。最初の7日間が終わっても、自動で請求されることはありません。"
+  ],
+  "contact": "お問い合わせ",
+  "privacy": "プライバシーポリシー",
+  "terms": "利用規約"
+ },
+ "zhHans": {
+  "tag": "zh-Hans",
+  "name": "简体中文",
+  "lead": "习惯养成花园",
+  "short": "每天记录一次习惯，陶盆里的植物就长大一点。",
+  "about": "每天记录一次习惯，陶盆里的植物得到当天的照料，也会变化一点。它是什么植物，养着养着就知道了。",
+  "plants": {
+   "dandelion": "蒲公英",
+   "rice": "水稻",
+   "opuntia": "团扇仙人掌",
+   "shiitake": "香菇",
+   "sunflower": "向日葵"
+  },
+  "nth": {
+   "3": "第 3 次记录",
+   "11": "第 11 次记录",
+   "18": "第 18 次记录",
+   "21": "第 21 次记录"
+  },
+  "mode": {
+   "clear": "晴天",
+   "storm": "风暴"
+  },
+  "caps": [
+   "每天记录一次，它就长大",
+   "每次记录，都有一点变化",
+   "是什么植物，养了才知道",
+   "窗外的一天，与你同步",
+   "晴天慢慢来，风暴认真养",
+   "养过的植物都留在标本册",
+   "在桌面上看今天的目标"
+  ],
+  "grow": [
+   "每次记录都看得见",
+   "记录一次，植物就变化一点，不用苦等下一个阶段。",
+   "蒲公英、向日葵、水稻、团扇仙人掌、香菇，都照着实物的 3D 扫描绘制，每一种的照料方法也不同。",
+   "用手指转动它，碰碰叶子，让蒲公英的种子飞走。"
+  ],
+  "seed": [
+   "从三个种子袋里选一个，随着记录增加，它的身份慢慢揭晓。旅程越长，越可能遇到稀有的种子。"
+  ],
+  "two": [
+   "两种花园",
+   "晴天：错过好几天，植物也只是睡着等你。",
+   "风暴：错过好几天，它会枯萎。72 小时内开始照料，连续记录 3 次，就能救活。30 天内最多两次。"
+  ],
+  "end": [
+   "旅程从 7 天到 365 天。坚持 60% 以上，植物会得到等级，还可能因养成的经历得到特别的名字。",
+   "养过的植物会连同照片留在标本册里，也可以做成一张图分享。"
+  ],
+  "calm": [
+   "安安静静",
+   "每日提醒一天一次，只在植物等着你的时候。风暴中的植物有危险时，或身份揭晓的前一天，会另外通知。",
+   "开启休假，所有花盆的时间都会停下。",
+   "天空随着此刻的时间和季节变化。从不询问你的位置。",
+   "32 种语言，五档字号。",
+   "无需账号。记录和日记留在这台设备上，备份文件由你自己保管。"
+  ],
+  "widget": "桌面小组件上能看到日期、目标和植物的样子。",
+  "free": [
+   "免费使用（含广告）",
+   "前 7 天全部开放。之后仍可免费养最多 3 盆。",
+   "自动出现的全屏广告每天最多一次，记录的时候不会出现。其他广告只在你为救活植物或换种子袋而选择观看时播放。",
+   "Bloom Pass（付费：订阅或一次性购买）：没有广告，想养几盆就养几盆，救活植物、换种子袋也马上就好。",
+   "订阅会自动续订，直到你在商店账户中取消；随时可以取消。前 7 天结束后也不会自动扣费。"
+  ],
+  "contact": "联系我们",
+  "privacy": "隐私政策",
+  "terms": "用户协议"
+ },
+ "zhHant": {
+  "tag": "zh-Hant",
+  "name": "繁體中文",
+  "lead": "習慣養成花園",
+  "short": "每天記錄一次習慣，陶盆裡的植物就長大一點。",
+  "about": "每天記錄一次習慣，陶盆裡的植物得到當天的照料，也會變化一點。它是什麼植物，養著養著就知道了。",
+  "plants": {
+   "dandelion": "蒲公英",
+   "rice": "稻子",
+   "opuntia": "團扇仙人掌",
+   "shiitake": "香菇",
+   "sunflower": "向日葵"
+  },
+  "nth": {
+   "3": "第 3 次紀錄",
+   "11": "第 11 次紀錄",
+   "18": "第 18 次紀錄",
+   "21": "第 21 次紀錄"
+  },
+  "mode": {
+   "clear": "晴天",
+   "storm": "風暴"
+  },
+  "caps": [
+   "每天記錄一次，它就長大",
+   "每次記錄，都有一點變化",
+   "是什麼植物，養了才知道",
+   "窗外的一天，與你同步",
+   "晴天慢慢來，風暴認真養",
+   "養過的植物都留在標本冊",
+   "在主畫面看今天的目標"
+  ],
+  "grow": [
+   "每次記錄都看得見",
+   "記錄一次，植物就變化一點，不用苦等下一個階段。",
+   "蒲公英、向日葵、稻子、團扇仙人掌、香菇，都照著實物的 3D 掃描繪製，每一種的照料方法也不同。",
+   "用手指轉動它，碰碰葉子，讓蒲公英的種子飛走。"
+  ],
+  "seed": [
+   "從三個種子袋裡選一個，隨著紀錄增加，它的身分慢慢揭曉。旅程越長，越可能遇到稀有的種子。"
+  ],
+  "two": [
+   "兩種花園",
+   "晴天：錯過好幾天，植物也只是睡著等你。",
+   "風暴：錯過好幾天，它會枯萎。72 小時內開始照料，連續記錄 3 次，就能救活。30 天內最多兩次。"
+  ],
+  "end": [
+   "旅程從 7 天到 365 天。堅持 60% 以上，植物會得到等級，還可能因養成的經歷得到特別的名字。",
+   "養過的植物會連同照片留在標本冊裡，也可以做成一張圖分享。"
+  ],
+  "calm": [
+   "安安靜靜",
+   "每日提醒一天一次，只在植物等著你的時候。風暴中的植物有危險時，或身分揭曉的前一天，會另外通知。",
+   "開啟休假，所有花盆的時間都會停下。",
+   "天空隨著此刻的時間和季節變化。從不詢問你的位置。",
+   "32 種語言，五種文字大小。",
+   "不需要帳號。紀錄和日記留在這台裝置上，備份檔由你自己保管。"
+  ],
+  "widget": "主畫面小工具上能看到日期、目標和植物的樣子。",
+  "free": [
+   "免費使用（含廣告）",
+   "前 7 天全部開放。之後仍可免費養最多 3 盆。",
+   "自動出現的全螢幕廣告每天最多一次，記錄的時候不會出現。其他廣告只在你為救活植物或換種子袋而選擇觀看時播放。",
+   "Bloom Pass（付費：訂閱或一次性購買）：沒有廣告，想養幾盆就養幾盆，救活植物、換種子袋也馬上就好。",
+   "訂閱會自動續訂，直到你在商店帳號中取消；隨時可以取消。前 7 天結束後也不會自動扣款。"
+  ],
+  "contact": "聯絡我們",
+  "privacy": "隱私權政策",
+  "terms": "服務條款"
+ },
+ "es": {
+  "tag": "es",
+  "name": "Español",
+  "lead": "Planta hábitos",
+  "short": "Registra tu hábito una vez al día y la planta de la maceta crece contigo.",
+  "about": "Registra tu hábito una vez al día. La planta recibe el cuidado de ese día y cambia un poco cada vez. Qué planta es, lo descubres cultivándola.",
+  "plants": {
+   "dandelion": "Diente de león",
+   "rice": "Arroz",
+   "opuntia": "Nopal",
+   "shiitake": "Shiitake",
+   "sunflower": "Girasol"
+  },
+  "nth": {
+   "3": "Registro 3",
+   "11": "Registro 11",
+   "18": "Registro 18",
+   "21": "Registro 21"
+  },
+  "mode": {
+   "clear": "Sol",
+   "storm": "Tormenta"
+  },
+  "caps": [
+   "Un registro al día, y crece",
+   "Cada registro la cambia un poco",
+   "Cultívala para saber qué es",
+   "Su día pasa junto al tuyo",
+   "Sol con calma, Tormenta en serio",
+   "Lo que cultivas se queda contigo",
+   "Tu objetivo en la pantalla de inicio"
+  ],
+  "grow": [
+   "Cada registro se nota",
+   "Cada registro cambia un poco la planta. No hay que esperar a la siguiente etapa.",
+   "Diente de león, girasol, arroz, nopal y shiitake, dibujados a partir de escaneos 3D de ejemplares reales. Cada especie se cuida a su manera.",
+   "Gírala con el dedo, toca una hoja, haz volar las semillas del diente de león."
+  ],
+  "seed": [
+   "Elige uno de tres sobres de semillas. Con cada registro se va revelando qué es. Los ciclos largos pueden traer semillas más raras."
+  ],
+  "two": [
+   "Dos jardines",
+   "Sol: si te saltas varios días, la planta solo duerme y te espera.",
+   "Tormenta: si te saltas varios días, se marchita. Empieza a cuidarla en menos de 72 horas, haz 3 registros seguidos, y revive. Hasta dos veces en 30 días."
+  ],
+  "end": [
+   "Un ciclo dura de 7 a 365 días. Si cumples el 60 % o más, la planta recibe una nota y, según cómo haya crecido, un nombre especial.",
+   "Lo que cultivaste queda en tu herbario con su foto, y puedes compartirlo como imagen."
+  ],
+  "calm": [
+   "Con calma",
+   "Un recordatorio diario, solo cuando una planta espera. Si una planta de Tormenta peligra, o si otra está a punto de mostrar qué es, llega un aviso aparte.",
+   "Las vacaciones detienen el tiempo de todas las macetas.",
+   "El cielo sigue la hora y la estación. Nunca pide tu ubicación.",
+   "32 idiomas y cinco tamaños de texto.",
+   "Sin cuenta. Tus registros y tu diario se quedan en tu dispositivo, y la copia de seguridad es tuya."
+  ],
+  "widget": "Un widget en la pantalla de inicio muestra la fecha, tu objetivo y la planta.",
+  "free": [
+   "Gratis, con anuncios",
+   "Los primeros 7 días todo está abierto. Después puedes seguir cultivando gratis hasta 3 macetas.",
+   "Como máximo un anuncio a pantalla completa al día aparece por sí solo, nunca mientras registras. Los demás solo se ven si tú los eliges, para revivir una planta o cambiar de sobres.",
+   "Bloom Pass (de pago: suscripción o compra única): sin anuncios, todas las macetas que quieras, y revivir plantas o cambiar de sobres al instante.",
+   "La suscripción se renueva automáticamente hasta que la canceles en tu cuenta de la tienda. Al terminar los primeros 7 días no se cobra nada."
+  ],
+  "contact": "Contacto",
+  "privacy": "Política de privacidad",
+  "terms": "Términos de uso"
+ },
+ "ptBR": {
+  "tag": "pt-BR",
+  "name": "Português (Brasil)",
+  "lead": "Plante hábitos",
+  "short": "Registre seu hábito uma vez por dia e a planta do vaso cresce com você.",
+  "about": "Registre seu hábito uma vez por dia. A planta recebe o cuidado daquele dia e muda um pouco a cada vez. Que planta é, você descobre cultivando.",
+  "plants": {
+   "dandelion": "Dente-de-leão",
+   "rice": "Arroz",
+   "opuntia": "Figo-da-índia",
+   "shiitake": "Shiitake",
+   "sunflower": "Girassol"
+  },
+  "nth": {
+   "3": "Registro 3",
+   "11": "Registro 11",
+   "18": "Registro 18",
+   "21": "Registro 21"
+  },
+  "mode": {
+   "clear": "Sol",
+   "storm": "Tempestade"
+  },
+  "caps": [
+   "Um registro por dia, e ela cresce",
+   "Muda um pouco a cada registro",
+   "Cultive para descobrir o que é",
+   "O dia dela passa junto com o seu",
+   "Sol com calma, Tempestade a sério",
+   "O que você cultiva fica com você",
+   "Sua meta na tela inicial"
+  ],
+  "grow": [
+   "Cada registro aparece",
+   "Cada registro muda um pouco a planta. Não é preciso esperar a próxima fase.",
+   "Dente-de-leão, girassol, arroz, figo-da-índia e shiitake, desenhados a partir de escaneamentos 3D de exemplares reais. Cada espécie tem seu jeito de ser cuidada.",
+   "Gire com o dedo, toque em uma folha, faça voar as sementes do dente-de-leão."
+  ],
+  "seed": [
+   "Escolha um entre três envelopes de sementes. A cada registro, a planta vai se revelando. Ciclos longos podem trazer sementes mais raras."
+  ],
+  "two": [
+   "Dois jardins",
+   "Sol: se você pular vários dias, a planta só dorme e espera.",
+   "Tempestade: se você pular vários dias, ela murcha. Comece a cuidar dela em até 72 horas, faça 3 registros seguidos, e ela revive. Até duas vezes em 30 dias."
+  ],
+  "end": [
+   "Um ciclo vai de 7 a 365 dias. Com 60% ou mais cumpridos, a planta ganha uma nota e, dependendo de como cresceu, um nome especial.",
+   "O que você cultivou fica no herbário, com foto, e pode ser compartilhado como imagem."
+  ],
+  "calm": [
+   "Com calma",
+   "Um lembrete diário, só quando uma planta está esperando. Uma planta da Tempestade em perigo, ou uma prestes a mostrar o que é, ganha um aviso próprio.",
+   "As férias param o tempo de todos os vasos.",
+   "O céu acompanha a hora e a estação. Nunca pede sua localização.",
+   "32 idiomas e cinco tamanhos de texto.",
+   "Sem conta. Seus registros e seu diário ficam no aparelho, e o arquivo de backup é seu."
+  ],
+  "widget": "Um widget na tela inicial mostra a data, sua meta e a planta.",
+  "free": [
+   "Grátis, com anúncios",
+   "Nos primeiros 7 dias, tudo está liberado. Depois, dá para continuar de graça com até 3 vasos.",
+   "No máximo um anúncio em tela cheia por dia aparece sozinho, nunca enquanto você registra. Os outros só passam quando você escolhe, para reviver uma planta ou trocar de envelopes.",
+   "Bloom Pass (pago: assinatura ou compra única): sem anúncios, vasos à vontade, e reviver plantas ou trocar de envelopes na hora.",
+   "A assinatura é renovada automaticamente até você cancelar na sua conta da loja. Nada é cobrado quando os primeiros 7 dias terminam."
+  ],
+  "contact": "Fale conosco",
+  "privacy": "Política de privacidade",
+  "terms": "Termos de uso"
+ },
+ "ptPT": {
+  "tag": "pt-PT",
+  "name": "Português (Portugal)",
+  "lead": "Planta hábitos",
+  "short": "Regista o teu hábito uma vez por dia e a planta do vaso cresce contigo.",
+  "about": "Regista o teu hábito uma vez por dia. A planta recebe o cuidado desse dia e muda um pouco de cada vez. Que planta é, descobres ao cultivá-la.",
+  "plants": {
+   "dandelion": "Dente-de-leão",
+   "rice": "Arroz",
+   "opuntia": "Figueira-da-índia",
+   "shiitake": "Shiitake",
+   "sunflower": "Girassol"
+  },
+  "nth": {
+   "3": "Registo 3",
+   "11": "Registo 11",
+   "18": "Registo 18",
+   "21": "Registo 21"
+  },
+  "mode": {
+   "clear": "Sol",
+   "storm": "Tempestade"
+  },
+  "caps": [
+   "Um registo por dia, e ela cresce",
+   "Cada registo muda-a um pouco",
+   "Cultiva-a para saberes o que é",
+   "O dia dela passa com o teu",
+   "Sol com calma, Tempestade a sério",
+   "O que cultivas fica contigo",
+   "O teu objetivo no ecrã principal"
+  ],
+  "grow": [
+   "Cada registo nota-se",
+   "Cada registo muda um pouco a planta. Não é preciso esperar pela fase seguinte.",
+   "Dente-de-leão, girassol, arroz, figueira-da-índia e shiitake, desenhados a partir de digitalizações 3D de exemplares reais. Cada espécie pede cuidados próprios.",
+   "Roda-a com o dedo, toca numa folha, faz voar as sementes do dente-de-leão."
+  ],
+  "seed": [
+   "Escolhe uma de três saquetas de sementes. A cada registo, a planta vai-se revelando. Ciclos longos podem trazer sementes mais raras."
+  ],
+  "two": [
+   "Dois jardins",
+   "Sol: se falhares vários dias, a planta só dorme e espera.",
+   "Tempestade: se falhares vários dias, ela murcha. Começa a cuidar dela em menos de 72 horas, faz 3 registos seguidos, e ela recupera. Até duas vezes em 30 dias."
+  ],
+  "end": [
+   "Um ciclo vai de 7 a 365 dias. Com 60% ou mais cumpridos, a planta recebe uma nota e, dependendo de como cresceu, um nome especial.",
+   "O que cultivaste fica no herbário, com fotografia, e pode ser partilhado como imagem."
+  ],
+  "calm": [
+   "Com calma",
+   "Um lembrete diário, só quando uma planta está à espera. Uma planta da Tempestade em perigo, ou uma prestes a mostrar o que é, recebe um aviso próprio.",
+   "As férias param o tempo de todos os vasos.",
+   "O céu acompanha a hora e a estação. Nunca pede a tua localização.",
+   "32 idiomas e cinco tamanhos de texto.",
+   "Sem conta. Os teus registos e o teu diário ficam no dispositivo, e a cópia de segurança é tua."
+  ],
+  "widget": "Um widget no ecrã principal mostra a data, o teu objetivo e a planta.",
+  "free": [
+   "Gratuita, com anúncios",
+   "Nos primeiros 7 dias, tudo está disponível. Depois, podes continuar gratuitamente com até 3 vasos.",
+   "No máximo um anúncio em ecrã inteiro por dia aparece sozinho, nunca enquanto registas. Os outros só passam quando tu escolhes, para recuperar uma planta ou trocar de saquetas.",
+   "Bloom Pass (pago: subscrição ou compra única): sem anúncios, vasos à vontade, e recuperar plantas ou trocar de saquetas na hora.",
+   "A subscrição renova-se automaticamente até a cancelares na tua conta da loja. Nada é cobrado quando os primeiros 7 dias terminam."
+  ],
+  "contact": "Contacto",
+  "privacy": "Política de privacidade",
+  "terms": "Termos de utilização"
+ },
+ "fr": {
+  "tag": "fr",
+  "name": "Français",
+  "lead": "Mes habitudes",
+  "short": "Notez votre habitude une fois par jour, et la plante du pot grandit avec vous.",
+  "about": "Notez votre habitude une fois par jour. La plante reçoit le soin du jour et change un peu à chaque fois. Son nom, vous le découvrez en la cultivant.",
+  "plants": {
+   "dandelion": "Pissenlit",
+   "rice": "Riz",
+   "opuntia": "Figuier de Barbarie",
+   "shiitake": "Shiitaké",
+   "sunflower": "Tournesol"
+  },
+  "nth": {
+   "3": "3e note",
+   "11": "11e note",
+   "18": "18e note",
+   "21": "21e note"
+  },
+  "mode": {
+   "clear": "Beau temps",
+   "storm": "Tempête"
+  },
+  "caps": [
+   "Une note par jour, et elle pousse",
+   "Chaque note la change un peu",
+   "Cultivez-la pour savoir son nom",
+   "Sa journée passe avec la vôtre",
+   "Beau temps en douceur, Tempête à fond",
+   "Ce qui a poussé reste avec vous",
+   "L’objectif du jour sur l’accueil"
+  ],
+  "grow": [
+   "Chaque note se voit",
+   "À chaque note, la plante change un peu. Pas besoin d’attendre l’étape suivante.",
+   "Pissenlit, tournesol, riz, figuier de Barbarie et shiitaké, dessinés d’après des scans 3D de vrais spécimens. Chaque espèce se soigne à sa façon.",
+   "Tournez-la du doigt, touchez une feuille, faites s’envoler les graines du pissenlit."
+  ],
+  "seed": [
+   "Choisissez l’un des trois sachets de graines. La plante se révèle au fil des notes. Les longs parcours peuvent donner des graines plus rares."
+  ],
+  "two": [
+   "Deux jardins",
+   "Beau temps : même après plusieurs oublis, la plante dort et vous attend.",
+   "Tempête : après plusieurs oublis, elle fane. Commencez à la soigner dans les 72 heures, avec 3 notes de suite, et elle repart. Deux fois en 30 jours au maximum."
+  ],
+  "end": [
+   "Un parcours dure de 7 à 365 jours. À partir de 60 % tenus, la plante reçoit une mention et, selon la façon dont elle a poussé, un nom particulier.",
+   "Ce qui a poussé reste dans l’herbier, avec sa photo, et se partage en image."
+  ],
+  "calm": [
+   "Tout en douceur",
+   "Un rappel par jour, seulement quand une plante attend. Une plante de la Tempête en danger, ou une plante sur le point de montrer ce qu’elle est, a droit à sa propre alerte.",
+   "Les vacances arrêtent le temps pour tous les pots.",
+   "Le ciel suit l’heure et la saison. Votre position n’est jamais demandée.",
+   "32 langues et cinq tailles de texte.",
+   "Pas de compte. Vos notes et votre journal restent sur votre appareil, et le fichier de sauvegarde est à vous."
+  ],
+  "widget": "Un widget sur l’écran d’accueil montre la date, votre objectif et la plante.",
+  "free": [
+   "Gratuit, avec publicité",
+   "Les 7 premiers jours, tout est ouvert. Ensuite, jusqu’à 3 pots continuent de pousser gratuitement.",
+   "Une publicité plein écran par jour au maximum s’affiche d’elle-même, jamais pendant que vous notez. Les autres ne passent que si vous le choisissez, pour ranimer une plante ou changer de sachets.",
+   "Bloom Pass (payant : abonnement ou achat unique) : sans pub, autant de pots que vous voulez, plantes ranimées et nouveaux sachets tout de suite.",
+   "L’abonnement se renouvelle automatiquement jusqu’à sa résiliation dans votre compte de la boutique. Rien n’est débité à la fin des 7 premiers jours."
+  ],
+  "contact": "Nous contacter",
+  "privacy": "Confidentialité",
+  "terms": "Conditions"
+ },
+ "de": {
+  "tag": "de",
+  "name": "Deutsch",
+  "lead": "Gewohnheiten",
+  "short": "Trag deine Gewohnheit einmal am Tag ein, und die Pflanze im Tontopf wächst mit.",
+  "about": "Trag deine Gewohnheit einmal am Tag ein. Die Pflanze bekommt die Pflege des Tages und verändert sich jedes Mal ein wenig. Was es ist, zeigt sich beim Wachsen.",
+  "plants": {
+   "dandelion": "Löwenzahn",
+   "rice": "Reis",
+   "opuntia": "Feigenkaktus",
+   "shiitake": "Shiitake",
+   "sunflower": "Sonnenblume"
+  },
+  "nth": {
+   "3": "3. Eintrag",
+   "11": "11. Eintrag",
+   "18": "18. Eintrag",
+   "21": "21. Eintrag"
+  },
+  "mode": {
+   "clear": "Heiter",
+   "storm": "Sturm"
+  },
+  "caps": [
+   "Ein Eintrag am Tag, und sie wächst",
+   "Jeder Eintrag verändert sie ein wenig",
+   "Was es ist, zeigt sich beim Wachsen",
+   "Ihr Tag vergeht mit deinem",
+   "Heiter in Ruhe, Sturm im Ernst",
+   "Was du gezogen hast, bleibt",
+   "Dein Ziel auf dem Startbildschirm"
+  ],
+  "grow": [
+   "Jeder Eintrag ist zu sehen",
+   "Mit jedem Eintrag verändert sich die Pflanze ein wenig. Kein langes Warten auf die nächste Stufe.",
+   "Löwenzahn, Sonnenblume, Reis, Feigenkaktus und Shiitake, nach 3D-Scans echter Exemplare gezeichnet. Jede Art wird auf ihre eigene Weise gepflegt.",
+   "Dreh sie mit dem Finger, tipp ein Blatt an, lass die Samen des Löwenzahns fliegen."
+  ],
+  "seed": [
+   "Wähle eines von drei Samentütchen. Mit jedem Eintrag zeigt sich mehr davon, was es ist. Längere Runden können seltenere Samen bringen."
+  ],
+  "two": [
+   "Zwei Gärten",
+   "Heiter: Fehlen mehrere Tage, schläft die Pflanze nur und wartet.",
+   "Sturm: Fehlen mehrere Tage, verwelkt sie. Beginnst du innerhalb von 72 Stunden mit der Pflege und trägst 3-mal in Folge ein, erholt sie sich, bis zu zweimal in 30 Tagen."
+  ],
+  "end": [
+   "Eine Runde dauert 7 bis 365 Tage. Hältst du mindestens 60 % ein, bekommt die Pflanze eine Note und, je nachdem, wie sie gewachsen ist, einen besonderen Namen.",
+   "Was du gezogen hast, bleibt mit Foto im Herbarium und lässt sich als Bild teilen."
+  ],
+  "calm": [
+   "Ganz in Ruhe",
+   "Eine tägliche Erinnerung, nur wenn eine Pflanze wartet. Ist eine Pflanze im Sturm in Gefahr oder zeigt eine bald, was sie ist, kommt eine eigene Nachricht.",
+   "Im Urlaub steht die Zeit für alle Töpfe still.",
+   "Der Himmel folgt der Uhrzeit und der Jahreszeit. Nach deinem Standort fragt die App nie.",
+   "32 Sprachen und fünf Textgrößen.",
+   "Kein Konto. Einträge und Tagebuch bleiben auf deinem Gerät, und die Sicherungsdatei gehört dir."
+  ],
+  "widget": "Ein Widget auf dem Startbildschirm zeigt das Datum, dein Ziel und die Pflanze.",
+  "free": [
+   "Kostenlos, mit Werbung",
+   "In den ersten 7 Tagen ist alles offen. Danach wachsen bis zu 3 Töpfe kostenlos weiter.",
+   "Höchstens eine ganzseitige Werbung am Tag erscheint von selbst, nie während du einträgst. Andere Werbung läuft nur, wenn du sie wählst, um eine Pflanze zu retten oder neue Samentütchen zu bekommen.",
+   "Bloom Pass (kostenpflichtig: Abo oder Einmalkauf): keine Werbung, so viele Töpfe du willst, Pflanzen retten und neue Samentütchen sofort.",
+   "Das Abo verlängert sich automatisch, bis du es in deinem Store-Konto kündigst. Nach den ersten 7 Tagen wird nichts abgebucht."
+  ],
+  "contact": "Kontakt",
+  "privacy": "Datenschutz",
+  "terms": "Nutzungsbedingungen"
+ },
+ "it": {
+  "tag": "it",
+  "name": "Italiano",
+  "lead": "Abitudini",
+  "short": "Annota la tua abitudine una volta al giorno e la pianta nel vaso cresce con te.",
+  "about": "Annota la tua abitudine una volta al giorno. La pianta riceve la cura di quel giorno e ogni volta cambia un po’. Che pianta sia, lo scopri coltivandola.",
+  "plants": {
+   "dandelion": "Tarassaco",
+   "rice": "Riso",
+   "opuntia": "Fico d’India",
+   "shiitake": "Shiitake",
+   "sunflower": "Girasole"
+  },
+  "nth": {
+   "3": "3ª nota",
+   "11": "11ª nota",
+   "18": "18ª nota",
+   "21": "21ª nota"
+  },
+  "mode": {
+   "clear": "Sereno",
+   "storm": "Tempesta"
+  },
+  "caps": [
+   "Una nota al giorno, e cresce",
+   "Ogni nota la cambia un po’",
+   "Coltivala per scoprire che cos’è",
+   "Il suo giorno passa con il tuo",
+   "Sereno con calma, Tempesta sul serio",
+   "Quello che coltivi resta con te",
+   "Il tuo obiettivo nella schermata Home"
+  ],
+  "grow": [
+   "Ogni nota si vede",
+   "A ogni nota la pianta cambia un po’. Non serve aspettare la fase successiva.",
+   "Tarassaco, girasole, riso, fico d’India e shiitake, disegnati da scansioni 3D di esemplari veri. Ogni specie si cura a modo suo.",
+   "Girala con un dito, tocca una foglia, fai volare i semi del tarassaco."
+  ],
+  "seed": [
+   "Scegli una delle tre bustine di semi. Nota dopo nota, la pianta si svela. I percorsi lunghi possono portare semi più rari."
+  ],
+  "two": [
+   "Due giardini",
+   "Sereno: se salti più giorni, la pianta dorme e ti aspetta.",
+   "Tempesta: se salti più giorni, appassisce. Comincia a curarla entro 72 ore, annota 3 volte di fila, e si riprende, fino a due volte in 30 giorni."
+  ],
+  "end": [
+   "Un percorso dura da 7 a 365 giorni. Se ne mantieni almeno il 60%, la pianta riceve un voto e, secondo come è cresciuta, un nome speciale.",
+   "Quello che hai coltivato resta nell’erbario con la sua foto, e si può condividere come immagine."
+  ],
+  "calm": [
+   "Con calma",
+   "Un promemoria al giorno, solo quando una pianta aspetta. Una pianta della Tempesta in pericolo, o una che sta per mostrare cos’è, ha un avviso tutto suo.",
+   "La vacanza ferma il tempo di tutti i vasi.",
+   "Il cielo segue l’ora e la stagione. Non chiede mai dove sei.",
+   "32 lingue e cinque dimensioni del testo.",
+   "Nessun account. Note e diario restano sul tuo dispositivo, e il file di backup è tuo."
+  ],
+  "widget": "Un widget nella schermata Home mostra la data, il tuo obiettivo e la pianta.",
+  "free": [
+   "Gratis, con pubblicità",
+   "Nei primi 7 giorni è tutto aperto. Dopo puoi continuare gratis con un massimo di 3 vasi.",
+   "Al massimo una pubblicità a schermo intero al giorno compare da sola, mai mentre annoti. Le altre partono solo se le scegli tu, per salvare una pianta o cambiare bustine.",
+   "Bloom Pass (a pagamento: abbonamento o acquisto unico): niente pubblicità, tutti i vasi che vuoi, piante salvate e nuove bustine subito.",
+   "L’abbonamento si rinnova automaticamente finché non lo disdici nel tuo account dello store. Alla fine dei primi 7 giorni non viene addebitato nulla."
+  ],
+  "contact": "Contatti",
+  "privacy": "Privacy",
+  "terms": "Termini"
+ },
+ "nl": {
+  "tag": "nl",
+  "name": "Nederlands",
+  "lead": "Gewoontetuin",
+  "short": "Noteer je gewoonte één keer per dag, en de plant in de pot groeit mee.",
+  "about": "Noteer je gewoonte één keer per dag. De plant krijgt de verzorging van die dag en verandert telkens een beetje. Wat het is, ontdek je door hem te laten groeien.",
+  "plants": {
+   "dandelion": "Paardenbloem",
+   "rice": "Rijst",
+   "opuntia": "Vijgcactus",
+   "shiitake": "Shiitake",
+   "sunflower": "Zonnebloem"
+  },
+  "nth": {
+   "3": "3e keer genoteerd",
+   "11": "11e keer genoteerd",
+   "18": "18e keer genoteerd",
+   "21": "21e keer genoteerd"
+  },
+  "mode": {
+   "clear": "Helder",
+   "storm": "Storm"
+  },
+  "caps": [
+   "Eén notitie per dag, en hij groeit",
+   "Elke notitie verandert hem een beetje",
+   "Laat hem groeien en zie wat het is",
+   "Zijn dag gaat met de jouwe mee",
+   "Helder in alle rust, Storm voor echt",
+   "Wat je kweekt, blijft bij je",
+   "Je doel op het startscherm"
+  ],
+  "grow": [
+   "Elke notitie is te zien",
+   "Elke notitie verandert de plant een beetje. Wachten op de volgende fase hoeft niet.",
+   "Paardenbloem, zonnebloem, rijst, vijgcactus en shiitake, getekend naar 3D-scans van echte exemplaren. Elke soort verzorg je op zijn eigen manier.",
+   "Draai hem met je vinger, tik op een blad, laat de zaadjes van de paardenbloem wegvliegen."
+  ],
+  "seed": [
+   "Kies een van de drie zaadzakjes. Met elke notitie wordt duidelijker wat het is. Langere rondes kunnen zeldzamere zaden brengen."
+  ],
+  "two": [
+   "Twee tuinen",
+   "Helder: mis je meerdere dagen, dan slaapt de plant alleen maar en wacht hij op je.",
+   "Storm: mis je meerdere dagen, dan verwelkt hij. Begin binnen 72 uur met verzorgen en noteer 3 keer op rij, en hij komt bij. Dat kan twee keer in 30 dagen."
+  ],
+  "end": [
+   "Een ronde duurt 7 tot 365 dagen. Houd je 60% of meer vol, dan krijgt de plant een cijfer en, afhankelijk van hoe hij groeide, een bijzondere naam.",
+   "Wat je hebt gekweekt, blijft met foto in je herbarium en kun je delen als afbeelding."
+  ],
+  "calm": [
+   "Rustig aan",
+   "Eén dagelijkse herinnering, alleen als er een plant wacht. Een plant in de Storm die gevaar loopt, of een die bijna laat zien wat hij is, krijgt een eigen melding.",
+   "Vakantie zet de tijd stil voor alle potten.",
+   "De lucht volgt het uur en het seizoen. De app vraagt nooit waar je bent.",
+   "32 talen en vijf tekstgroottes.",
+   "Geen account. Je notities en dagboek blijven op je apparaat, en het back-upbestand is van jou."
+  ],
+  "widget": "Een widget op het startscherm toont de datum, je doel en de plant.",
+  "free": [
+   "Gratis, met advertenties",
+   "De eerste 7 dagen is alles open. Daarna blijft er gratis plek voor 3 potten.",
+   "Hooguit één advertentie op volledig scherm per dag verschijnt vanzelf, nooit terwijl je noteert. Andere advertenties zie je alleen als je ervoor kiest, om een plant te redden of nieuwe zaadzakjes te krijgen.",
+   "Bloom Pass (betaald: abonnement of eenmalige aankoop): geen advertenties, potten naar hartenlust, planten redden en nieuwe zaadzakjes meteen.",
+   "Het abonnement wordt automatisch verlengd tot je het opzegt in je winkelaccount. Na de eerste 7 dagen wordt er niets afgeschreven."
+  ],
+  "contact": "Contact",
+  "privacy": "Privacybeleid",
+  "terms": "Voorwaarden"
+ },
+ "sv": {
+  "tag": "sv",
+  "name": "Svenska",
+  "lead": "Odla vanor",
+  "short": "Logga din vana en gång om dagen, så växer växten i lerkrukan med dig.",
+  "about": "Logga din vana en gång om dagen. Växten får dagens skötsel och förändras lite varje gång. Vad det är för växt märker du när den växer.",
+  "plants": {
+   "dandelion": "Maskros",
+   "rice": "Ris",
+   "opuntia": "Fikonkaktus",
+   "shiitake": "Shiitake",
+   "sunflower": "Solros"
+  },
+  "nth": {
+   "3": "3:e loggningen",
+   "11": "11:e loggningen",
+   "18": "18:e loggningen",
+   "21": "21:a loggningen"
+  },
+  "mode": {
+   "clear": "Sol",
+   "storm": "Storm"
+  },
+  "caps": [
+   "En gång om dagen, och den växer",
+   "Varje gång förändras den lite",
+   "Odla den och se vad det är",
+   "Dess dag går samtidigt som din",
+   "Lugnt i Sol, på allvar i Storm",
+   "Det du odlar finns kvar",
+   "Dagens mål på startskärmen"
+  ],
+  "grow": [
+   "Det syns varje gång",
+   "Varje gång du loggar förändras växten lite. Du slipper vänta på nästa steg.",
+   "Maskros, solros, ris, fikonkaktus och shiitake, ritade efter 3D-skanningar av riktiga exemplar. Varje art sköts på sitt eget sätt.",
+   "Vrid den med fingret, rör vid ett blad, låt maskrosens frön flyga."
+  ],
+  "seed": [
+   "Välj en av tre fröpåsar. Vad det är visar sig i takt med att du loggar. Längre omgångar kan ge ovanligare frön."
+  ],
+  "two": [
+   "Två trädgårdar",
+   "Sol: missar du flera dagar sover växten bara och väntar.",
+   "Storm: missar du flera dagar vissnar den. Börja sköta om den inom 72 timmar och logga 3 gånger i rad, så hämtar den sig. Det går två gånger på 30 dagar."
+  ],
+  "end": [
+   "En omgång är 7 till 365 dagar. Klarar du 60 % eller mer får växten ett betyg och, beroende på hur den har vuxit, ett särskilt namn.",
+   "Det du har odlat finns kvar i herbariet med sitt foto och kan delas som bild."
+  ],
+  "calm": [
+   "I lugn och ro",
+   "En daglig påminnelse, bara när en växt väntar. En växt i Storm som är i fara, eller en som snart visar vad den är, får en egen notis.",
+   "Semester stoppar tiden för alla krukor.",
+   "Himlen följer klockan och årstiden. Appen frågar aldrig var du är.",
+   "32 språk och fem textstorlekar.",
+   "Inget konto. Loggar och dagbok stannar på din enhet, och säkerhetskopian är din."
+  ],
+  "widget": "En widget på startskärmen visar datumet, ditt mål och växten.",
+  "free": [
+   "Gratis, med reklam",
+   "De första 7 dagarna är allt öppet. Sedan kan du fortsätta gratis med upp till 3 krukor.",
+   "Högst en helskärmsannons om dagen visas av sig själv, aldrig medan du loggar. Andra annonser visas bara när du väljer det, för att rädda en växt eller få nya fröpåsar.",
+   "Bloom Pass (kostar pengar: prenumeration eller engångsköp): ingen reklam, hur många krukor du vill, vissnade växter räddas och nya fröpåsar kommer direkt.",
+   "Prenumerationen förnyas automatiskt tills du säger upp den i ditt butikskonto. Inget dras när de första 7 dagarna är slut."
+  ],
+  "contact": "Kontakt",
+  "privacy": "Integritetspolicy",
+  "terms": "Villkor"
+ },
+ "da": {
+  "tag": "da",
+  "name": "Dansk",
+  "lead": "Dyrk vaner",
+  "short": "Registrer din vane én gang om dagen, så gror planten i lerkrukken med dig.",
+  "about": "Registrer din vane én gang om dagen. Planten får dagens pleje og ændrer sig lidt hver gang. Hvad det er for en plante, ser du når den gror.",
+  "plants": {
+   "dandelion": "Mælkebøtte",
+   "rice": "Ris",
+   "opuntia": "Figenkaktus",
+   "shiitake": "Shiitake",
+   "sunflower": "Solsikke"
+  },
+  "nth": {
+   "3": "3. registrering",
+   "11": "11. registrering",
+   "18": "18. registrering",
+   "21": "21. registrering"
+  },
+  "mode": {
+   "clear": "Sol",
+   "storm": "Storm"
+  },
+  "caps": [
+   "Én gang om dagen, og den gror",
+   "Hver gang ændrer den sig lidt",
+   "Dyrk den og se hvad det er",
+   "Dens dag går sammen med din",
+   "Roligt i Sol, for alvor i Storm",
+   "Det du dyrker, bliver hos dig",
+   "Dagens mål på startskærmen"
+  ],
+  "grow": [
+   "Det kan ses hver gang",
+   "Hver registrering ændrer planten lidt. Du skal ikke vente på næste trin.",
+   "Mælkebøtte, solsikke, ris, figenkaktus og shiitake, tegnet efter 3D-scanninger af rigtige eksemplarer. Hver art passes på sin egen måde.",
+   "Drej den med fingeren, rør ved et blad, lad mælkebøttens frø flyve."
+  ],
+  "seed": [
+   "Vælg en af tre frøposer. Hvad det er, viser sig efterhånden som du registrerer. Længere forløb kan give sjældnere frø."
+  ],
+  "two": [
+   "To haver",
+   "Sol: glipper der flere dage, sover planten bare og venter.",
+   "Storm: glipper der flere dage, visner den. Begynd at passe den inden for 72 timer, og registrer 3 gange i træk, så kommer den sig. Det kan lade sig gøre to gange på 30 dage."
+  ],
+  "end": [
+   "Et forløb varer 7 til 365 dage. Holder du 60 % eller mere, får planten en karakter og, alt efter hvordan den er vokset, et særligt navn.",
+   "Det du har dyrket, bliver i herbariet med sit foto og kan deles som billede."
+  ],
+  "calm": [
+   "Helt i ro",
+   "Én daglig påmindelse, kun når en plante venter. En plante i Storm som er i fare, eller en som snart viser hvad den er, får sin egen besked.",
+   "Ferie stopper tiden for alle krukker.",
+   "Himlen følger klokken og årstiden. Appen spørger aldrig hvor du er.",
+   "32 sprog og fem tekststørrelser.",
+   "Ingen konto. Registreringer og dagbog bliver på din enhed, og sikkerhedskopien er din."
+  ],
+  "widget": "En widget på startskærmen viser datoen, dit mål og planten.",
+  "free": [
+   "Gratis, med reklamer",
+   "De første 7 dage er alt åbent. Derefter kan du fortsætte gratis med op til 3 krukker.",
+   "Højst én reklame i fuld skærm om dagen kommer af sig selv, aldrig mens du registrerer. Andre reklamer vises kun når du vælger det, for at redde en plante eller få nye frøposer.",
+   "Bloom Pass (koster penge: abonnement eller engangskøb): ingen reklamer, så mange krukker du vil, visnede planter reddes og nye frøposer kommer straks.",
+   "Abonnementet fornyes automatisk indtil du opsiger det i din butikskonto. Der trækkes ikke noget når de første 7 dage er gået."
+  ],
+  "contact": "Kontakt",
+  "privacy": "Privatlivspolitik",
+  "terms": "Vilkår"
+ },
+ "nb": {
+  "tag": "nb",
+  "name": "Norsk bokmål",
+  "lead": "Dyrk vaner",
+  "short": "Registrer vanen én gang om dagen, så vokser planten i leirkrukken med deg.",
+  "about": "Registrer vanen din én gang om dagen. Planten får dagens stell og endrer seg litt hver gang. Hva slags plante det er, ser du når den vokser.",
+  "plants": {
+   "dandelion": "Løvetann",
+   "rice": "Ris",
+   "opuntia": "Fikenkaktus",
+   "shiitake": "Shiitake",
+   "sunflower": "Solsikke"
+  },
+  "nth": {
+   "3": "3. registrering",
+   "11": "11. registrering",
+   "18": "18. registrering",
+   "21": "21. registrering"
+  },
+  "mode": {
+   "clear": "Sol",
+   "storm": "Storm"
+  },
+  "caps": [
+   "Én gang om dagen, og den vokser",
+   "Hver gang endrer den seg litt",
+   "Dyrk den og se hva det er",
+   "Dagen dens går sammen med din",
+   "Rolig i Sol, på alvor i Storm",
+   "Det du dyrker, blir hos deg",
+   "Dagens mål på startskjermen"
+  ],
+  "grow": [
+   "Det synes hver gang",
+   "Hver registrering endrer planten litt. Du slipper å vente på neste steg.",
+   "Løvetann, solsikke, ris, fikenkaktus og shiitake, tegnet etter 3D-skanninger av ekte eksemplarer. Hver art stelles på sin egen måte.",
+   "Drei den med fingeren, ta på et blad, la løvetannens frø fly."
+  ],
+  "seed": [
+   "Velg en av tre frøposer. Hva det er, viser seg etter hvert som du registrerer. Lengre runder kan gi sjeldnere frø."
+  ],
+  "two": [
+   "To hager",
+   "Sol: glipper flere dager, sover planten bare og venter.",
+   "Storm: glipper flere dager, visner den. Begynn å stelle den innen 72 timer, og registrer 3 ganger på rad, så kommer den seg. Det går to ganger på 30 dager."
+  ],
+  "end": [
+   "En runde varer i 7 til 365 dager. Holder du 60 % eller mer, får planten en karakter og, alt etter hvordan den har vokst, et spesielt navn.",
+   "Det du har dyrket, blir i herbariet med bildet sitt og kan deles som et bilde."
+  ],
+  "calm": [
+   "Helt i ro",
+   "Én daglig påminnelse, bare når en plante venter. En plante i Storm som er i fare, eller en som snart viser hva den er, får et eget varsel.",
+   "Ferie stopper tiden for alle krukker.",
+   "Himmelen følger klokken og årstiden. Appen spør aldri hvor du er.",
+   "32 språk og fem tekststørrelser.",
+   "Ingen konto. Registreringer og dagbok blir på enheten din, og sikkerhetskopien er din."
+  ],
+  "widget": "En widget på startskjermen viser datoen, målet ditt og planten.",
+  "free": [
+   "Gratis, med reklame",
+   "De første 7 dagene er alt åpent. Etter det kan du fortsette gratis med opptil 3 krukker.",
+   "Høyst én fullskjermsreklame om dagen kommer av seg selv, aldri mens du registrerer. Andre reklamer vises bare når du velger det, for å redde en plante eller få nye frøposer.",
+   "Bloom Pass (koster penger: abonnement eller engangskjøp): ingen reklame, så mange krukker du vil, visne planter reddes og nye frøposer kommer straks.",
+   "Abonnementet fornyes automatisk til du sier det opp i butikkontoen din. Ingenting trekkes når de første 7 dagene er over."
+  ],
+  "contact": "Kontakt",
+  "privacy": "Personvernerklæring",
+  "terms": "Vilkår"
+ },
+ "fi": {
+  "tag": "fi",
+  "name": "Suomi",
+  "lead": "Kasvata tapoja",
+  "short": "Kirjaa tapasi kerran päivässä, ja saviruukun kasvi kasvaa mukanasi.",
+  "about": "Kirjaa tapasi kerran päivässä. Kasvi saa päivän hoidon ja muuttuu joka kerta hiukan. Mikä kasvi se on, selviää kasvattamalla.",
+  "plants": {
+   "dandelion": "Voikukka",
+   "rice": "Riisi",
+   "opuntia": "Opuntia",
+   "shiitake": "Siitake",
+   "sunflower": "Auringonkukka"
+  },
+  "nth": {
+   "3": "3. kirjaus",
+   "11": "11. kirjaus",
+   "18": "18. kirjaus",
+   "21": "21. kirjaus"
+  },
+  "mode": {
+   "clear": "Pouta",
+   "storm": "Myrsky"
+  },
+  "caps": [
+   "Kerran päivässä, ja se kasvaa",
+   "Joka kirjaus muuttaa sitä hiukan",
+   "Kasvata, niin selviää, mikä se on",
+   "Sen päivä kulkee päiväsi mukana",
+   "Pouta rauhassa, Myrsky tosissaan",
+   "Kasvattamasi kasvi jää talteen",
+   "Päivän tavoite aloitusnäytöllä"
+  ],
+  "grow": [
+   "Jokainen kirjaus näkyy",
+   "Jokainen kirjaus muuttaa kasvia hiukan. Seuraavaa vaihetta ei tarvitse odottaa.",
+   "Voikukka, auringonkukka, riisi, opuntia ja siitake, piirretty oikeiden yksilöiden 3D-skannauksista. Jokaista lajia hoidetaan omalla tavallaan.",
+   "Käännä kasvia sormella, kosketa lehteä, lennätä voikukan siemenet."
+  ],
+  "seed": [
+   "Valitse yksi kolmesta siemenpussista. Kirjausten myötä selviää, mikä se on. Pidemmistä jaksoista voi tulla harvinaisempia siemeniä."
+  ],
+  "two": [
+   "Kaksi puutarhaa",
+   "Pouta: vaikka useampi päivä jää väliin, kasvi vain nukkuu ja odottaa.",
+   "Myrsky: jos useampi päivä jää väliin, kasvi kuihtuu. Aloita hoito 72 tunnin sisällä ja kirjaa 3 kertaa peräkkäin, niin se virkoaa. Enintään kaksi kertaa 30 päivässä."
+  ],
+  "end": [
+   "Jakso kestää 7–365 päivää. Kun siitä toteutuu vähintään 60 %, kasvi saa arvosanan ja, sen mukaan miten se kasvoi, erityisen nimen.",
+   "Kasvattamasi kasvi jää kuvineen kasvioon, ja sen voi jakaa kuvana."
+  ],
+  "calm": [
+   "Kaikessa rauhassa",
+   "Yksi päivittäinen muistutus, vain kun kasvi odottaa. Vaarassa oleva Myrskyn kasvi tai kasvi, joka pian näyttää mikä se on, saa oman ilmoituksen.",
+   "Loma pysäyttää kaikkien ruukkujen ajan.",
+   "Taivas seuraa kellonaikaa ja vuodenaikaa. Sijaintiasi ei kysytä koskaan.",
+   "32 kieltä ja viisi tekstikokoa.",
+   "Ei tiliä. Kirjaukset ja päiväkirja pysyvät laitteellasi, ja varmuuskopio on sinun."
+  ],
+  "widget": "Aloitusnäytön widgetti näyttää päivän, tavoitteesi ja kasvin.",
+  "free": [
+   "Ilmainen, sisältää mainoksia",
+   "Ensimmäiset 7 päivää kaikki on auki. Sen jälkeen voit jatkaa ilmaiseksi enintään 3 ruukulla.",
+   "Enintään yksi koko näytön mainos päivässä tulee itsestään, ei koskaan kirjaamisen aikana. Muut mainokset näkyvät vain, kun itse valitset ne kasvin elvyttämiseen tai uusiin siemenpusseihin.",
+   "Bloom Pass (maksullinen: tilaus tai kertaosto): ei mainoksia, ruukkuja mielin määrin, kuihtuneen kasvin elvytys ja uudet siemenpussit heti.",
+   "Tilaus uusiutuu automaattisesti, kunnes perut sen sovelluskaupan tililläsi. Kun ensimmäiset 7 päivää päättyvät, mitään ei veloiteta."
+  ],
+  "contact": "Ota yhteyttä",
+  "privacy": "Tietosuoja",
+  "terms": "Käyttöehdot"
+ },
+ "pl": {
+  "tag": "pl",
+  "name": "Polski",
+  "lead": "Ogród nawyków",
+  "short": "Zapisuj nawyk raz dziennie, a roślina w glinianej doniczce rośnie z tobą.",
+  "about": "Zapisuj nawyk raz dziennie. Roślina dostaje opiekę na ten dzień i za każdym razem trochę się zmienia. Co to za roślina, okaże się, gdy urośnie.",
+  "plants": {
+   "dandelion": "Mniszek",
+   "rice": "Ryż",
+   "opuntia": "Opuncja",
+   "shiitake": "Shiitake",
+   "sunflower": "Słonecznik"
+  },
+  "nth": {
+   "3": "3. wpis",
+   "11": "11. wpis",
+   "18": "18. wpis",
+   "21": "21. wpis"
+  },
+  "mode": {
+   "clear": "Słońce",
+   "storm": "Burza"
+  },
+  "caps": [
+   "Jeden wpis dziennie, i rośnie",
+   "Każdy wpis trochę ją zmienia",
+   "Co to jest, okaże się, gdy urośnie",
+   "Jej dzień mija razem z twoim",
+   "Słońce na spokojnie, Burza na serio",
+   "To, co wyrosło, zostaje z tobą",
+   "Dzisiejszy cel na ekranie głównym"
+  ],
+  "grow": [
+   "Każdy wpis widać",
+   "Każdy wpis trochę zmienia roślinę. Nie trzeba czekać na kolejny etap.",
+   "Mniszek, słonecznik, ryż, opuncja i shiitake, narysowane na podstawie skanów 3D prawdziwych okazów. O każdy gatunek dba się inaczej.",
+   "Obróć ją palcem, dotknij liścia, puść z wiatrem nasiona mniszka."
+  ],
+  "seed": [
+   "Wybierz jedną z trzech torebek nasion. Z każdym wpisem coraz lepiej widać, co to jest. Dłuższe sezony mogą przynieść rzadsze nasiona."
+  ],
+  "two": [
+   "Dwa ogrody",
+   "Słońce: gdy opuścisz kilka dni, roślina tylko zasypia i czeka.",
+   "Burza: gdy opuścisz kilka dni, usycha. Zacznij o nią dbać w ciągu 72 godzin i dodaj 3 wpisy z rzędu, a odżyje. Najwyżej dwa razy w ciągu 30 dni."
+  ],
+  "end": [
+   "Sezon trwa od 7 do 365 dni. Jeśli wykonasz co najmniej 60%, roślina dostaje ocenę, a zależnie od tego, jak rosła, także szczególne imię.",
+   "To, co wyrosło, zostaje w zielniku ze zdjęciem i można to udostępnić jako obraz."
+  ],
+  "calm": [
+   "Na spokojnie",
+   "Jedno codzienne przypomnienie, tylko gdy roślina czeka. O zagrożonej roślinie w Burzy albo o takiej, która zaraz pokaże, czym jest, przychodzi osobne powiadomienie.",
+   "Urlop zatrzymuje czas wszystkich doniczek.",
+   "Niebo zmienia się z porą dnia i roku. Aplikacja nigdy nie pyta, gdzie jesteś.",
+   "32 języki i pięć rozmiarów tekstu.",
+   "Bez konta. Wpisy i dziennik zostają na twoim urządzeniu, a kopia zapasowa należy do ciebie."
+  ],
+  "widget": "Widżet na ekranie głównym pokazuje datę, twój cel i roślinę.",
+  "free": [
+   "Bezpłatna, z reklamami",
+   "Przez pierwsze 7 dni wszystko jest dostępne. Potem nadal możesz mieć bezpłatnie do 3 doniczek.",
+   "Najwyżej jedna reklama pełnoekranowa dziennie pojawia się sama, nigdy podczas dodawania wpisu. Inne wyświetlają się tylko, gdy je wybierzesz, żeby uratować roślinę albo dostać nowe torebki.",
+   "Bloom Pass (płatny: subskrypcja lub jednorazowy zakup): bez reklam, tyle doniczek, ile chcesz, ratowanie roślin i nowe torebki od razu.",
+   "Subskrypcja odnawia się automatycznie, dopóki nie anulujesz jej na koncie w sklepie. Po pierwszych 7 dniach nic nie jest pobierane."
+  ],
+  "contact": "Kontakt",
+  "privacy": "Polityka prywatności",
+  "terms": "Regulamin"
+ },
+ "cs": {
+  "tag": "cs",
+  "name": "Čeština",
+  "lead": "Zahrada návyků",
+  "short": "Zapiš si návyk jednou denně a rostlina v hliněném květináči poroste s tebou.",
+  "about": "Zapiš si návyk jednou denně. Rostlina dostane péči toho dne a pokaždé se trochu změní. Co je to za rostlinu, zjistíš, až vyroste.",
+  "plants": {
+   "dandelion": "Pampeliška",
+   "rice": "Rýže",
+   "opuntia": "Opuncie",
+   "shiitake": "Šiitake",
+   "sunflower": "Slunečnice"
+  },
+  "nth": {
+   "3": "3. zápis",
+   "11": "11. zápis",
+   "18": "18. zápis",
+   "21": "21. zápis"
+  },
+  "mode": {
+   "clear": "Jasno",
+   "storm": "Bouře"
+  },
+  "caps": [
+   "Jeden zápis denně, a roste",
+   "Každý zápis ji trochu změní",
+   "Vypěstuj ji a zjistíš, co to je",
+   "Její den plyne s tvým",
+   "Jasno v klidu, Bouře doopravdy",
+   "Co vyrostlo, zůstane ti",
+   "Dnešní cíl přímo na ploše"
+  ],
+  "grow": [
+   "Každý zápis je vidět",
+   "Každý zápis rostlinu trochu změní. Na další fázi se nečeká.",
+   "Pampeliška, slunečnice, rýže, opuncie a šiitake, nakreslené podle 3D skenů skutečných exemplářů. O každý druh se pečuje jinak.",
+   "Otoč ji prstem, dotkni se listu, nech odletět semínka pampelišky."
+  ],
+  "seed": [
+   "Vyber jeden ze tří sáčků. S přibývajícími zápisy se ukáže, co to je. Delší sezóny mohou přinést vzácnější semínka."
+  ],
+  "two": [
+   "Dvě zahrady",
+   "Jasno: když vynecháš víc dní, rostlina jen usne a počká.",
+   "Bouře: když vynecháš víc dní, uschne. Když o ni do 72 hodin začneš pečovat a přidáš 3 zápisy po sobě, vzpamatuje se. Nejvýš dvakrát za 30 dní."
+  ],
+  "end": [
+   "Sezóna trvá 7 až 365 dní. Když dodržíš aspoň 60 %, dostane rostlina známku a podle toho, jak rostla, i zvláštní jméno.",
+   "Co vyrostlo, zůstane i s fotkou v herbáři a dá se sdílet jako obrázek."
+  ],
+  "calm": [
+   "V klidu",
+   "Jedna denní připomínka, jen když rostlina čeká. O ohrožené rostlině v Bouři nebo o té, která brzy ukáže, co je zač, přijde samostatné oznámení.",
+   "Dovolená zastaví čas všem květináčům.",
+   "Obloha se řídí denní dobou a ročním obdobím. Na polohu se aplikace nikdy neptá.",
+   "32 jazyků a pět velikostí textu.",
+   "Žádný účet. Zápisy a deník zůstávají ve tvém zařízení a soubor se zálohou je tvůj."
+  ],
+  "widget": "Widget na ploše ukazuje datum, tvůj cíl a rostlinu.",
+  "free": [
+   "Zdarma, s reklamami",
+   "Prvních 7 dní je všechno otevřené. Potom se můžeš dál zdarma starat až o 3 květináče.",
+   "Nejvýš jedna celoobrazovková reklama denně se objeví sama, nikdy během zápisu. Další se přehrají, jen když si je vybereš, kvůli záchraně rostliny nebo novým sáčkům.",
+   "Bloom Pass (placený: předplatné nebo jednorázový nákup): žádné reklamy, květináčů, kolik chceš, záchrana rostlin i nové sáčky hned.",
+   "Předplatné se automaticky obnovuje, dokud ho nezrušíš ve svém účtu v obchodě. Po prvních 7 dnech se nic nestrhne."
+  ],
+  "contact": "Kontakt",
+  "privacy": "Ochrana soukromí",
+  "terms": "Podmínky"
+ },
+ "hu": {
+  "tag": "hu",
+  "name": "Magyar",
+  "lead": "Szokáskert",
+  "short": "Rögzítsd a szokásodat naponta egyszer, és a cserépben veled nő a növény.",
+  "about": "Rögzítsd a szokásodat naponta egyszer. A növény megkapja az aznapi gondozást, és minden alkalommal változik egy kicsit. Hogy mi az, nevelés közben derül ki.",
+  "plants": {
+   "dandelion": "Pitypang",
+   "rice": "Rizs",
+   "opuntia": "Fügekaktusz",
+   "shiitake": "Shiitake",
+   "sunflower": "Napraforgó"
+  },
+  "nth": {
+   "3": "3. bejegyzés",
+   "11": "11. bejegyzés",
+   "18": "18. bejegyzés",
+   "21": "21. bejegyzés"
+  },
+  "mode": {
+   "clear": "Derű",
+   "storm": "Vihar"
+  },
+  "caps": [
+   "Naponta egy rögzítés, és nő",
+   "Minden rögzítés változtat rajta",
+   "Neveld fel, és kiderül, mi az",
+   "A napja a tieddel együtt telik",
+   "Derűben lazán, Viharban komolyan",
+   "Amit felneveltél, veled marad",
+   "A mai cél a kezdőképernyőn"
+  ],
+  "grow": [
+   "Minden rögzítés látszik",
+   "Minden rögzítés változtat egy kicsit a növényen. Nem kell a következő fázisra várni.",
+   "Pitypang, napraforgó, rizs, fügekaktusz és shiitake, valódi példányok 3D-szkenjei alapján rajzolva. Minden fajt másképp kell gondozni.",
+   "Forgasd az ujjaddal, érints meg egy levelet, engedd szélnek a pitypang magjait."
+  ],
+  "seed": [
+   "Válassz egyet a három magtasak közül. A rögzítésekkel lassan kiderül, mi az. A hosszabb szakaszok ritkább magokat is hozhatnak."
+  ],
+  "two": [
+   "Két kert",
+   "Derű: ha több nap marad ki, a növény csak alszik és vár.",
+   "Vihar: ha több nap marad ki, elhervad. Ha 72 órán belül elkezded gondozni, és egymás után 3-szor rögzíted, magához tér. Ez 30 nap alatt kétszer lehetséges."
+  ],
+  "end": [
+   "Egy szakasz 7–365 napos. Ha legalább 60%-át teljesíted, a növény osztályzatot kap, és attól függően, hogyan nőtt, különleges nevet is.",
+   "Amit felneveltél, fotóval együtt a herbáriumban marad, és képként meg is oszthatod."
+  ],
+  "calm": [
+   "Nyugodtan",
+   "Napi egy emlékeztető, csak akkor, ha vár egy növény. A Viharban veszélybe került növényről, vagy arról, amelyik hamarosan megmutatja, micsoda, külön értesítés jön.",
+   "A szabadság minden cserépben megállítja az időt.",
+   "Az ég az órát és az évszakot követi. Sosem kérdezi, hol vagy.",
+   "32 nyelv és öt szövegméret.",
+   "Nincs fiók. A bejegyzéseid és a naplód az eszközödön maradnak, a mentésfájl a tiéd."
+  ],
+  "widget": "A kezdőképernyő-widget a dátumot, a célodat és a növényt mutatja.",
+  "free": [
+   "Ingyenes, reklámokkal",
+   "Az első 7 napban minden nyitva áll. Utána legfeljebb 3 cseréppel ingyen folytathatod.",
+   "Naponta legfeljebb egy teljes képernyős reklám jelenik meg magától, rögzítés közben soha. Más reklám csak akkor indul, ha te választod, egy növény felélesztéséhez vagy új magtasakokhoz.",
+   "Bloom Pass (fizetős: előfizetés vagy egyszeri vásárlás): nincs reklám, bármennyi cserép, a növény felélesztése és az új magtasakok azonnal.",
+   "Az előfizetés automatikusan megújul, amíg le nem mondod az áruházi fiókodban. Az első 7 nap végén semmit sem vonunk le."
+  ],
+  "contact": "Kapcsolat",
+  "privacy": "Adatvédelem",
+  "terms": "Feltételek"
+ },
+ "ro": {
+  "tag": "ro",
+  "name": "Română",
+  "lead": "Obiceiuri",
+  "short": "Notează-ți obiceiul o dată pe zi, iar planta din ghiveci crește cu tine.",
+  "about": "Notează-ți obiceiul o dată pe zi. Planta primește îngrijirea zilei și se schimbă puțin de fiecare dată. Ce plantă este, afli pe măsură ce crește.",
+  "plants": {
+   "dandelion": "Păpădie",
+   "rice": "Orez",
+   "opuntia": "Opunția",
+   "shiitake": "Shiitake",
+   "sunflower": "Floarea-soarelui"
+  },
+  "nth": {
+   "3": "A 3-a însemnare",
+   "11": "A 11-a însemnare",
+   "18": "A 18-a însemnare",
+   "21": "A 21-a însemnare"
+  },
+  "mode": {
+   "clear": "Senin",
+   "storm": "Furtună"
+  },
+  "caps": [
+   "O dată pe zi, și crește",
+   "Fiecare însemnare o schimbă puțin",
+   "Crește-o ca să afli ce este",
+   "Ziua ei trece odată cu a ta",
+   "Senin pe îndelete, Furtună în serios",
+   "Ce ai crescut rămâne cu tine",
+   "Obiectivul zilei, la vedere"
+  ],
+  "grow": [
+   "Fiecare însemnare se vede",
+   "Fiecare însemnare schimbă puțin planta. Nu trebuie să aștepți etapa următoare.",
+   "Păpădie, floarea-soarelui, orez, opunție și shiitake, desenate după scanări 3D ale unor exemplare reale. Fiecare specie se îngrijește în felul ei.",
+   "Rotește-o cu degetul, atinge o frunză, lasă semințele păpădiei să zboare."
+  ],
+  "seed": [
+   "Alege unul dintre cele trei plicuri de semințe. Pe măsură ce notezi, afli ce este. Parcursurile mai lungi pot aduce semințe mai rare."
+  ],
+  "two": [
+   "Două grădini",
+   "Senin: dacă lipsești mai multe zile, planta doar doarme și te așteaptă.",
+   "Furtună: dacă lipsești mai multe zile, se ofilește. Începe s-o îngrijești în 72 de ore, notează de 3 ori la rând, și își revine. Cel mult de două ori în 30 de zile."
+  ],
+  "end": [
+   "Un parcurs are între 7 și 365 de zile. Dacă respecți cel puțin 60%, planta primește un calificativ și, după cum a crescut, un nume aparte.",
+   "Ce ai crescut rămâne în ierbar, cu fotografie, și se poate trimite ca imagine."
+  ],
+  "calm": [
+   "Pe îndelete",
+   "Un singur memento zilnic, doar când o plantă așteaptă. O plantă din Furtună aflată în pericol sau una care urmează să arate ce este primește o notificare separată.",
+   "Vacanța oprește timpul pentru toate ghivecele.",
+   "Cerul urmează ora și anotimpul. Nu te întreabă niciodată unde ești.",
+   "32 de limbi și cinci dimensiuni ale textului.",
+   "Fără cont. Însemnările și jurnalul rămân pe dispozitivul tău, iar fișierul de rezervă este al tău."
+  ],
+  "widget": "Un widget pe ecranul de pornire arată data, obiectivul tău și planta.",
+  "free": [
+   "Gratuită, cu reclame",
+   "În primele 7 zile totul este deschis. După aceea poți continua gratuit cu cel mult 3 ghivece.",
+   "Cel mult o reclamă pe tot ecranul pe zi apare de la sine, niciodată în timp ce notezi. Altele rulează doar dacă le alegi tu, ca să reînvii o plantă sau să primești plicuri noi.",
+   "Bloom Pass (cu plată: abonament sau o singură plată): fără reclame, oricâte ghivece, plante reînviate și plicuri noi pe loc.",
+   "Abonamentul se reînnoiește automat până îl anulezi din contul tău din magazin. La sfârșitul primelor 7 zile nu se plătește nimic."
+  ],
+  "contact": "Contact",
+  "privacy": "Politica de confidențialitate",
+  "terms": "Termeni"
+ },
+ "el": {
+  "tag": "el",
+  "name": "Ελληνικά",
+  "lead": "Συνήθειες",
+  "short": "Κατάγραψε τη συνήθειά σου μία φορά τη μέρα και το φυτό μεγαλώνει μαζί σου.",
+  "about": "Κατάγραψε τη συνήθειά σου μία φορά τη μέρα. Το φυτό παίρνει τη φροντίδα της ημέρας και κάθε φορά αλλάζει λίγο. Ποιο φυτό είναι, το μαθαίνεις μεγαλώνοντάς το.",
+  "plants": {
+   "dandelion": "Πικραλίδα",
+   "rice": "Ρύζι",
+   "opuntia": "Φραγκοσυκιά",
+   "shiitake": "Σιτάκε",
+   "sunflower": "Ηλίανθος"
+  },
+  "nth": {
+   "3": "3η καταγραφή",
+   "11": "11η καταγραφή",
+   "18": "18η καταγραφή",
+   "21": "21η καταγραφή"
+  },
+  "mode": {
+   "clear": "Λιακάδα",
+   "storm": "Καταιγίδα"
+  },
+  "caps": [
+   "Μία φορά τη μέρα, και μεγαλώνει",
+   "Κάθε καταγραφή το αλλάζει λίγο",
+   "Μεγάλωσέ το για να δεις τι είναι",
+   "Η μέρα του περνά με τη δική σου",
+   "Λιακάδα χαλαρά, Καταιγίδα στα σοβαρά",
+   "Ό,τι μεγάλωσες μένει μαζί σου",
+   "Ο στόχος της ημέρας, μπροστά σου"
+  ],
+  "grow": [
+   "Κάθε καταγραφή φαίνεται",
+   "Κάθε καταγραφή αλλάζει λίγο το φυτό. Δεν χρειάζεται να περιμένεις το επόμενο στάδιο.",
+   "Πικραλίδα, ηλίανθος, ρύζι, φραγκοσυκιά και σιτάκε, σχεδιασμένα από τρισδιάστατες σαρώσεις αληθινών δειγμάτων. Κάθε είδος θέλει τη δική του φροντίδα.",
+   "Γύρισέ το με το δάχτυλο, άγγιξε ένα φύλλο, άφησε τους σπόρους της πικραλίδας να πετάξουν."
+  ],
+  "seed": [
+   "Διάλεξε ένα από τρία φακελάκια με σπόρους. Όσο καταγράφεις, φανερώνεται τι είναι. Οι μεγαλύτερες διαδρομές μπορεί να φέρουν πιο σπάνιους σπόρους."
+  ],
+  "two": [
+   "Δύο κήποι",
+   "Λιακάδα: αν χάσεις αρκετές μέρες, το φυτό απλώς κοιμάται και σε περιμένει.",
+   "Καταιγίδα: αν χάσεις αρκετές μέρες, μαραίνεται. Αν αρχίσεις να το φροντίζεις μέσα σε 72 ώρες, με 3 καταγραφές στη σειρά, συνέρχεται. Έως δύο φορές σε 30 μέρες."
+  ],
+  "end": [
+   "Μια διαδρομή διαρκεί 7 έως 365 μέρες. Αν τηρήσεις το 60% ή περισσότερο, το φυτό παίρνει βαθμό και, ανάλογα με το πώς μεγάλωσε, ένα ξεχωριστό όνομα.",
+   "Ό,τι μεγάλωσες μένει στο φυτολόγιο με τη φωτογραφία του και μπορείς να το μοιραστείς ως εικόνα."
+  ],
+  "calm": [
+   "Με την ησυχία σου",
+   "Μία καθημερινή υπενθύμιση, μόνο όταν ένα φυτό περιμένει. Ένα φυτό της Καταιγίδας που κινδυνεύει, ή ένα που σύντομα θα δείξει τι είναι, έχει δική του ειδοποίηση.",
+   "Οι διακοπές σταματούν τον χρόνο για όλες τις γλάστρες.",
+   "Ο ουρανός ακολουθεί την ώρα και την εποχή. Δεν σε ρωτά ποτέ πού βρίσκεσαι.",
+   "32 γλώσσες και πέντε μεγέθη κειμένου.",
+   "Χωρίς λογαριασμό. Οι καταγραφές και το ημερολόγιό σου μένουν στη συσκευή σου, και το αντίγραφο ασφαλείας είναι δικό σου."
+  ],
+  "widget": "Ένα widget στην αρχική οθόνη δείχνει την ημερομηνία, τον στόχο σου και το φυτό.",
+  "free": [
+   "Δωρεάν, με διαφημίσεις",
+   "Τις πρώτες 7 μέρες όλα είναι ανοιχτά. Μετά συνεχίζεις δωρεάν με έως 3 γλάστρες.",
+   "Το πολύ μία διαφήμιση πλήρους οθόνης τη μέρα εμφανίζεται μόνη της, ποτέ την ώρα που καταγράφεις. Άλλες παίζουν μόνο αν το επιλέξεις, για να σώσεις ένα φυτό ή να πάρεις νέα φακελάκια.",
+   "Bloom Pass (επί πληρωμή: συνδρομή ή εφάπαξ αγορά): χωρίς διαφημίσεις, όσες γλάστρες θέλεις, διάσωση φυτών και νέα φακελάκια αμέσως.",
+   "Η συνδρομή ανανεώνεται αυτόματα μέχρι να την ακυρώσεις στον λογαριασμό σου στο κατάστημα. Στο τέλος των πρώτων 7 ημερών δεν γίνεται καμία χρέωση."
+  ],
+  "contact": "Επικοινωνία",
+  "privacy": "Πολιτική απορρήτου",
+  "terms": "Όροι χρήσης"
+ },
+ "tr": {
+  "tag": "tr",
+  "name": "Türkçe",
+  "lead": "Alışkanlık",
+  "short": "Alışkanlığını günde bir kez kaydet, toprak saksıdaki bitki seninle büyüsün.",
+  "about": "Alışkanlığını günde bir kez kaydet. Bitki o günün bakımını alır ve her seferinde biraz değişir. Hangi bitki olduğunu büyüttükçe öğrenirsin.",
+  "plants": {
+   "dandelion": "Karahindiba",
+   "rice": "Çeltik",
+   "opuntia": "Frenk inciri",
+   "shiitake": "Şitaki mantarı",
+   "sunflower": "Ayçiçeği"
+  },
+  "nth": {
+   "3": "3. kayıt",
+   "11": "11. kayıt",
+   "18": "18. kayıt",
+   "21": "21. kayıt"
+  },
+  "mode": {
+   "clear": "Güneşli",
+   "storm": "Fırtınalı"
+  },
+  "caps": [
+   "Günde bir kayıt, ve büyür",
+   "Her kayıt onu biraz değiştirir",
+   "Ne olduğunu büyütünce öğrenirsin",
+   "Onun günü seninkiyle geçer",
+   "Güneşli sakin, Fırtınalı ciddi",
+   "Büyüttüğün seninle kalır",
+   "Günün hedefi ana ekranında"
+  ],
+  "grow": [
+   "Her kayıt görünür",
+   "Her kayıt bitkiyi biraz değiştirir. Bir sonraki aşamayı beklemen gerekmez.",
+   "Karahindiba, ayçiçeği, çeltik, frenk inciri ve şitaki; gerçek örneklerin 3B taramalarından çizildi. Her türün bakımı kendine göre.",
+   "Parmağınla çevir, bir yaprağa dokun, karahindibanın tohumlarını uçur."
+  ],
+  "seed": [
+   "Üç tohum zarfından birini seç. Kayıtlar biriktikçe ne olduğu ortaya çıkar. Uzun dönemlerden daha nadir tohumlar çıkabilir."
+  ],
+  "two": [
+   "İki bahçe",
+   "Güneşli: birkaç gün kaçırsan da bitki yalnızca uyur ve seni bekler.",
+   "Fırtınalı: birkaç gün kaçırırsan solar. 72 saat içinde bakmaya başlayıp art arda 3 kayıt yaparsan kendine gelir. 30 günde en fazla iki kez."
+  ],
+  "end": [
+   "Bir dönem 7 ile 365 gün arasında sürer. %60 veya fazlasını tutturursan bitki bir not alır, nasıl büyüdüğüne göre özel bir ad da kazanabilir.",
+   "Büyüttüğün bitki fotoğrafıyla herbaryumda kalır, resim olarak paylaşabilirsin."
+  ],
+  "calm": [
+   "Sakince",
+   "Her gün tek hatırlatma, o da yalnızca bir bitki beklerken. Fırtınalı bahçede tehlikedeki bir bitki ya da ne olduğunu göstermek üzere olan bir bitki için ayrı bildirim gelir.",
+   "Tatil, tüm saksılar için zamanı durdurur.",
+   "Gökyüzü saati ve mevsimi izler. Nerede olduğunu hiç sormaz.",
+   "32 dil ve beş yazı boyutu.",
+   "Hesap yok. Kayıtların ve günlüğün cihazında kalır, yedek dosyası sende durur."
+  ],
+  "widget": "Ana ekran widget’ı tarihi, hedefini ve bitkiyi gösterir.",
+  "free": [
+   "Ücretsiz, reklamlı",
+   "İlk 7 gün her şey açık. Sonrasında 3 saksıya kadar ücretsiz devam edersin.",
+   "Günde en fazla bir tam ekran reklam kendiliğinden çıkar, kayıt sırasında asla. Diğerleri yalnızca sen seçersen oynar: solan bitkiyi canlandırmak ya da yeni zarf almak için.",
+   "Bloom Pass (ücretli: abonelik veya tek seferlik satın alma): reklam yok, dilediğin kadar saksı, solan bitkiyi canlandırma ve yeni zarflar anında.",
+   "Abonelik, mağaza hesabından iptal edene kadar otomatik yenilenir. İlk 7 günün sonunda ödeme alınmaz."
+  ],
+  "contact": "Bize ulaş",
+  "privacy": "Gizlilik politikası",
+  "terms": "Kullanım koşulları"
+ },
+ "ru": {
+  "tag": "ru",
+  "name": "Русский",
+  "lead": "Сад привычек",
+  "short": "Записывайте привычку раз в день, и растение в глиняном горшке растёт.",
+  "about": "Записывайте привычку раз в день. Растение получает уход и каждый раз немного меняется. Что это за растение, вы узнаете, когда оно подрастёт.",
+  "plants": {
+   "dandelion": "Одуванчик",
+   "rice": "Рис",
+   "opuntia": "Опунция",
+   "shiitake": "Шиитаке",
+   "sunflower": "Подсолнух"
+  },
+  "nth": {
+   "3": "3-я запись",
+   "11": "11-я запись",
+   "18": "18-я запись",
+   "21": "21-я запись"
+  },
+  "mode": {
+   "clear": "Ясное небо",
+   "storm": "Буря"
+  },
+  "caps": [
+   "Одна запись в день — и растёт",
+   "Каждая запись чуть меняет его",
+   "Вырастите — и узнаете, что это",
+   "Его день идёт вместе с вашим",
+   "Ясное небо без спешки, Буря всерьёз",
+   "То, что выросло, остаётся с вами",
+   "Цель дня на главном экране"
+  ],
+  "grow": [
+   "Каждая запись видна",
+   "Каждая запись немного меняет растение. Ждать следующей стадии не нужно.",
+   "Одуванчик, подсолнух, рис, опунция и шиитаке нарисованы по 3D-сканам настоящих образцов. За каждым видом ухаживают по-своему.",
+   "Поверните его пальцем, коснитесь листа, пустите по ветру семена одуванчика."
+  ],
+  "seed": [
+   "Выберите один из трёх пакетиков семян. С каждой записью становится яснее, что это. В долгих курсах могут попасться более редкие семена."
+  ],
+  "two": [
+   "Два сада",
+   "Ясное небо: пропустите несколько дней — растение просто засыпает и ждёт.",
+   "Буря: пропустите несколько дней — оно вянет. Начните уход в течение 72 часов, сделайте 3 записи подряд — и оно оживёт. Не больше двух раз за 30 дней."
+  ],
+  "end": [
+   "Курс длится от 7 до 365 дней. Если выполнить не меньше 60%, растение получает оценку, а в зависимости от того, как оно росло, и особое имя.",
+   "То, что выросло, остаётся в гербарии вместе с фотографией, и этим можно поделиться как картинкой."
+  ],
+  "calm": [
+   "Без суеты",
+   "Одно ежедневное напоминание, только если растение ждёт. Если растению в Буре грозит беда или какое-то растение вот-вот покажет, что оно такое, придёт отдельное уведомление.",
+   "Отпуск останавливает время для всех горшков.",
+   "Небо следует за временем суток и временем года. Приложение никогда не спрашивает, где вы.",
+   "32 языка и пять размеров текста.",
+   "Без аккаунта. Записи и дневник остаются на вашем устройстве, а файл резервной копии — у вас."
+  ],
+  "widget": "Виджет на главном экране показывает дату, вашу цель и растение.",
+  "free": [
+   "Бесплатно, с рекламой",
+   "Первые 7 дней открыто всё. Дальше — бесплатно до 3 горшков.",
+   "Не больше одной полноэкранной рекламы в день появляется сама, и никогда во время записи. Другая реклама — только по вашему выбору, чтобы оживить растение или получить новые пакетики.",
+   "Bloom Pass (платно: подписка или разовая покупка): без рекламы, сколько угодно горшков, оживить растение и получить новые пакетики — сразу.",
+   "Подписка продлевается автоматически, пока вы не отмените её в аккаунте магазина. По окончании первых 7 дней ничего не списывается."
+  ],
+  "contact": "Связаться с нами",
+  "privacy": "Политика конфиденциальности",
+  "terms": "Условия использования"
+ },
+ "uk": {
+  "tag": "uk",
+  "name": "Українська",
+  "lead": "Сад звичок",
+  "short": "Записуйте звичку раз на день, і рослина в глиняному горщику росте.",
+  "about": "Записуйте звичку раз на день. Рослина отримує догляд і щоразу трохи змінюється. Що це за рослина, ви дізнаєтеся, коли вона підросте.",
+  "plants": {
+   "dandelion": "Кульбаба",
+   "rice": "Рис",
+   "opuntia": "Опунція",
+   "shiitake": "Шиїтаке",
+   "sunflower": "Соняшник"
+  },
+  "nth": {
+   "3": "3-й запис",
+   "11": "11-й запис",
+   "18": "18-й запис",
+   "21": "21-й запис"
+  },
+  "mode": {
+   "clear": "Ясне небо",
+   "storm": "Буря"
+  },
+  "caps": [
+   "Один запис на день — і росте",
+   "Кожен запис трохи змінює її",
+   "Виростіть — і дізнаєтеся, що це",
+   "Її день минає разом із вашим",
+   "Ясне небо без поспіху, Буря всерйоз",
+   "Те, що виросло, лишається з вами",
+   "Ціль дня на головному екрані"
+  ],
+  "grow": [
+   "Кожен запис видно",
+   "Кожен запис трохи змінює рослину. Чекати наступної стадії не потрібно.",
+   "Кульбаба, соняшник, рис, опунція та шиїтаке намальовані за 3D-сканами справжніх зразків. За кожним видом доглядають по-своєму.",
+   "Поверніть її пальцем, торкніться листка, пустіть за вітром насіння кульбаби."
+  ],
+  "seed": [
+   "Оберіть один із трьох пакетиків насіння. З кожним записом стає ясніше, що це. У довгих курсах може трапитися рідкісніше насіння."
+  ],
+  "two": [
+   "Два сади",
+   "Ясне небо: пропустите кілька днів — рослина просто засинає й чекає.",
+   "Буря: пропустите кілька днів — вона в’яне. Почніть догляд протягом 72 годин, зробіть 3 записи поспіль — і вона оживе. Не більше двох разів за 30 днів."
+  ],
+  "end": [
+   "Курс триває від 7 до 365 днів. Якщо виконати щонайменше 60%, рослина отримує оцінку, а залежно від того, як вона росла, і особливе ім’я.",
+   "Те, що виросло, лишається в гербарії разом зі світлиною, і цим можна поділитися як зображенням."
+  ],
+  "calm": [
+   "Без метушні",
+   "Одне щоденне нагадування, лише коли рослина чекає. Якщо рослині в Бурі загрожує біда або якась рослина ось-ось покаже, що вона таке, прийде окреме сповіщення.",
+   "Відпустка зупиняє час для всіх горщиків.",
+   "Небо йде за годиною та порою року. Застосунок ніколи не питає, де ви.",
+   "32 мови та п’ять розмірів тексту.",
+   "Без облікового запису. Записи й щоденник лишаються на вашому пристрої, а файл резервної копії — у вас."
+  ],
+  "widget": "Віджет на головному екрані показує дату, вашу ціль і рослину.",
+  "free": [
+   "Безкоштовно, з рекламою",
+   "Перші 7 днів відкрито все. Далі — безкоштовно до 3 горщиків.",
+   "Не більше однієї повноекранної реклами на день з’являється сама, і ніколи під час запису. Інша реклама — лише на ваш вибір, щоб оживити рослину або отримати нові пакетики.",
+   "Bloom Pass (платно: підписка або разова покупка): без реклами, скільки завгодно горщиків, оживити рослину й отримати нові пакетики — одразу.",
+   "Підписка поновлюється автоматично, доки ви не скасуєте її в обліковому записі магазину. Після перших 7 днів нічого не списується."
+  ],
+  "contact": "Зв’язатися з нами",
+  "privacy": "Політика конфіденційності",
+  "terms": "Умови використання"
+ },
+ "id": {
+  "tag": "id",
+  "name": "Bahasa Indonesia",
+  "lead": "Kebiasaan Baik",
+  "short": "Catat kebiasaanmu sekali sehari, dan tanaman di pot tanah liat ikut tumbuh.",
+  "about": "Catat kebiasaanmu sekali sehari. Tanamannya mendapat perawatan hari itu dan berubah sedikit setiap kali. Tanaman apa itu, kamu tahu saat merawatnya.",
+  "plants": {
+   "dandelion": "Dandelion",
+   "rice": "Padi",
+   "opuntia": "Kaktus Pir Berduri",
+   "shiitake": "Jamur Shiitake",
+   "sunflower": "Bunga Matahari"
+  },
+  "nth": {
+   "3": "Catatan ke-3",
+   "11": "Catatan ke-11",
+   "18": "Catatan ke-18",
+   "21": "Catatan ke-21"
+  },
+  "mode": {
+   "clear": "Cerah",
+   "storm": "Badai"
+  },
+  "caps": [
+   "Sekali sehari dicatat, ia tumbuh",
+   "Setiap catatan sedikit mengubahnya",
+   "Rawat dulu, baru tahu tanaman apa",
+   "Harinya berjalan bersama harimu",
+   "Cerah untuk santai, Badai untuk serius",
+   "Yang kamu rawat tetap tersimpan",
+   "Target hari ini di layar utama"
+  ],
+  "grow": [
+   "Setiap catatan terlihat",
+   "Setiap catatan sedikit mengubah tanaman. Tidak perlu menunggu tahap berikutnya.",
+   "Dandelion, bunga matahari, padi, kaktus pir berduri, dan jamur shiitake, digambar dari pindaian 3D contoh aslinya. Setiap spesies dirawat dengan caranya sendiri.",
+   "Putar dengan jari, sentuh daunnya, terbangkan benih dandelion."
+  ],
+  "seed": [
+   "Pilih satu dari tiga amplop benih. Seiring bertambahnya catatan, terungkap tanaman apa itu. Program yang lebih panjang bisa membawa benih yang lebih langka."
+  ],
+  "two": [
+   "Dua kebun",
+   "Cerah: kalau beberapa hari terlewat, tanaman hanya tidur dan menunggu.",
+   "Badai: kalau beberapa hari terlewat, tanaman layu. Mulai rawat dalam 72 jam, lalu catat 3 kali berturut-turut, dan ia pulih. Paling banyak dua kali dalam 30 hari."
+  ],
+  "end": [
+   "Satu program berlangsung 7 sampai 365 hari. Kalau 60% atau lebih terpenuhi, tanaman mendapat nilai dan, tergantung cara tumbuhnya, nama istimewa.",
+   "Yang sudah tumbuh tersimpan di herbarium bersama fotonya, dan bisa dibagikan sebagai gambar."
+  ],
+  "calm": [
+   "Tenang saja",
+   "Satu pengingat harian, hanya saat ada tanaman yang menunggu. Tanaman Badai yang terancam, atau yang sebentar lagi menunjukkan jenisnya, mendapat pemberitahuan sendiri.",
+   "Cuti menghentikan waktu semua pot.",
+   "Langit mengikuti jam dan musim. Lokasimu tidak pernah ditanyakan.",
+   "32 bahasa dan lima ukuran teks.",
+   "Tanpa akun. Catatan dan buku harian tetap di perangkatmu, dan file cadangannya milikmu."
+  ],
+  "widget": "Widget layar utama menampilkan tanggal, targetmu, dan tanamannya.",
+  "free": [
+   "Gratis, dengan iklan",
+   "Selama 7 hari pertama semuanya terbuka. Setelah itu, hingga 3 pot tetap bisa dirawat gratis.",
+   "Paling banyak satu iklan layar penuh sehari muncul dengan sendirinya, tidak pernah saat mencatat. Iklan lain hanya diputar kalau kamu memilihnya, untuk menyelamatkan tanaman atau mendapat amplop baru.",
+   "Bloom Pass (berbayar: langganan atau sekali beli): tanpa iklan, pot sepuasnya, tanaman layu diselamatkan dan amplop baru langsung didapat.",
+   "Langganan diperpanjang otomatis sampai kamu membatalkannya di akun toko aplikasi. Tidak ada tagihan saat 7 hari pertama berakhir."
+  ],
+  "contact": "Hubungi kami",
+  "privacy": "Kebijakan privasi",
+  "terms": "Ketentuan layanan"
+ },
+ "ms": {
+  "tag": "ms",
+  "name": "Bahasa Melayu",
+  "lead": "Kebun Tabiat",
+  "short": "Rekod tabiat anda sekali sehari, dan tumbuhan dalam pasu tanah liat membesar.",
+  "about": "Rekod tabiat anda sekali sehari. Tumbuhan itu dijaga untuk hari itu dan berubah sedikit setiap kali. Tumbuhan apa? Anda akan tahu apabila menjaganya.",
+  "plants": {
+   "dandelion": "Dandelion",
+   "rice": "Padi",
+   "opuntia": "Kaktus Pir Berduri",
+   "shiitake": "Cendawan Shiitake",
+   "sunflower": "Bunga Matahari"
+  },
+  "nth": {
+   "3": "Rekod ke-3",
+   "11": "Rekod ke-11",
+   "18": "Rekod ke-18",
+   "21": "Rekod ke-21"
+  },
+  "mode": {
+   "clear": "Cerah",
+   "storm": "Ribut"
+  },
+  "caps": [
+   "Rekod sekali sehari, ia membesar",
+   "Setiap rekod mengubahnya sedikit",
+   "Jaga dahulu, baru tahu apa",
+   "Harinya berlalu bersama hari anda",
+   "Cerah untuk santai, Ribut untuk serius",
+   "Yang anda jaga kekal bersama anda",
+   "Matlamat hari ini di skrin utama"
+  ],
+  "grow": [
+   "Setiap rekod kelihatan",
+   "Setiap rekod mengubah tumbuhan sedikit. Tidak perlu menunggu peringkat seterusnya.",
+   "Dandelion, bunga matahari, padi, kaktus pir berduri dan cendawan shiitake, dilukis daripada imbasan 3D contoh sebenar. Setiap spesies dijaga dengan caranya sendiri.",
+   "Pusingkan dengan jari, sentuh daunnya, terbangkan benih dandelion."
+  ],
+  "seed": [
+   "Pilih satu daripada tiga sampul benih. Semakin banyak rekod, semakin jelas tumbuhan apa. Program yang lebih panjang boleh membawa benih yang lebih jarang ditemui."
+  ],
+  "two": [
+   "Dua kebun",
+   "Cerah: jika terlepas beberapa hari, tumbuhan hanya tidur dan menunggu.",
+   "Ribut: jika terlepas beberapa hari, ia layu. Mula menjaganya dalam masa 72 jam, lalu rekod 3 kali berturut-turut, dan ia pulih. Paling banyak dua kali dalam 30 hari."
+  ],
+  "end": [
+   "Satu program mengambil masa 7 hingga 365 hari. Jika 60% atau lebih dipenuhi, tumbuhan mendapat gred dan, bergantung pada cara ia membesar, nama istimewa.",
+   "Tumbuhan yang dijaga kekal dalam buku spesimen bersama fotonya, dan boleh dikongsi sebagai gambar."
+  ],
+  "calm": [
+   "Tenang sahaja",
+   "Satu peringatan harian, hanya apabila ada tumbuhan yang menunggu. Tumbuhan Ribut yang terancam, atau yang hampir menunjukkan jenisnya, mendapat pemberitahuan sendiri.",
+   "Cuti menghentikan masa semua pasu.",
+   "Langit mengikut waktu dan musim. Lokasi anda tidak pernah ditanya.",
+   "32 bahasa dan lima saiz teks.",
+   "Tiada akaun. Rekod dan diari kekal pada peranti anda, dan fail sandaran milik anda."
+  ],
+  "widget": "Widget skrin utama menunjukkan tarikh, matlamat anda dan tumbuhan.",
+  "free": [
+   "Percuma, dengan iklan",
+   "Untuk 7 hari pertama, semuanya terbuka. Selepas itu, hingga 3 pasu masih boleh dijaga secara percuma.",
+   "Paling banyak satu iklan skrin penuh sehari muncul dengan sendirinya, tidak sekali-kali semasa merekod. Iklan lain hanya dimainkan jika anda memilihnya, untuk menyelamatkan tumbuhan atau mendapat sampul baharu.",
+   "Bloom Pass (berbayar: langganan atau belian sekali): tanpa iklan, pasu sepuas hati, tumbuhan layu diselamatkan dan sampul baharu serta-merta.",
+   "Langganan diperbaharui secara automatik sehingga anda membatalkannya dalam akaun gedung aplikasi. Tiada caj apabila 7 hari pertama tamat."
+  ],
+  "contact": "Hubungi kami",
+  "privacy": "Dasar privasi",
+  "terms": "Terma perkhidmatan"
+ },
+ "vi": {
+  "tag": "vi",
+  "name": "Tiếng Việt",
+  "lead": "Vườn thói quen",
+  "short": "Mỗi ngày ghi lại thói quen một lần, cây trong chậu đất nung lớn cùng bạn.",
+  "about": "Mỗi ngày ghi lại thói quen một lần. Cây được chăm theo ngày đó và mỗi lần lại đổi khác một chút. Là cây gì, trồng rồi bạn sẽ biết.",
+  "plants": {
+   "dandelion": "Bồ công anh",
+   "rice": "Lúa",
+   "opuntia": "Xương rồng lê gai",
+   "shiitake": "Nấm hương",
+   "sunflower": "Hướng dương"
+  },
+  "nth": {
+   "3": "Lần ghi thứ 3",
+   "11": "Lần ghi thứ 11",
+   "18": "Lần ghi thứ 18",
+   "21": "Lần ghi thứ 21"
+  },
+  "mode": {
+   "clear": "Nắng",
+   "storm": "Bão"
+  },
+  "caps": [
+   "Mỗi ngày ghi một lần, cây lớn",
+   "Mỗi lần ghi, cây đổi khác một chút",
+   "Trồng rồi mới biết là cây gì",
+   "Một ngày của cây trôi cùng bạn",
+   "Nắng thong thả, Bão nghiêm túc",
+   "Cây đã trồng ở lại cùng bạn",
+   "Mục tiêu hôm nay ở màn hình chính"
+  ],
+  "grow": [
+   "Mỗi lần ghi đều thấy được",
+   "Mỗi lần ghi, cây đổi khác một chút. Không phải chờ đến giai đoạn sau.",
+   "Bồ công anh, hướng dương, lúa, xương rồng lê gai và nấm hương, vẽ từ bản quét 3D của mẫu thật. Mỗi loài có cách chăm riêng.",
+   "Xoay bằng ngón tay, chạm vào lá, thổi cho hạt bồ công anh bay đi."
+  ],
+  "seed": [
+   "Chọn một trong ba gói hạt giống. Càng ghi nhiều, càng rõ đó là cây gì. Chặng dài hơn có thể cho hạt hiếm hơn."
+  ],
+  "two": [
+   "Hai khu vườn",
+   "Nắng: lỡ nhiều ngày, cây cũng chỉ ngủ và chờ bạn.",
+   "Bão: lỡ nhiều ngày, cây sẽ héo. Bắt đầu chăm lại trong vòng 72 giờ rồi ghi 3 lần liên tiếp, cây sẽ hồi. Tối đa hai lần trong 30 ngày."
+  ],
+  "end": [
+   "Một chặng dài từ 7 đến 365 ngày. Giữ được từ 60% trở lên, cây sẽ được xếp hạng và, tùy cách cây lớn lên, có thêm một tên gọi đặc biệt.",
+   "Cây đã trồng ở lại trong sổ tiêu bản cùng bức ảnh, và có thể chia sẻ thành một tấm hình."
+  ],
+  "calm": [
+   "Nhẹ nhàng thôi",
+   "Mỗi ngày nhắc một lần, chỉ khi có cây đang chờ. Cây trong Bão đang nguy, hoặc cây sắp cho thấy mình là cây gì, sẽ có thông báo riêng.",
+   "Kỳ nghỉ làm thời gian của mọi chậu dừng lại.",
+   "Bầu trời theo giờ và theo mùa. Không bao giờ hỏi bạn đang ở đâu.",
+   "32 ngôn ngữ và năm cỡ chữ.",
+   "Không cần tài khoản. Bản ghi và nhật ký ở lại trên thiết bị của bạn, tệp sao lưu do bạn giữ."
+  ],
+  "widget": "Tiện ích màn hình chính cho thấy ngày tháng, mục tiêu của bạn và cây.",
+  "free": [
+   "Miễn phí, có quảng cáo",
+   "7 ngày đầu mọi thứ đều mở. Sau đó vẫn trồng tiếp miễn phí tối đa 3 chậu.",
+   "Mỗi ngày nhiều nhất một quảng cáo toàn màn hình tự hiện ra, không bao giờ khi bạn đang ghi. Quảng cáo khác chỉ phát khi bạn chọn xem, để cứu cây héo hoặc nhận gói hạt mới.",
+   "Bloom Pass (trả phí: gói đăng ký hoặc mua một lần): không quảng cáo, bao nhiêu chậu tùy thích, cứu cây héo và nhận gói hạt mới ngay.",
+   "Gói đăng ký tự động gia hạn cho đến khi bạn hủy trong tài khoản cửa hàng. Hết 7 ngày đầu cũng không bị trừ tiền."
+  ],
+  "contact": "Liên hệ",
+  "privacy": "Chính sách quyền riêng tư",
+  "terms": "Điều khoản sử dụng"
+ },
+ "th": {
+  "tag": "th",
+  "name": "ไทย",
+  "lead": "ปลูกนิสัยดี",
+  "short": "บันทึกนิสัยวันละครั้ง แล้วต้นไม้ในกระถางดินเผาจะโตไปกับคุณ",
+  "about": "บันทึกนิสัยวันละครั้ง ต้นไม้จะได้รับการดูแลของวันนั้นและเปลี่ยนไปทีละนิดทุกครั้ง ส่วนจะเป็นต้นอะไร ปลูกแล้วถึงจะรู้",
+  "plants": {
+   "dandelion": "แดนดิไลออน",
+   "rice": "ข้าว",
+   "opuntia": "กระบองเพชรใบเสมา",
+   "shiitake": "เห็ดหอม",
+   "sunflower": "ทานตะวัน"
+  },
+  "nth": {
+   "3": "บันทึกครั้งที่ 3",
+   "11": "บันทึกครั้งที่ 11",
+   "18": "บันทึกครั้งที่ 18",
+   "21": "บันทึกครั้งที่ 21"
+  },
+  "mode": {
+   "clear": "ฟ้าใส",
+   "storm": "พายุ"
+  },
+  "caps": [
+   "บันทึกวันละครั้ง ต้นไม้ก็โต",
+   "เปลี่ยนไปนิดหนึ่งทุกครั้งที่บันทึก",
+   "ปลูกแล้วถึงจะรู้ว่าเป็นต้นอะไร",
+   "วันของต้นไม้ผ่านไปพร้อมคุณ",
+   "ฟ้าใสสบาย ๆ พายุเอาจริง",
+   "ต้นที่ปลูกจะอยู่กับคุณ",
+   "เป้าหมายวันนี้บนหน้าจอหลัก"
+  ],
+  "grow": [
+   "เห็นได้ทุกครั้งที่บันทึก",
+   "บันทึกหนึ่งครั้ง ต้นไม้ก็เปลี่ยนไปนิดหนึ่ง ไม่ต้องรอถึงขั้นถัดไป",
+   "แดนดิไลออน ทานตะวัน ข้าว กระบองเพชรใบเสมา และเห็ดหอม วาดจากการสแกน 3 มิติของตัวอย่างจริง แต่ละชนิดมีวิธีดูแลของตัวเอง",
+   "ใช้นิ้วหมุนดู แตะใบไม้ หรือปล่อยเมล็ดแดนดิไลออนให้ปลิวไป"
+  ],
+  "seed": [
+   "เลือกหนึ่งในสามซองเมล็ดพันธุ์ ยิ่งบันทึกมากก็ยิ่งรู้ว่าเป็นต้นอะไร คอร์สที่ยาวกว่าอาจได้เมล็ดที่หายากกว่า"
+  ],
+  "two": [
+   "สวนสองแบบ",
+   "ฟ้าใส: พลาดไปหลายวัน ต้นไม้ก็แค่หลับรอ",
+   "พายุ: ถ้าพลาดหลายวันจะเหี่ยว เริ่มดูแลภายใน 72 ชั่วโมง แล้วบันทึก 3 ครั้งติดกันก็ฟื้นได้ ไม่เกินสองครั้งใน 30 วัน"
+  ],
+  "end": [
+   "คอร์สยาวตั้งแต่ 7 ถึง 365 วัน ทำได้ 60% ขึ้นไป ต้นไม้จะได้เกรด และอาจได้ชื่อพิเศษตามวิธีที่มันเติบโต",
+   "ต้นที่ปลูกจะอยู่ในสมุดพรรณไม้พร้อมรูปถ่าย และแชร์เป็นภาพได้"
+  ],
+  "calm": [
+   "สบาย ๆ",
+   "เตือนวันละครั้ง เฉพาะวันที่มีต้นไม้รออยู่ ถ้าต้นในพายุกำลังแย่ หรือต้นไหนใกล้เผยว่าเป็นต้นอะไร จะแจ้งแยกต่างหาก",
+   "ลาพักเมื่อไร เวลาของทุกกระถางก็หยุด",
+   "ท้องฟ้าเปลี่ยนตามเวลาและฤดูกาล ไม่เคยถามว่าคุณอยู่ที่ไหน",
+   "32 ภาษา และตัวอักษร 5 ขนาด",
+   "ไม่ต้องมีบัญชี บันทึกและไดอารี่อยู่ในเครื่องของคุณ ไฟล์สำรองก็เป็นของคุณ"
+  ],
+  "widget": "วิดเจ็ตหน้าจอหลักแสดงวันที่ เป้าหมาย และต้นไม้ของคุณ",
+  "free": [
+   "ใช้ฟรี มีโฆษณา",
+   "7 วันแรกใช้ได้ทุกอย่าง หลังจากนั้นปลูกต่อได้ฟรีสูงสุด 3 กระถาง",
+   "โฆษณาเต็มจอที่ขึ้นเองมีอย่างมากวันละครั้ง และไม่ขึ้นระหว่างที่บันทึก โฆษณาอื่นจะเล่นเมื่อคุณเลือกดูเท่านั้น เพื่อช่วยต้นที่เหี่ยวหรือรับซองใหม่",
+   "Bloom Pass (เสียเงิน: สมัครสมาชิกหรือซื้อครั้งเดียว): ไม่มีโฆษณา ปลูกกี่กระถางก็ได้ ช่วยต้นที่เหี่ยวและรับซองใหม่ได้ทันที",
+   "การสมัครสมาชิกจะต่ออายุอัตโนมัติจนกว่าจะยกเลิกในบัญชีร้านค้าแอปของคุณ ครบ 7 วันแรกแล้วก็ไม่มีการเรียกเก็บเงิน"
+  ],
+  "contact": "ติดต่อเรา",
+  "privacy": "นโยบายความเป็นส่วนตัว",
+  "terms": "ข้อกำหนดการใช้งาน"
+ },
+ "hi": {
+  "tag": "hi",
+  "name": "हिन्दी",
+  "lead": "आदतों का बाग़",
+  "short": "दिन में एक बार आदत रिकॉर्ड करें, और मिट्टी के गमले का पौधा बढ़ता है।",
+  "about": "दिन में एक बार आदत रिकॉर्ड करें। पौधे को उस दिन की देखभाल मिलती है और वह हर बार थोड़ा बदलता है। पौधा कौन-सा है, यह उगाने पर पता चलता है।",
+  "plants": {
+   "dandelion": "सिंहपर्णी",
+   "rice": "धान",
+   "opuntia": "नागफनी",
+   "shiitake": "शिटाके मशरूम",
+   "sunflower": "सूरजमुखी"
+  },
+  "nth": {
+   "3": "रिकॉर्ड नंबर 3",
+   "11": "रिकॉर्ड नंबर 11",
+   "18": "रिकॉर्ड नंबर 18",
+   "21": "रिकॉर्ड नंबर 21"
+  },
+  "mode": {
+   "clear": "धूप",
+   "storm": "तूफ़ान"
+  },
+  "caps": [
+   "दिन में एक रिकॉर्ड, और पौधा बढ़ा",
+   "हर रिकॉर्ड से थोड़ा बदलाव",
+   "कौन-सा पौधा है, उगाकर जानें",
+   "उसका दिन आपके दिन के साथ",
+   "धूप में आराम, तूफ़ान में पूरी लगन",
+   "उगाया हुआ पौधा आपके पास रहता है",
+   "आज का लक्ष्य होम स्क्रीन पर"
+  ],
+  "grow": [
+   "हर रिकॉर्ड दिखता है",
+   "हर रिकॉर्ड से पौधा थोड़ा बदलता है। अगले चरण का इंतज़ार नहीं करना पड़ता।",
+   "सिंहपर्णी, सूरजमुखी, धान, नागफनी और शिटाके मशरूम, असली नमूनों के 3D स्कैन से बनाए गए। हर प्रजाति की देखभाल अलग है।",
+   "उँगली से घुमाएँ, पत्ती को छुएँ, सिंहपर्णी के बीज उड़ाएँ।"
+  ],
+  "seed": [
+   "बीज के तीन पैकेटों में से एक चुनें। रिकॉर्ड बढ़ने के साथ पता चलता है कि पौधा कौन-सा है। लंबे कोर्स में दुर्लभ बीज मिल सकते हैं।"
+  ],
+  "two": [
+   "दो बाग़",
+   "धूप: कई दिन छूटें तो भी पौधा बस सो जाता है और इंतज़ार करता है।",
+   "तूफ़ान: कई दिन छूटें तो पौधा मुरझा जाता है। 72 घंटे के अंदर देखभाल शुरू करके लगातार 3 बार रिकॉर्ड करें तो वह फिर हरा हो जाता है। ऐसा 30 दिन में दो बार तक हो सकता है।"
+  ],
+  "end": [
+   "कोर्स 7 से 365 दिन का होता है। 60% या उससे ज़्यादा निभाने पर पौधे को ग्रेड मिलता है और, वह कैसे बढ़ा इसके हिसाब से, एक ख़ास नाम भी।",
+   "उगाया हुआ पौधा अपनी फ़ोटो के साथ एल्बम में रहता है, और उसे तस्वीर के रूप में शेयर किया जा सकता है।"
+  ],
+  "calm": [
+   "सुकून से",
+   "रोज़ का रिमाइंडर एक ही, वह भी तभी जब पौधा इंतज़ार में हो। तूफ़ान में ख़तरे में पड़े पौधे की, या जिसकी पहचान खुलने वाली हो उसकी, सूचना अलग से आती है।",
+   "छुट्टी लेने पर सभी गमलों का समय रुक जाता है।",
+   "आसमान समय और ऋतु के साथ बदलता है। ऐप कभी नहीं पूछता कि आप कहाँ हैं।",
+   "32 भाषाएँ और टेक्स्ट के पाँच साइज़।",
+   "कोई अकाउंट नहीं। रिकॉर्ड और डायरी आपके डिवाइस पर रहते हैं, और बैकअप फ़ाइल आपके पास।"
+  ],
+  "widget": "होम स्क्रीन विजेट पर तारीख़, आपका लक्ष्य और पौधा दिखता है।",
+  "free": [
+   "मुफ़्त, विज्ञापनों के साथ",
+   "पहले 7 दिन सब कुछ खुला रहता है। उसके बाद 3 गमले तक मुफ़्त में चलते रहते हैं।",
+   "अपने-आप आने वाला फ़ुल-स्क्रीन विज्ञापन दिन में ज़्यादा से ज़्यादा एक, रिकॉर्ड करते समय कभी नहीं। बाक़ी विज्ञापन तभी चलते हैं जब आप उन्हें चुनें, पौधा बचाने या नए पैकेट लेने के लिए।",
+   "Bloom Pass (सशुल्क: सब्सक्रिप्शन या एक बार की ख़रीदारी): कोई विज्ञापन नहीं, जितने चाहें उतने गमले, मुरझाया पौधा बचाना और नए पैकेट लेना तुरंत।",
+   "सब्सक्रिप्शन अपने-आप रिन्यू होता है, जब तक आप उसे अपने स्टोर अकाउंट में रद्द न करें। पहले 7 दिन पूरे होने पर कोई पैसा नहीं कटता।"
+  ],
+  "contact": "संपर्क करें",
+  "privacy": "प्राइवेसी पॉलिसी",
+  "terms": "सेवा की शर्तें"
+ },
+ "fil": {
+  "tag": "fil",
+  "name": "Filipino",
+  "lead": "Hardin ng Gawi",
+  "short": "I-record ang gawi mo araw-araw, at lalago ang halaman sa pasong luwad.",
+  "about": "I-record ang gawi mo araw-araw, at lalago ang halaman sa pasong luwad.",
+  "plants": {
+   "dandelion": "Dandelion",
+   "rice": "Palay",
+   "opuntia": "Prickly Pear Cactus",
+   "shiitake": "Shiitake",
+   "sunflower": "Mirasol"
+  },
+  "nth": {
+   "3": "Ika-3 record",
+   "11": "Ika-11 record",
+   "18": "Ika-18 record",
+   "21": "Ika-21 record"
+  },
+  "mode": {
+   "clear": "Maaliwalas",
+   "storm": "Bagyo"
+  },
+  "caps": [
+   "Isang record sa isang araw, lalago ito",
+   "Bahagyang nagbabago sa bawat record",
+   "Alagaan para malaman kung ano ito",
+   "Sabay lumilipas ang araw ninyo",
+   "Maaliwalas para kalmado, Bagyo para seryoso",
+   "Kasama mo pa rin ang inalagaan mo",
+   "Layunin ngayong araw sa home screen"
+  ],
+  "grow": [
+   "Kita ang bawat record",
+   "Bahagyang nagbabago ang halaman sa bawat record. Hindi kailangang hintayin ang susunod na yugto.",
+   "Dandelion, mirasol, palay, prickly pear cactus, at shiitake, iginuhit mula sa 3D scan ng mga totoong halimbawa. May sariling paraan ng pag-aalaga ang bawat isa.",
+   "Iikot gamit ang daliri, hipuin ang dahon, paliparin ang mga binhi ng dandelion."
+  ],
+  "seed": [
+   "Pumili ng isa sa tatlong sobre ng binhi. Habang dumarami ang record, lumilinaw kung ano ito. Mas bihirang binhi ang maaaring lumabas sa mas mahabang program."
+  ],
+  "two": [
+   "Dalawang hardin",
+   "Maaliwalas: kahit ilang araw ang nalaktawan, natutulog lang ang halaman at naghihintay.",
+   "Bagyo: kapag ilang araw ang nalaktawan, nalalanta ito. Simulan ang pag-aalaga sa loob ng 72 oras, saka mag-record nang 3 beses na sunod-sunod, at babalik ang sigla nito. Hanggang dalawang beses sa loob ng 30 araw."
+  ],
+  "end": [
+   "Tumatagal ang program nang 7 hanggang 365 araw. Kapag nagawa mo ang 60% o higit pa, may grado ang halaman at, depende sa paglaki nito, espesyal na pangalan.",
+   "Mananatili sa mga specimen ang inalagaan mo, kasama ang larawan nito, at puwede itong ibahagi bilang larawan."
+  ],
+  "calm": [
+   "Kalmado lang",
+   "Isang paalala araw-araw, kapag may halamang naghihintay lang. May sariling abiso ang halamang nanganganib sa Bagyo, o ang malapit nang magpakita kung ano ito.",
+   "Pinahihinto ng bakasyon ang oras ng lahat ng paso.",
+   "Sumusunod ang langit sa oras at sa panahon ng taon. Hindi nito itatanong kung nasaan ka.",
+   "32 wika at limang laki ng text.",
+   "Walang account. Nasa device mo ang mga record at diary, at sa iyo ang backup file."
+  ],
+  "widget": "Ipinapakita ng widget sa home screen ang petsa, ang layunin mo, at ang halaman.",
+  "free": [
+   "Libre, may ads",
+   "Bukas ang lahat sa unang 7 araw. Pagkatapos, libre ka pa ring makakapag-alaga ng hanggang 3 paso.",
+   "Isang full-screen ad lang sa isang araw ang kusang lumalabas, at hindi kailanman habang nagre-record. Lalabas lang ang ibang ads kapag pinili mo, para buhayin ang nalantang halaman o kumuha ng bagong sobre.",
+   "Bloom Pass (may bayad: subscription o isang beses na pagbili): walang ads, kahit ilang paso, at agad na buhayin ang nalantang halaman o kumuha ng bagong sobre.",
+   "Awtomatikong nagre-renew ang subscription hanggang kanselahin mo ito sa account mo sa store. Walang sisingilin kapag natapos ang unang 7 araw."
+  ],
+  "contact": "Makipag-ugnayan",
+  "privacy": "Patakaran sa privacy",
+  "terms": "Mga tuntunin"
+ },
+ "ar": {
+  "tag": "ar",
+  "name": "العربية",
+  "rtl": true,
+  "lead": "حديقة العادات",
+  "short": "مع تسجيل عادتك مرة في اليوم، تكبر النبتة في أصيص الفخار.",
+  "about": "مع تسجيل عادتك مرة في اليوم، تنال النبتة رعاية ذلك اليوم وتتغير قليلًا في كل مرة. أما اسمها، فيظهر مع نموها.",
+  "plants": {
+   "dandelion": "الهندباء البرية",
+   "rice": "الأرز",
+   "opuntia": "التين الشوكي",
+   "shiitake": "فطر الشيتاكي",
+   "sunflower": "دوّار الشمس"
+  },
+  "nth": {
+   "3": "التسجيل رقم 3",
+   "11": "التسجيل رقم 11",
+   "18": "التسجيل رقم 18",
+   "21": "التسجيل رقم 21"
+  },
+  "mode": {
+   "clear": "صحو",
+   "storm": "عاصفة"
+  },
+  "caps": [
+   "تسجيل واحد في اليوم، وتكبر",
+   "كل تسجيل يغيّرها قليلًا",
+   "اسمها يظهر مع نموها",
+   "يومها يمضي مع يومك",
+   "صحو للراحة، وعاصفة للجدّ",
+   "ما نما يبقى معك",
+   "هدف اليوم على الشاشة الرئيسية"
+  ],
+  "grow": [
+   "أثر كل تسجيل ظاهر",
+   "كل تسجيل يغيّر النبتة قليلًا. لا حاجة إلى انتظار المرحلة التالية.",
+   "الهندباء البرية ودوّار الشمس والأرز والتين الشوكي وفطر الشيتاكي، مرسومة من مسح ثلاثي الأبعاد لعينات حقيقية. ولكل نوع طريقته في الرعاية.",
+   "يمكن تدويرها بالإصبع، ولمس أوراقها، وإطلاق بذور الهندباء في الهواء."
+  ],
+  "seed": [
+   "الاختيار بين ثلاثة ظروف من البذور. ومع تراكم التسجيلات يتضح نوع النبتة. وقد تحمل الرحلات الأطول بذورًا أندر."
+  ],
+  "two": [
+   "حديقتان",
+   "صحو: حتى عند غياب عدة أيام، تنام النبتة وتنتظر فقط.",
+   "عاصفة: عند غياب عدة أيام، تذبل النبتة. وإذا بدأت الرعاية خلال 72 ساعة وتلتها 3 تسجيلات متتالية، تعود إليها الحياة. ويمكن ذلك مرتين على الأكثر خلال 30 يومًا."
+  ],
+  "end": [
+   "الرحلة من 7 أيام إلى 365 يومًا. وعند الالتزام بنسبة 60% أو أكثر تنال النبتة تقديرًا، وقد تنال اسمًا مميزًا بحسب طريقة نموها.",
+   "ما نما يبقى في الألبوم مع صورته، ويمكن مشاركته كصورة."
+  ],
+  "calm": [
+   "بهدوء",
+   "تذكير يومي واحد، وفقط حين تكون هناك نبتة تنتظر. أما النبتة المهددة في العاصفة، أو التي توشك أن تكشف ما هي، فلها إشعار خاص بها.",
+   "الإجازة توقف الوقت لكل النبتات.",
+   "السماء تتبع الساعة والفصل. ولا يسأل التطبيق أبدًا عن موقعك.",
+   "32 لغة وخمسة أحجام للنص.",
+   "لا حاجة إلى حساب. تبقى السجلات واليوميات على جهازك، وملف النسخة الاحتياطية ملكك."
+  ],
+  "widget": "تعرض أداة الشاشة الرئيسية التاريخ وهدفك والنبتة.",
+  "free": [
+   "مجاني، مع إعلانات",
+   "في أول 7 أيام كل شيء مفتوح. وبعدها يمكن الاستمرار مجانًا في رعاية حتى 3 نبتات.",
+   "إعلان واحد بملء الشاشة في اليوم على الأكثر يظهر تلقائيًا، ولا يظهر أبدًا أثناء التسجيل. أما الإعلانات الأخرى فتُعرض عند اختيارها فقط، لإنقاذ نبتة ذابلة أو للحصول على ظروف جديدة.",
+   "باقة Bloom Pass (مدفوعة: اشتراك أو شراء لمرة واحدة): بلا إعلانات، ونبتات بلا حدود، وإنقاذ النبتة الذابلة وظروف بذور جديدة فورًا.",
+   "يتجدد الاشتراك تلقائيًا حتى إلغائه من حسابك في المتجر. ولا يُخصم أي مبلغ عند انتهاء أول 7 أيام."
+  ],
+  "contact": "تواصل معنا",
+  "privacy": "سياسة الخصوصية",
+  "terms": "شروط الاستخدام"
+ },
+ "he": {
+  "tag": "he",
+  "name": "עברית",
+  "rtl": true,
+  "lead": "גינת הרגלים",
+  "short": "רושמים את ההרגל פעם ביום, והצמח בעציץ החרס גדל יחד איתך.",
+  "about": "רושמים את ההרגל פעם ביום. הצמח מקבל את הטיפול של אותו יום, ובכל פעם משתנה קצת. איזה צמח זה? מגלים כשהוא גדל.",
+  "plants": {
+   "dandelion": "שן הארי",
+   "rice": "אורז",
+   "opuntia": "צבר",
+   "shiitake": "שיטאקי",
+   "sunflower": "חמנייה"
+  },
+  "nth": {
+   "3": "הרישום ה-3",
+   "11": "הרישום ה-11",
+   "18": "הרישום ה-18",
+   "21": "הרישום ה-21"
+  },
+  "mode": {
+   "clear": "בהיר",
+   "storm": "סערה"
+  },
+  "caps": [
+   "רישום אחד ביום, והוא גדל",
+   "כל רישום משנה אותו קצת",
+   "מגדלים ומגלים איזה צמח זה",
+   "היום שלו עובר יחד עם שלך",
+   "בהיר בנחת, סערה ברצינות",
+   "מה שגידלת נשאר איתך",
+   "המטרה של היום במסך הבית"
+  ],
+  "grow": [
+   "רואים כל רישום",
+   "כל רישום משנה קצת את הצמח. לא צריך לחכות לשלב הבא.",
+   "שן הארי, חמנייה, אורז, צבר ושיטאקי, מצוירים לפי סריקות תלת-ממד של דגימות אמיתיות. לכל מין יש טיפול משלו.",
+   "אפשר לסובב באצבע, לגעת בעלה ולהעיף את זרעי שן הארי."
+  ],
+  "seed": [
+   "בוחרים אחת משלוש מעטפות זרעים. ככל שהרישומים מצטברים, מתגלה מה זה. במסלולים ארוכים אפשר לקבל זרעים נדירים יותר."
+  ],
+  "two": [
+   "שתי גינות",
+   "בהיר: גם אם מדלגים על כמה ימים, הצמח רק נרדם ומחכה.",
+   "סערה: אם מדלגים על כמה ימים, הצמח נובל. מתחילים לטפל בו בתוך 72 שעות ורושמים 3 פעמים ברצף, והוא מתאושש. זה אפשרי עד פעמיים ב-30 ימים."
+  ],
+  "end": [
+   "מסלול נמשך 7 עד 365 ימים. אם עומדים ב-60% ממנו או יותר, הצמח מקבל ציון, ולפי הדרך שבה גדל אולי גם שם מיוחד.",
+   "מה שצמח נשאר באלבום עם התמונה שלו, ואפשר לשתף אותו כתמונה."
+  ],
+  "calm": [
+   "בנחת",
+   "תזכורת יומית אחת, ורק כשיש צמח שמחכה. על צמח בסכנה בסערה, או על צמח שזהותו עומדת להתגלות, מגיעה התראה נפרדת.",
+   "חופשה עוצרת את הזמן לכל העציצים.",
+   "השמיים עוקבים אחרי השעה והעונה. האפליקציה אף פעם לא מבקשת את המיקום שלך.",
+   "32 שפות וחמישה גדלים של טקסט.",
+   "אין חשבון. הרישומים והיומן נשארים במכשיר שלך, וקובץ הגיבוי שייך לך."
+  ],
+  "widget": "וידג׳ט במסך הבית מראה את התאריך, את המטרה ואת הצמח.",
+  "free": [
+   "בחינם, עם פרסומות",
+   "ב-7 הימים הראשונים הכול פתוח. אחר כך אפשר להמשיך לגדל בחינם עד 3 עציצים.",
+   "לכל היותר פרסומת אחת במסך מלא ביום מופיעה מעצמה, ואף פעם לא בזמן רישום. פרסומות אחרות מוצגות רק אם בוחרים בהן, כדי להחיות צמח נבול או לקבל מעטפות חדשות.",
+   "עם Bloom Pass (בתשלום: מינוי או רכישה חד-פעמית): בלי פרסומות, עציצים כמה שרוצים, החייאת צמח נבול ומעטפות חדשות מיד.",
+   "המינוי מתחדש אוטומטית עד לביטול בחשבון החנות שלך. בסוף 7 הימים הראשונים אין חיוב."
+  ],
+  "contact": "יצירת קשר",
+  "privacy": "מדיניות פרטיות",
+  "terms": "תנאי שימוש"
+ }
+}

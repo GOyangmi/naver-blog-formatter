@@ -7,13 +7,16 @@ export const publicName = 'jaesic';
 export const links = {
   app: { site: 'https://byeongyeokfit.com/', stores: [['App Store', 'https://apps.apple.com/kr/app/id6789924626'], ['Google Play', 'https://play.google.com/store/apps/details?id=com.subpathlabo.byeongyeokfit']] },
   robin: { stores: [['App Store', { ko: 'https://apps.apple.com/kr/app/id6850967901', en: 'https://apps.apple.com/app/id6850967901' }], ['Google Play', 'https://play.google.com/store/apps/details?id=com.subpathlabo.blackhall']] },
+  // Not in the stores yet. With the first address here its buttons, "Out now" on the home page and the 32 introduction pages change by themselves:
+  // ['Google Play', 'https://play.google.com/store/apps/details?id=com.subpathlab.bloomorgloom'], ['App Store', 'https://apps.apple.com/app/id…']
+  bloom: { stores: [] },
   game: { site: 'https://superjumpchallenger.com/', stores: [['Steam', 'https://store.steampowered.com/app/5496430/PENGULP/']] }
 };
 
 export const content = {
   ko: {
     title: 'Subpath Laboratory | 앱·게임 개발',
-    description: '서브패스 래버러토리는 앱과 게임을 만드는 1인 개발 스튜디오입니다. 병역핏과 의적 블랙홀을 출시했고, PENGULP를 준비하고 있습니다.',
+    description: '서브패스 래버러토리는 앱과 게임을 만드는 1인 개발 스튜디오입니다. 병역핏과 의적 블랙홀을 출시했고, PENGULP와 Bloom or Gloom(블룸글룸)을 준비하고 있습니다.',
     skip: '본문으로 건너뛰기', nav: ['프로젝트', '소개', '문의'],
     intro: '앱·게임 개발 스튜디오',
     projects: '앱과 게임',
@@ -41,6 +44,14 @@ export const content = {
       note: '유료 상품과 확률형 아이템이 들어 있습니다. 출시일은 바뀔 수 있습니다.',
       link: 'PENGULP 사이트', caption: '실제 게임 화면',
       alts: ['PENGULP에서 왕관을 쓴 물범 대왕이 눈 덮인 마을에서 펭귄들을 쫓는 화면']
+    },
+    bloom: {
+      category: '습관 기록 앱', status: ['곧 출시', '출시'], name: 'Bloom or Gloom', subtitle: '블룸 오어 글룸',
+      description: '하루 한 번 습관을 기록하면 토분 속 3D 식물이 그만큼 자랍니다. 무슨 식물인지는 키워 봐야 압니다.',
+      features: ['기록할 때마다 조금씩 달라지는 민들레, 해바라기, 벼, 부채선인장, 표고', '놓쳐도 잠들어 기다리는 맑음, 놓치면 시드는 폭풍', '계정 없이 기기에만 남는 기록과 32개 언어'],
+      note: '광고와 유료 상품이 들어 있습니다.',
+      link: 'Bloom or Gloom 소개', caption: '실제 앱 화면 · 예시 데이터',
+      alts: ['Bloom or Gloom 오늘 화면: 활짝 핀 해바라기와 기록하기 버튼', 'Bloom or Gloom에서 21번의 기록으로 민들레의 정체가 드러난 화면', 'Bloom or Gloom 표본첩: 완주한 해바라기와 민들레']
     },
     aboutTitle: '소개',
     about: `Subpath Laboratory는 ${publicName}이 운영하는 1인 앱·게임 개발 스튜디오입니다.`,
@@ -70,7 +81,7 @@ export const content = {
   },
   en: {
     title: 'Subpath Laboratory | Apps & Games',
-    description: 'Subpath Laboratory is a one-person app and game studio. Byeongyeokfit and Robin Black Hole are out now, and PENGULP is on the way.',
+    description: 'Subpath Laboratory is a one-person app and game studio. Byeongyeokfit and Robin Black Hole are out now, and PENGULP and Bloom or Gloom are on the way.',
     skip: 'Skip to content', nav: ['Projects', 'About', 'Contact'],
     intro: 'App and game development',
     projects: 'Apps and games',
@@ -97,6 +108,14 @@ export const content = {
       note: 'Contains in-app purchases, including random items. The release date may change.',
       link: 'Visit PENGULP', caption: 'Actual gameplay',
       alts: ['PENGULP gameplay: a crowned Seal King chasing penguins through a snowy town']
+    },
+    bloom: {
+      category: 'Habit tracker', status: ['Coming soon', 'Out now'], name: 'Bloom or Gloom',
+      description: 'Record your habit once a day, and the 3D plant in the clay pot grows with you. What it is, you find out by growing it.',
+      features: ['Dandelion, sunflower, rice, prickly pear and shiitake that change a little with every record', 'Clear, where a missed plant sleeps and waits, or Storm, where it withers', 'No account, records that stay on your device, and 32 languages'],
+      note: 'Contains ads and in-app purchases.',
+      link: 'About Bloom or Gloom', caption: 'Actual app screens · Sample data',
+      alts: ['Bloom or Gloom today screen with a sunflower in bloom and the Record button', 'Bloom or Gloom telling that 21 records grew a dandelion', 'Bloom or Gloom specimen book with a finished sunflower and dandelion']
     },
     aboutTitle: 'About',
     about: `Subpath Laboratory is a one-person app and game studio run by ${publicName}.`,

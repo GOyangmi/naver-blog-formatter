@@ -4,7 +4,8 @@ import { fileURLToPath } from 'node:url';
 import { content, domain, email, links } from './content.mjs';
 import { contentPolicy } from './security.mjs';
 import { preparePublish } from './publish.mjs';
-import { bloomPages } from './bloom-or-gloom.mjs';
+import { bloomIntro, introPaths, words } from './bloom-intro.mjs';
+import { bloomIntroPages, bloomPages } from './bloom-or-gloom.mjs';
 import { robinPages } from './robin-black-hole.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -70,8 +71,8 @@ function shell(lang, body, { privacy = false, missing = false } = {}) {
 `;
 }
 
-function shots(files, alts, width, height) {
-  return files.map((file, index) => `<a href="./assets/products/${file}"><img src="./assets/products/${file}" width="${width}" height="${height}" alt="${escape(alts[index])}"></a>`).join('');
+function shots(files, alts, width, height, folder = 'assets/products') {
+  return files.map((file, index) => `<a href="./${folder}/${file}"><img src="./${folder}/${file}" width="${width}" height="${height}" alt="${escape(alts[index])}"></a>`).join('');
 }
 
 function project(lang, id, project, figure, { stores, site }, wide = false) {
@@ -86,7 +87,7 @@ function project(lang, id, project, figure, { stores, site }, wide = false) {
             <p class="project-description">${project.description}</p>
             <ul>${project.features.map((feature) => `<li>${feature}</li>`).join('')}</ul>
             <p class="note">${project.note}</p>
-            <p class="stores">${stores.map(([name, url]) => `<a href="${escape(url[lang] ?? url)}" aria-label="${escape(`${project.name} ${name}`)}">${name}</a>`).join('')}</p>
+            ${stores.length ? `<p class="stores">${stores.map(([name, url]) => `<a href="${escape(url[lang] ?? url)}" aria-label="${escape(`${project.name} ${name}`)}">${name}</a>`).join('')}</p>` : ''}
             <a class="text-link" href="${site}">${project.link}<span aria-hidden="true"> ↗</span></a>
           </div>
         </article>`;
@@ -105,6 +106,7 @@ function home(lang) {
         ${project(lang, 'app', t.app, `<div class="phone-screens">${shots(['byeongyeokfit-home.webp', 'byeongyeokfit-lessons.webp', 'byeongyeokfit-workout.webp'], t.app.alts, 660, 1434)}</div>`, links.app)}
         ${project(lang, 'robin', t.robin, `<div class="phone-screens">${shots(['boss', 'clean', 'promotion'].map((name) => `robin-${name}-${lang}.webp`), t.robin.alts, 720, 1280)}</div>`, { ...links.robin, site: `./robin-black-hole/${paths[lang]}` })}
         ${project(lang, 'game', t.game, `<div class="game-screen">${shots(['pengulp-gameplay.webp'], t.game.alts, 1280, 720)}</div>`, links.game, true)}
+        ${project(lang, 'bloom', { ...t.bloom, status: t.bloom.status[links.bloom.stores.length ? 1 : 0] }, `<div class="phone-screens">${shots(['today', 'reveal', 'book'].map((name) => `${name}-${lang}.webp`), t.bloom.alts, 640, 1192, 'bloom-or-gloom/media')}</div>`, { ...links.bloom, site: `./bloom-or-gloom/${introPaths[lang]}` }, true)}
       </div>
     </section>
     <section id="about" class="about info-row" aria-labelledby="about-title">
@@ -137,10 +139,11 @@ for (const lang of ['ko', 'en']) {
   await writeFile(`${root}${paths[lang]}`, home(lang));
   await writeFile(`${root}${privacyPaths[lang]}`, privacy(lang));
 }
+for (const id of Object.keys(words)) await writeFile(`${root}bloom-or-gloom/${introPaths[id]}`, bloomIntro(id, { domain, email, stores: links.bloom.stores }));
 await writeFile(`${root}404.html`, shell('ko', `<main id="main" class="wrap document"><p class="eyebrow">404</p><h1>${content.ko.notFound}</h1><p>${content.ko.notFoundBody}</p><a class="text-link" href="/">${content.ko.back}</a><p lang="en">${content.en.notFoundBody}</p></main>`, { missing: true }));
 await writeFile(`${root}CNAME`, `${domain}\n`);
 await writeFile(`${root}robots.txt`, `# Search indexing and AI-assisted information retrieval are allowed.\n# Content use: ${origin}/privacy-en.html#content-use\nUser-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
-await writeFile(`${root}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'en.html', 'privacy.html', 'privacy-en.html', ...robinPages, ...bloomPages].map((path) => `  <url><loc>${origin}/${path}</loc></url>`).join('\n')}\n</urlset>\n`);
-console.log(`Built 5 pages for ${origin}`);
+await writeFile(`${root}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'en.html', 'privacy.html', 'privacy-en.html', ...robinPages, ...bloomIntroPages.map((path) => path.replace(/index\.html$/, '')), ...bloomPages].map((path) => `  <url><loc>${origin}/${path}</loc></url>`).join('\n')}\n</urlset>\n`);
+console.log(`Built ${5 + bloomIntroPages.length} pages for ${origin}`);
 await preparePublish(root, `${root}docs`);
 console.log('Prepared allowlisted GitHub Pages /docs output');
