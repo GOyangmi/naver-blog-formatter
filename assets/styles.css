@@ -34,17 +34,14 @@ h2 { font-size: 20px; line-height: 1.5; font-weight: 650; }
 .projects { border-top: 1px solid var(--line); padding-top: 28px; padding-bottom: 56px; }
 .projects > h2 { margin-bottom: 24px; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
-.app-screens, .game-screen { height: 328px; display: flex; align-items: center; justify-content: center; background: #f1f5f2; }
-.app-screens { gap: 22px; padding: 22px; }
-.app-screens a { display: block; height: 100%; min-width: 0; }
-.app-screens img { height: 100%; width: auto; border: 1px solid #d6ddda; object-fit: contain; }
-.game-screen { background: #e8edf0; }
-.game-screen img { width: 100%; height: 100%; object-fit: contain; }
+.phone-screens { height: 328px; display: flex; align-items: center; justify-content: center; gap: 16px; padding: 20px; background: #f1f5f2; }
+.phone-screens a { display: block; min-width: 0; }
+.phone-screens img { max-height: 288px; width: auto; border-radius: 8px; }
+.game-screen img { width: 100%; }
 figcaption { margin-top: 8px; color: var(--muted); font-size: 12px; }
 .project-copy { padding-top: 23px; }
 .project.wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 0 48px; align-items: center; border-top: 1px solid var(--line); padding-top: 40px; }
 .wide .project-copy { padding-top: 0; }
-.robin-art { display: block; }
 .project-meta { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
 .status { color: var(--accent); }
 h3 { font-size: 30px; line-height: 1.25; margin-top: 12px; }
@@ -54,6 +51,9 @@ ul { padding-left: 20px; margin: 18px 0; font-size: 14px; color: #384542; }
 li + li { margin-top: 5px; }
 li::marker { color: #75877d; }
 .note { font-size: 12px; color: var(--muted); margin-top: 16px; }
+.stores { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.stores a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 6px; background: var(--accent); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; }
+.stores a:hover { background: var(--ink); color: #fff; }
 .text-link { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 20px; color: var(--accent); font-weight: 600; font-size: 15px; text-decoration: underline; }
 .info-row { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; border-top: 1px solid var(--line); padding: 34px 0; }
 .info-row > div { max-width: 580px; }
@@ -85,8 +85,7 @@ li::marker { color: #75877d; }
   .project + .project { padding-top: 32px; border-top: 1px solid var(--line); }
   .project.wide { grid-template-columns: minmax(0, 1fr); }
   .wide .project-copy { padding-top: 18px; }
-  .app-screens { height: 340px; gap: 20px; padding: 20px; }
-  .game-screen { height: auto; aspect-ratio: 16 / 9; }
+  .phone-screens { height: auto; gap: 10px; padding: 16px; }
   .project-copy { padding-top: 18px; }
   .projects { padding-bottom: 36px; }
   .info-row { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-block: 28px; }
@@ -96,6 +95,6 @@ li::marker { color: #75877d; }
 }
 @media (max-width: 360px) {
   .wrap { width: calc(100% - 32px); }
-  .app-screens { height: 295px; gap: 14px; padding: 16px; }
+  .phone-screens { gap: 8px; padding: 12px; }
   nav { gap: 20px; }
 }

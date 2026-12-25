@@ -39,6 +39,10 @@ h1 img { width: 100%; margin: 12px 0 0 -8px; }
 .tag img { width: 88%; margin-left: -6px; }
 .lead span, .bye span { display: block; text-wrap: balance; }
 .lead { margin-top: 14px; font-size: 19px; font-weight: 700; text-shadow: 0 2px 0 var(--ink), 0 0 18px #0d0628; }
+.stores { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.stores a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; background: var(--yellow); color: var(--ink); font-size: 16px; font-weight: 900; line-height: 1.2; text-shadow: none; text-decoration: none; border: 3px solid var(--ink); }
+.stores a:hover, .stores a:focus-visible { background: #fff; }
+.bye .stores { justify-content: flex-end; }
 
 /* 만화 */
 .story { position: relative; z-index: 1; padding: clamp(28px, 5vw, 72px) clamp(12px, 3vw, 40px); background: var(--ink); }
@@ -177,6 +181,7 @@ h1 img { width: 100%; margin: 12px 0 0 -8px; }
   body { font-size: 17px; }
   .hero { height: max(100svh, 800px); max-height: 980px; }
   .intro { left: 18px; right: 18px; top: 74px; width: auto; text-align: center; }
+  .stores, .bye .stores { justify-content: center; }
   h1 img { width: min(100%, 440px); margin: 8px auto 0; } .tag img { width: min(94%, 400px); margin: auto; }
   .lead { margin-top: 8px; font-size: 16px; }
   .moon { width: min(106vw, 480px); right: 50%; top: auto; bottom: 3%; transform: translateX(50%); }
@@ -206,7 +211,7 @@ h1 img { width: 100%; margin: 12px 0 0 -8px; }
   .people ul { grid-template-columns: repeat(2, 1fr); gap: 30px 10px; }
   .people li { grid-template-rows: 56px 150px auto; }
   .people .t { zoom: 1; } .people .face { width: 140px; height: 150px; }
-  .last { height: 470px; } .last .thief { left: 50%; top: 25%; width: 190px; margin-left: -95px; } .bye { right: 0; top: 7%; text-align: center; }
+  .last { height: 560px; } .last .thief { left: 50%; top: 32%; width: 190px; margin-left: -95px; } .bye { right: 0; top: 7%; text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before { animation: none !important; }

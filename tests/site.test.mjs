@@ -4,7 +4,7 @@ import { readFile, readdir, stat, mkdir, mkdtemp, rm, symlink, writeFile } from 
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import { content, domain, email, publicName } from '../tools/content.mjs';
+import { content, domain, email, links, publicName } from '../tools/content.mjs';
 import { contentPolicy, responseHeaders } from '../tools/security.mjs';
 import { listFiles, preparePublish, publicFiles } from '../tools/publish.mjs';
 import { robinFiles, robinPages } from '../tools/robin-black-hole.mjs';
@@ -13,19 +13,22 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const pages = ['index.html', 'en.html', 'privacy.html', 'privacy-en.html', '404.html'];
 const read = (name) => readFile(resolve(root, name), 'utf8');
 
-test('both languages identify real products and pre-release status', async () => {
+test('both languages show each product with its release status and official store pages', async () => {
   for (const name of ['index.html', 'en.html']) {
     const html = await read(name);
     assert.match(html, /Subpath Laboratory/);
-    assert.match(html, /Freeze Tag/);
-    assert.match(html, /Penguins vs Seals/);
-    assert.match(html, /href="https:\/\/byeongyeokfit.com\/"/);
-    assert.match(html, /href="https:\/\/superjumpchallenger.com\/"/);
-    assert.equal((html.match(/class="status"/g) ?? []).length, 3);
     assert.match(html, /의적 블랙홀/);
+    assert.match(html, /PENGULP/);
+    assert.doesNotMatch(html, /Freeze Tag|Penguins vs Seals|출시 준비 중|개발 중|Preparing for release|in development/);
+    assert.equal((html.match(/class="status"/g) ?? []).length, 3);
+    assert.equal((html.match(name === 'index.html' ? /class="status">출시</g : /class="status">Out now</g) ?? []).length, 2);
+    assert.match(html, name === 'index.html' ? /12월 30일 Steam 출시 예정/ : /Coming to Steam on December 30/);
     assert.ok(html.includes(`href="./robin-black-hole/${name}"`));
-    assert.match(html, name === 'index.html' ? /출시 준비 중/ : /Preparing for release/);
-    assert.doesNotMatch(html, /Plus|스테이지|HD.?2D|App Store|Google Play|다운로드|download now/i);
+    for (const { site, stores } of Object.values(links)) {
+      if (site) assert.ok(html.includes(`href="${site}"`), site);
+      for (const [, url] of stores) assert.ok(html.includes(`href="${url}"`), url);
+    }
+    assert.doesNotMatch(html, /Plus|스테이지|HD.?2D|다운로드|download now/i);
   }
 });
 
@@ -205,7 +208,7 @@ test('the Robin Black Hole pages are self-contained, script-free and fully liste
     const html = await read(file);
     assert.ok(html.includes(`<meta http-equiv="Content-Security-Policy" content="${contentPolicy}">`), file);
     assert.doesNotMatch(html, /<script|<style|\sstyle=|\son\w+\s*=|<iframe|<form|<input|<video|javascript:|<base\b/i, file);
-    if (/(?:index|en)\.html$/.test(file)) assert.doesNotMatch(html, /App Store|Google Play|다운로드|download now/i, file);
+    if (/(?:index|en)\.html$/.test(file)) for (const [, url] of links.robin.stores) assert.ok(html.includes(`href="${url}"`), `${file}: ${url}`);
     assert.equal((html.match(/<h1\b/g) ?? []).length, 1, file);
     assert.match(html, /201-22-70135/);
     for (const [, value] of html.matchAll(/(?:href|src|srcset)="([^"]+)"/g)) {

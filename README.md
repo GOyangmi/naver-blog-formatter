@@ -29,10 +29,12 @@ The old blog is preserved in Git history. The operator also has a byte-verified 
 
 ## Content and assets
 
-- Byeongyeokfit: pre-release military-life organizer. Screenshots are the project's September 28, 2026 QA/demo images, not live personal information.
-- Freeze Tag: Penguins vs Seals: pre-release multiplayer game. Actual gameplay image from `https://superjumpchallenger.com/img/shot-1.webp`, accessed October 8, 2026.
-- 의적 블랙홀 (Robin Black Hole): pre-release pixel-art idle RPG. Artwork is the game's own; clips are actual gameplay recorded on December 23, 2026.
-- Product dates, store availability, subscriptions, unverified statistics and unnamed projects are deliberately omitted.
+Release status, store links and images were checked against the public store pages on December 25, 2026. When a product is released or renamed, change `tools/content.mjs` and the status test together.
+
+- Byeongyeokfit: released on the App Store (South Korea) and Google Play. Images are the App Store screenshots of version 1.2.0, which show sample data.
+- 의적 블랙홀 (Robin Black Hole): released on the App Store and Google Play on December 25, 2026. Images are the store pictures made from actual gameplay in the game project (`release/store-2026-12-25`); clips on its own pages were recorded on December 23, 2026.
+- PENGULP (earlier name: Freeze Tag: Penguins vs Seals): not released yet. Its Steam page gives December 30, 2026 as the release date. The image is a screenshot from that page.
+- Prices, subscriptions, unverified statistics and unnamed projects are deliberately omitted.
 - Existing company artwork has not yet been located. The site uses the company name as text; no replacement logo is presented as official artwork.
 - Privacy statement reference: GitHub Pages documentation, https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection.
 

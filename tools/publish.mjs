@@ -5,9 +5,16 @@ import { robinFiles } from './robin-black-hole.mjs';
 export const publicFiles = [
   '.nojekyll', 'CNAME', 'index.html', 'en.html', 'privacy.html', 'privacy-en.html',
   '404.html', 'app-ads.txt', 'robots.txt', 'sitemap.xml', 'assets/styles.css',
-  'assets/products/byeongyeokfit-home.png',
-  'assets/products/byeongyeokfit-calendar.png',
-  'assets/products/freeze-tag-gameplay.webp',
+  'assets/products/byeongyeokfit-home.webp',
+  'assets/products/byeongyeokfit-lessons.webp',
+  'assets/products/byeongyeokfit-workout.webp',
+  'assets/products/pengulp-gameplay.webp',
+  'assets/products/robin-boss-en.webp',
+  'assets/products/robin-boss-ko.webp',
+  'assets/products/robin-clean-en.webp',
+  'assets/products/robin-clean-ko.webp',
+  'assets/products/robin-promotion-en.webp',
+  'assets/products/robin-promotion-ko.webp',
   ...robinFiles,
 ];
 

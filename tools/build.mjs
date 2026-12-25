@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { content, domain, email } from './content.mjs';
+import { content, domain, email, links } from './content.mjs';
 import { contentPolicy } from './security.mjs';
 import { preparePublish } from './publish.mjs';
 import { robinPages } from './robin-black-hole.mjs';
@@ -69,15 +69,26 @@ function shell(lang, body, { privacy = false, missing = false } = {}) {
 `;
 }
 
-function projectText(project, t, url) {
-  return `<div class="project-copy">
-    <div class="project-meta"><span>${project.category}</span><span class="status">${t.status}</span></div>
-    <h3>${project.name}${project.subtitle ? `<small>${project.subtitle}</small>` : ''}</h3>
-    <p class="project-description">${project.description}</p>
-    <ul>${project.features.map((feature) => `<li>${feature}</li>`).join('')}</ul>
-${project.note ? `    <p class="note">${project.note}</p>` : ''}
-    <a class="text-link" href="${url}">${project.link}<span aria-hidden="true"> ↗</span></a>
-  </div>`;
+function shots(files, alts, width, height) {
+  return files.map((file, index) => `<a href="./assets/products/${file}"><img src="./assets/products/${file}" width="${width}" height="${height}" alt="${escape(alts[index])}"></a>`).join('');
+}
+
+function project(id, project, figure, { stores, site }, wide = false) {
+  return `<article class="project${wide ? ' wide' : ''}" aria-labelledby="${id}-title">
+          <figure>
+            ${figure}
+            <figcaption>${project.caption}</figcaption>
+          </figure>
+          <div class="project-copy">
+            <div class="project-meta"><span>${project.category}</span><span class="status">${project.status}</span></div>
+            <h3 id="${id}-title">${project.name}${project.subtitle ? `<small>${project.subtitle}</small>` : ''}</h3>
+            <p class="project-description">${project.description}</p>
+            <ul>${project.features.map((feature) => `<li>${feature}</li>`).join('')}</ul>
+            <p class="note">${project.note}</p>
+            <p class="stores">${stores.map(([name, url]) => `<a href="${escape(url)}" aria-label="${escape(`${project.name} ${name}`)}">${name}</a>`).join('')}</p>
+            <a class="text-link" href="${site}">${project.link}<span aria-hidden="true"> ↗</span></a>
+          </div>
+        </article>`;
 }
 
 function home(lang) {
@@ -90,29 +101,9 @@ function home(lang) {
     <section id="projects" class="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">${t.projects}</h2>
       <div class="project-grid">
-        <article class="project" aria-labelledby="app-title">
-          <figure>
-            <div class="app-screens">
-              <a href="./assets/products/byeongyeokfit-home.png" aria-label="${t.app.homeAlt}"><img src="./assets/products/byeongyeokfit-home.png" width="1320" height="2868" alt="${t.app.homeAlt}" fetchpriority="high"></a>
-              <a href="./assets/products/byeongyeokfit-calendar.png" aria-label="${t.app.calendarAlt}"><img src="./assets/products/byeongyeokfit-calendar.png" width="1320" height="2868" alt="${t.app.calendarAlt}"></a>
-            </div>
-            <figcaption>${t.app.caption}</figcaption>
-          </figure>
-          ${projectText(t.app, t, 'https://byeongyeokfit.com/').replace('<h3>', '<h3 id="app-title">')}
-        </article>
-        <article class="project" aria-labelledby="game-title">
-          <figure>
-            <a class="game-screen" href="./assets/products/freeze-tag-gameplay.webp"><img src="./assets/products/freeze-tag-gameplay.webp" width="1280" height="720" alt="${t.game.alt}"></a>
-            <figcaption>${t.game.caption}</figcaption>
-          </figure>
-          ${projectText(t.game, t, 'https://superjumpchallenger.com/').replace('<h3>', '<h3 id="game-title">')}
-        </article>
-        <article class="project wide" aria-labelledby="robin-title">
-          <figure>
-            <a class="robin-art" href="./robin-black-hole/${paths[lang]}"><img src="./robin-black-hole/media/share-${lang}.jpg" width="1200" height="630" alt="${t.robin.alt}"></a>
-          </figure>
-          ${projectText(t.robin, t, `./robin-black-hole/${paths[lang]}`).replace('<h3>', '<h3 id="robin-title">')}
-        </article>
+        ${project('app', t.app, `<div class="phone-screens">${shots(['byeongyeokfit-home.webp', 'byeongyeokfit-lessons.webp', 'byeongyeokfit-workout.webp'], t.app.alts, 660, 1434)}</div>`, links.app)}
+        ${project('robin', t.robin, `<div class="phone-screens">${shots(['boss', 'clean', 'promotion'].map((name) => `robin-${name}-${lang}.webp`), t.robin.alts, 720, 1280)}</div>`, { ...links.robin, site: `./robin-black-hole/${paths[lang]}` })}
+        ${project('game', t.game, `<div class="game-screen">${shots(['pengulp-gameplay.webp'], t.game.alts, 1280, 720)}</div>`, links.game, true)}
       </div>
     </section>
     <section id="about" class="about info-row" aria-labelledby="about-title">

@@ -2,36 +2,44 @@ export const domain = 'subpathlabo.com';
 export const email = 'jaesic@subpathlabo.com';
 export const publicName = 'jaesic';
 
+// Official pages only. The app is sold in the Korean App Store alone.
+export const links = {
+  app: { site: 'https://byeongyeokfit.com/', stores: [['App Store', 'https://apps.apple.com/kr/app/id6789924626'], ['Google Play', 'https://play.google.com/store/apps/details?id=com.subpathlabo.byeongyeokfit']] },
+  robin: { stores: [['App Store', 'https://apps.apple.com/app/id6850967901'], ['Google Play', 'https://play.google.com/store/apps/details?id=com.subpathlabo.blackhall']] },
+  game: { site: 'https://superjumpchallenger.com/', stores: [['Steam', 'https://store.steampowered.com/app/5496430/PENGULP/']] }
+};
+
 export const content = {
   ko: {
     title: 'Subpath Laboratory | 앱·게임 개발',
-    description: '서브패스 래버러토리는 앱과 게임을 만드는 1인 개발 스튜디오입니다. 병역핏, Freeze Tag: Penguins vs Seals, 의적 블랙홀을 개발하고 있습니다.',
+    description: '서브패스 래버러토리는 앱과 게임을 만드는 1인 개발 스튜디오입니다. 병역핏과 의적 블랙홀을 출시했고, PENGULP를 준비하고 있습니다.',
     skip: '본문으로 건너뛰기', nav: ['프로젝트', '소개', '문의'],
     intro: '앱·게임 개발 스튜디오',
-    projects: '만들고 있는 서비스', status: '출시 준비 중',
+    projects: '앱과 게임',
     app: {
-      category: '군 생활 관리 앱', name: '병역핏',
-      description: '입대 준비부터 전역까지, 군 생활의 일정과 개인 기록을 한곳에서 관리합니다.',
-      features: ['전역 D-day와 복무 진행률', '달력, 휴가 일정, 할 일과 루틴', '개인 기록과 군 직별·자격증·혜택 정보 탐색'],
+      category: '공부·운동 목표 플래너', status: '출시', name: '병역핏',
+      description: '목표를 고르면 하루에 쓸 수 있는 시간에 맞춰 오늘 할 공부와 운동을 정해 줍니다. 군인은 병역핏으로, 군인이 아니면 일반핏으로 시작합니다.',
+      features: ['전역 D-day와 복무율, 휴가·훈련 일정', '한국사·외국어·교양 짧은 수업과 3D 운동 240가지', '자격증·복지 혜택·지역 지원 찾기와 커뮤니티'],
       note: '공식 군·정부 서비스가 아닌 민간 참고 서비스입니다.',
       link: '병역핏 사이트',
-      caption: '개발 중인 앱 화면 · 예시 데이터',
-      homeAlt: '병역핏 홈 화면: 전역 D-day, 복무 진행률과 개인 기록',
-      calendarAlt: '병역핏 달력 화면: 날짜별 일정과 기록'
-    },
-    game: {
-      category: '캐주얼 멀티플레이 게임', name: 'Freeze Tag', subtitle: 'Penguins vs Seals',
-      description: '펭귄 8마리와 물범 2마리가 참여하는 비대칭 멀티플레이 얼음땡 게임입니다.',
-      features: ['펭귄은 황금 생선을 모으고, 물범은 펭귄을 추격', '스스로 얼어 위기를 피하고, 동료가 닿으면 해제', '배 미끄럼과 썰매 레이스'],
-      link: 'Freeze Tag 사이트', caption: '개발 중인 게임의 실제 플레이 화면',
-      alt: 'Freeze Tag의 눈 덮인 맵에서 물범이 펭귄을 추격하는 실제 플레이 화면'
+      caption: 'App Store에 올린 1.2.0 화면 · 예시 데이터',
+      alts: ['병역핏 홈 화면: 전역 D-day와 복무율, 이번 주 기록과 다가오는 일정', '병역핏 학습 화면: 언어, 자격증, 교양, 헬스', '병역핏 운동 화면: 바벨 스쿼트 3D 시연과 자극 부위']
     },
     robin: {
-      category: '도트 방치형 RPG', name: '의적 블랙홀', subtitle: 'Robin Black Hole',
+      category: '도트 방치형 RPG', status: '출시', name: '의적 블랙홀', subtitle: 'Robin Black Hole',
       description: '빛을 쓰면 세금을 내야 하는 도시. 낮에는 바닥을 쓸고, 밤에는 갓을 눌러쓰고 나가 빼앗긴 빛을 되찾아 옵니다.',
-      features: ['폐기장 청소부에서 임원까지 오르는 낮의 직장', '방송을 켜고 탑의 보스와 맞붙는 밤', '칸이 움직이는 만화 컷신'],
-      link: '의적 블랙홀 보기',
-      alt: '갓을 쓰고 꽃무늬 이불을 망토로 두른 블랙홀이 달동네 위를 나는 의적 블랙홀 대표 그림'
+      features: ['폐기장 청소부에서 임원까지 오르는 낮의 직장', '방송을 켜고 탑의 보스와 맞붙는 밤', '장비 84종과 칸이 움직이는 만화 컷신'],
+      note: '유료 상품과 확률형 아이템이 들어 있습니다.',
+      link: '의적 블랙홀 소개', caption: '실제 게임 화면으로 만든 스토어 그림',
+      alts: ['의적 블랙홀: 방송을 켜고 밤에 보스와 싸우는 장면', '의적 블랙홀: 낮에 쓰레기를 빨아들이는 피버 장면', '의적 블랙홀: 폐기장 청소부, 식당 주방장, 그룹 임원으로 승진하는 장면']
+    },
+    game: {
+      category: '멀티플레이 파티 게임', status: '12월 30일 Steam 출시 예정', name: 'PENGULP', subtitle: '펭걸프',
+      description: '펭귄 팀과 물범 팀으로 나눠 하는 얼음땡 게임입니다. 한 방에 20명까지 들어올 수 있고, 모자란 자리는 봇이 채웁니다.',
+      features: ['위험하면 얼음, 동료가 건드려 주면 땡', '한 명이 커다란 물범이 되어 모두를 쫓는 물범 대왕', '썰매 레이스와 펭귄 등반'],
+      note: '유료 상품과 확률형 아이템이 들어 있습니다. 출시일은 바뀔 수 있습니다.',
+      link: 'PENGULP 사이트', caption: '실제 게임 화면',
+      alts: ['PENGULP에서 왕관을 쓴 물범 대왕이 눈 덮인 마을에서 펭귄들을 쫓는 화면']
     },
     aboutTitle: '소개',
     about: `Subpath Laboratory는 ${publicName}이 운영하는 1인 앱·게임 개발 스튜디오입니다.`,
@@ -61,32 +69,33 @@ export const content = {
   },
   en: {
     title: 'Subpath Laboratory | Apps & Games',
-    description: 'Subpath Laboratory is a one-person studio developing Byeongyeokfit, Freeze Tag: Penguins vs Seals and Robin Black Hole.',
+    description: 'Subpath Laboratory is a one-person app and game studio. Byeongyeokfit and Robin Black Hole are out now, and PENGULP is on the way.',
     skip: 'Skip to content', nav: ['Projects', 'About', 'Contact'],
     intro: 'App and game development',
-    projects: 'Projects in development', status: 'Preparing for release',
+    projects: 'Apps and games',
     app: {
-      category: 'Military-life organizer', name: 'Byeongyeokfit',
-      description: 'A personal organizer for people preparing for or serving in the Korean military, from enlistment to discharge.',
-      features: ['Discharge countdown and service progress', 'Calendar, leave schedules, tasks and routines', 'Personal records and information on roles, qualifications and benefits'],
-      note: 'An independent reference service, not an official military or government service.',
-      link: 'Visit Byeongyeokfit', caption: 'App in development · Sample data',
-      homeAlt: 'Byeongyeokfit home with a discharge countdown, service progress and personal records',
-      calendarAlt: 'Byeongyeokfit calendar showing daily schedules and records'
-    },
-    game: {
-      category: 'Casual multiplayer game', name: 'Freeze Tag', subtitle: 'Penguins vs Seals',
-      description: 'An asymmetric multiplayer freeze-tag game with eight penguins and two seals.',
-      features: ['Penguins collect golden fish while seals give chase', 'Freeze to stay safe; a teammate can unfreeze you', 'Belly sliding and sled racing'],
-      link: 'Visit Freeze Tag', caption: 'Actual gameplay from the game in development',
-      alt: 'Actual Freeze Tag gameplay showing a seal chasing penguins through a snowy map'
+      category: 'Study and workout planner', status: 'Out now', name: 'Byeongyeokfit',
+      description: 'Pick a goal and it sets today\'s study and workout to fit the time you have. Made for people serving in the Korean military, with a separate mode for everyone else.',
+      features: ['Discharge countdown, service progress and leave schedules', '240 exercises in 3D and short lessons in Korean history, languages and general knowledge', 'Certificates, benefits, local support and a community'],
+      note: 'In Korean. An independent reference service, not an official military or government service.',
+      link: 'Visit Byeongyeokfit', caption: 'Version 1.2.0 on the App Store · Sample data',
+      alts: ['Byeongyeokfit home with a discharge countdown, service progress and upcoming events', 'Byeongyeokfit lessons: languages, certificates, general knowledge and fitness', 'Byeongyeokfit workout screen showing a barbell squat in 3D']
     },
     robin: {
-      category: 'Pixel-art idle RPG', name: 'Robin Black Hole', subtitle: '의적 블랙홀',
+      category: 'Pixel-art idle RPG', status: 'Out now', name: 'Robin Black Hole', subtitle: '의적 블랙홀',
       description: 'In this city, you pay a tax to use light. By day he sweeps the floors. By night he puts on his hat and steals the light back.',
-      features: ['Day jobs, from dump janitor to executive', 'Nights spent fighting tower bosses on a live stream', 'Comic cutscenes with moving panels'],
-      link: 'See Robin Black Hole',
-      alt: 'Robin Black Hole key art: a black hole in a Korean horsehair hat and a floral blanket cape flying over the rooftops'
+      features: ['Day jobs, from dump janitor to executive', 'Nights spent fighting tower bosses on a live stream', '84 pieces of gear and comic cutscenes with moving panels'],
+      note: 'Contains in-app purchases, including random items.',
+      link: 'About Robin Black Hole', caption: 'Store artwork made from actual gameplay',
+      alts: ['Robin Black Hole fighting a boss at night during a live stream', 'Robin Black Hole pulling in trash during a daytime fever', 'Robin Black Hole promoted from dump janitor to head cook to executive']
+    },
+    game: {
+      category: 'Multiplayer party game', status: 'Coming to Steam on December 30', name: 'PENGULP',
+      description: 'A game of freeze tag between a penguin team and a seal team. Up to 20 players can join one room, and bots fill the empty spots.',
+      features: ['Freeze when a seal gets close; a teammate\'s touch sets you free', 'Seal King: one player becomes a huge seal and chases everyone', 'Sled races and penguin climbing'],
+      note: 'Contains in-app purchases, including random items. The release date may change.',
+      link: 'Visit PENGULP', caption: 'Actual gameplay',
+      alts: ['PENGULP gameplay: a crowned Seal King chasing penguins through a snowy town']
     },
     aboutTitle: 'About',
     about: `Subpath Laboratory is a one-person app and game studio run by ${publicName}.`,
