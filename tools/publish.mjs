@@ -1,5 +1,6 @@
 import { copyFile, lstat, mkdir, readdir } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
+import { bloomFiles } from './bloom-or-gloom.mjs';
 import { robinFiles } from './robin-black-hole.mjs';
 
 export const publicFiles = [
@@ -16,6 +17,7 @@ export const publicFiles = [
   'assets/products/robin-promotion-en.webp',
   'assets/products/robin-promotion-ko.webp',
   ...robinFiles,
+  ...bloomFiles,
 ];
 
 export async function listFiles(root, relative = '') {

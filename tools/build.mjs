@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { content, domain, email, links } from './content.mjs';
 import { contentPolicy } from './security.mjs';
 import { preparePublish } from './publish.mjs';
+import { bloomPages } from './bloom-or-gloom.mjs';
 import { robinPages } from './robin-black-hole.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -139,7 +140,7 @@ for (const lang of ['ko', 'en']) {
 await writeFile(`${root}404.html`, shell('ko', `<main id="main" class="wrap document"><p class="eyebrow">404</p><h1>${content.ko.notFound}</h1><p>${content.ko.notFoundBody}</p><a class="text-link" href="/">${content.ko.back}</a><p lang="en">${content.en.notFoundBody}</p></main>`, { missing: true }));
 await writeFile(`${root}CNAME`, `${domain}\n`);
 await writeFile(`${root}robots.txt`, `# Search indexing and AI-assisted information retrieval are allowed.\n# Content use: ${origin}/privacy-en.html#content-use\nUser-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
-await writeFile(`${root}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'en.html', 'privacy.html', 'privacy-en.html', ...robinPages].map((path) => `  <url><loc>${origin}/${path}</loc></url>`).join('\n')}\n</urlset>\n`);
+await writeFile(`${root}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'en.html', 'privacy.html', 'privacy-en.html', ...robinPages, ...bloomPages].map((path) => `  <url><loc>${origin}/${path}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`Built 5 pages for ${origin}`);
 await preparePublish(root, `${root}docs`);
 console.log('Prepared allowlisted GitHub Pages /docs output');

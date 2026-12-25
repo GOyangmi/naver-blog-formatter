@@ -7,6 +7,7 @@ import { createHash } from 'node:crypto';
 import { content, domain, email, links, publicName } from '../tools/content.mjs';
 import { contentPolicy, responseHeaders } from '../tools/security.mjs';
 import { listFiles, preparePublish, publicFiles } from '../tools/publish.mjs';
+import { bloomFiles, bloomPages } from '../tools/bloom-or-gloom.mjs';
 import { robinFiles, robinPages } from '../tools/robin-black-hole.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -73,7 +74,7 @@ test('domain metadata and sitemap match Pages CNAME', async () => {
     assert.match(html, /hreflang="ko"/);
   }
   const sitemap = await read('sitemap.xml');
-  assert.equal((sitemap.match(/<loc>/g) ?? []).length, 4 + robinPages.length);
+  assert.equal((sitemap.match(/<loc>/g) ?? []).length, 4 + robinPages.length + bloomPages.length);
   assert.ok((await read('robots.txt')).includes(`https://${domain}/sitemap.xml`));
   assert.match(await read('404.html'), /name="robots" content="noindex"/);
 });
@@ -228,4 +229,23 @@ test('the Robin Black Hole pages are self-contained, script-free and fully liste
   }
   const unused = robinFiles.map((file) => file.replace('robin-black-hole/', '')).filter((file) => file.startsWith('media/') && !used.has(file));
   assert.deepEqual(unused, []);
+});
+
+test('the Bloom or Gloom pages are self-contained, script-free, filled in and fully listed', async () => {
+  const folder = resolve(root, 'bloom-or-gloom');
+  assert.deepEqual((await listFiles(folder)).map((file) => `bloom-or-gloom/${file}`), [...bloomFiles].sort());
+  for (const file of bloomPages) {
+    const html = await read(file);
+    assert.ok(html.includes(`<meta http-equiv="Content-Security-Policy" content="${contentPolicy}">`), file);
+    assert.doesNotMatch(html, /<script|<style|\sstyle=|\son\w+\s*=|<iframe|<form|<input|<video|javascript:|<base\b/i, file);
+    assert.doesNotMatch(html, /\[\[/, file);
+    assert.ok(html.includes(`rel="canonical" href="https://${domain}/${file}"`), file);
+    for (const [, value] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+      if (/^(?:https:|mailto:)/.test(value)) continue;
+      const [pathname, fragment] = value.split('#');
+      const target = pathname ? resolve(folder, pathname.split('?')[0]) : resolve(root, file);
+      assert.ok(target.startsWith(root) && (await stat(target)).isFile(), `${file}: ${value}`);
+      if (fragment) assert.ok((await readFile(target, 'utf8')).includes(`id="${fragment}"`), `${file}: ${value}`);
+    }
+  }
 });
