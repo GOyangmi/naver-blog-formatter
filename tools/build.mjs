@@ -74,7 +74,7 @@ function shots(files, alts, width, height) {
   return files.map((file, index) => `<a href="./assets/products/${file}"><img src="./assets/products/${file}" width="${width}" height="${height}" alt="${escape(alts[index])}"></a>`).join('');
 }
 
-function project(id, project, figure, { stores, site }, wide = false) {
+function project(lang, id, project, figure, { stores, site }, wide = false) {
   return `<article class="project${wide ? ' wide' : ''}" aria-labelledby="${id}-title">
           <figure>
             ${figure}
@@ -86,7 +86,7 @@ function project(id, project, figure, { stores, site }, wide = false) {
             <p class="project-description">${project.description}</p>
             <ul>${project.features.map((feature) => `<li>${feature}</li>`).join('')}</ul>
             <p class="note">${project.note}</p>
-            <p class="stores">${stores.map(([name, url]) => `<a href="${escape(url)}" aria-label="${escape(`${project.name} ${name}`)}">${name}</a>`).join('')}</p>
+            <p class="stores">${stores.map(([name, url]) => `<a href="${escape(url[lang] ?? url)}" aria-label="${escape(`${project.name} ${name}`)}">${name}</a>`).join('')}</p>
             <a class="text-link" href="${site}">${project.link}<span aria-hidden="true"> ↗</span></a>
           </div>
         </article>`;
@@ -102,9 +102,9 @@ function home(lang) {
     <section id="projects" class="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">${t.projects}</h2>
       <div class="project-grid">
-        ${project('app', t.app, `<div class="phone-screens">${shots(['byeongyeokfit-home.webp', 'byeongyeokfit-lessons.webp', 'byeongyeokfit-workout.webp'], t.app.alts, 660, 1434)}</div>`, links.app)}
-        ${project('robin', t.robin, `<div class="phone-screens">${shots(['boss', 'clean', 'promotion'].map((name) => `robin-${name}-${lang}.webp`), t.robin.alts, 720, 1280)}</div>`, { ...links.robin, site: `./robin-black-hole/${paths[lang]}` })}
-        ${project('game', t.game, `<div class="game-screen">${shots(['pengulp-gameplay.webp'], t.game.alts, 1280, 720)}</div>`, links.game, true)}
+        ${project(lang, 'app', t.app, `<div class="phone-screens">${shots(['byeongyeokfit-home.webp', 'byeongyeokfit-lessons.webp', 'byeongyeokfit-workout.webp'], t.app.alts, 660, 1434)}</div>`, links.app)}
+        ${project(lang, 'robin', t.robin, `<div class="phone-screens">${shots(['boss', 'clean', 'promotion'].map((name) => `robin-${name}-${lang}.webp`), t.robin.alts, 720, 1280)}</div>`, { ...links.robin, site: `./robin-black-hole/${paths[lang]}` })}
+        ${project(lang, 'game', t.game, `<div class="game-screen">${shots(['pengulp-gameplay.webp'], t.game.alts, 1280, 720)}</div>`, links.game, true)}
       </div>
     </section>
     <section id="about" class="about info-row" aria-labelledby="about-title">

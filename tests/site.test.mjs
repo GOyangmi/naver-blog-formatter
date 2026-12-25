@@ -27,7 +27,7 @@ test('both languages show each product with its release status and official stor
     assert.ok(html.includes(`href="./robin-black-hole/${name}"`));
     for (const { site, stores } of Object.values(links)) {
       if (site) assert.ok(html.includes(`href="${site}"`), site);
-      for (const [, url] of stores) assert.ok(html.includes(`href="${url}"`), url);
+      for (const [, url] of stores) assert.ok(html.includes(`href="${url[name === 'index.html' ? 'ko' : 'en'] ?? url}"`), name);
     }
     assert.doesNotMatch(html, /Plus|스테이지|HD.?2D|다운로드|download now/i);
   }
@@ -209,7 +209,7 @@ test('the Robin Black Hole pages are self-contained, script-free and fully liste
     const html = await read(file);
     assert.ok(html.includes(`<meta http-equiv="Content-Security-Policy" content="${contentPolicy}">`), file);
     assert.doesNotMatch(html, /<script|<style|\sstyle=|\son\w+\s*=|<iframe|<form|<input|<video|javascript:|<base\b/i, file);
-    if (/(?:index|en)\.html$/.test(file)) for (const [, url] of links.robin.stores) assert.ok(html.includes(`href="${url}"`), `${file}: ${url}`);
+    if (/(?:index|en)\.html$/.test(file)) for (const [, url] of links.robin.stores) assert.ok(html.includes(`href="${url[file.endsWith('index.html') ? 'ko' : 'en'] ?? url}"`), file);
     assert.equal((html.match(/<h1\b/g) ?? []).length, 1, file);
     assert.match(html, /201-22-70135/);
     for (const [, value] of html.matchAll(/(?:href|src|srcset)="([^"]+)"/g)) {

@@ -3,9 +3,10 @@ export const email = 'jaesic@subpathlabo.com';
 export const publicName = 'jaesic';
 
 // Official pages only. The app is sold in the Korean App Store alone.
+// A link given per language opens the Korean store from the Korean page and the visitor's own store from the English page.
 export const links = {
   app: { site: 'https://byeongyeokfit.com/', stores: [['App Store', 'https://apps.apple.com/kr/app/id6789924626'], ['Google Play', 'https://play.google.com/store/apps/details?id=com.subpathlabo.byeongyeokfit']] },
-  robin: { stores: [['App Store', 'https://apps.apple.com/app/id6850967901'], ['Google Play', 'https://play.google.com/store/apps/details?id=com.subpathlabo.blackhall']] },
+  robin: { stores: [['App Store', { ko: 'https://apps.apple.com/kr/app/id6850967901', en: 'https://apps.apple.com/app/id6850967901' }], ['Google Play', 'https://play.google.com/store/apps/details?id=com.subpathlabo.blackhall']] },
   game: { site: 'https://superjumpchallenger.com/', stores: [['Steam', 'https://store.steampowered.com/app/5496430/PENGULP/']] }
 };
 
