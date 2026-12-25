@@ -1,6 +1,6 @@
 # Subpath Laboratory
 
-Company and product website for Subpath Laboratory. Korean and English, static HTML/CSS, no client-side dependencies, analytics, ads or forms.
+Company and product website for Subpath Laboratory. Korean and English, static HTML/CSS, no client-side dependencies, analytics, ads or forms. The introduction of Bloom or Gloom is in 32 languages.
 
 ## Development
 
@@ -13,7 +13,7 @@ npm test
 
 `robin-black-hole/` holds the finished Robin Black Hole pages (introduction in Korean and English, support, privacy policy, terms, box odds). They are generated in the game project, copied here unchanged and listed in `tools/robin-black-hole.mjs`. Do not edit them by hand. `bloom-or-gloom/` holds two kinds of pages. Support, the two privacy policies and terms (with `style.css`) are generated in the app's project, copied here unchanged and listed in `tools/bloom-or-gloom.mjs`; do not edit them by hand. The introduction, one page for each of the app's 32 languages (`index.html` is Korean, `en.html` English, the others go by their language tag), is built here by `tools/bloom-intro.mjs` with `bloom-or-gloom/intro.css`. Its words come from the app's store listing and catalogs (`node tools/bloom-words.mjs <app project>`), its pictures from the app's own screens (`python tools/bloom-media.py <app project>`); both results are committed, so the site builds without the app's project. `app-ads.txt` names the AdMob account that may sell ads in the game and in Bloom or Gloom; AdMob reads it at the root of the website named in each store listing, so it must stay there. Clips are silent animated AVIF/WebP images because the CSP allows no video or scripts; visitors who prefer reduced motion get still pictures.
 
-Edit `tools/content.mjs`, `tools/build.mjs` and `assets/styles.css`. The root HTML, CNAME, robots and sitemap are generated. Open `index.html` locally for a preview.
+Edit `tools/content.mjs`, `tools/build.mjs` and `assets/styles.css`. The root HTML, CNAME, robots, sitemap and llms.txt are generated. `tools/knowledge.mjs` turns the same words into schema.org data (one JSON block in the home pages and the Bloom or Gloom introductions; browsers never run it, so the policy keeps `script-src 'none'`) and `llms.txt` for AI assistants. `tools/lastmod.json` remembers on which day each page's content last changed, for the sitemap; commit it with the pages. `assets/share.jpg`, `assets/icon.png` and `favicon.ico` come from `tools/share-image.py`; the icon is the square of the page header, not a company logo. Open `index.html` locally for a preview.
 
 ## Deployment
 

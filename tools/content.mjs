@@ -17,10 +17,10 @@ export const links = {
 
 export const content = {
   ko: {
-    title: 'Subpath Laboratory | 앱·게임 개발',
+    title: 'Subpath Laboratory(서브패스 래버러토리) | 앱·게임 개발',
     description: '서브패스 래버러토리는 앱과 게임을 만드는 1인 개발 스튜디오입니다. 병역핏과 의적 블랙홀을 출시했고, PENGULP와 Bloom or Gloom(블룸글룸)을 준비하고 있습니다.',
     skip: '본문으로 건너뛰기', nav: ['프로젝트', '소개', '문의'],
-    intro: '앱·게임 개발 스튜디오',
+    intro: '서브패스 래버러토리 · 앱·게임 개발 스튜디오',
     projects: '앱과 게임',
     app: {
       category: '공부·운동 목표 플래너', status: '출시', name: '병역핏',

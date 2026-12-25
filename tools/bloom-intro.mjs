@@ -27,7 +27,7 @@ const business = {
 };
 const latin = { shiitake: 'Lentinula edodes', opuntia: 'Opuntia dillenii', dandelion: 'Taraxacum officinale', sunflower: 'Helianthus annuus', rice: 'Oryza sativa' };
 
-export function bloomIntro(id, { domain, email, stores }) {
+export function bloomIntro(id, { domain, email, stores, data = '' }) {
   const t = words[id], [soon, skip] = own[id], base = `https://${domain}/bloom-or-gloom/`, address = (of) => base + (of === 'ko' ? '' : introPaths[of]);
   const near = id === 'ko' ? 'ko' : 'en';   // (the company's page, the support and the policy are in Korean and English)
   const escape = (value) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
@@ -63,17 +63,17 @@ ${Object.keys(words).map((of) => `<link rel="alternate" hreflang="${words[of].ta
 <meta name="theme-color" content="#f4efe6">
 <link rel="icon" type="image/png" href="./media/icon.png">
 <link rel="stylesheet" href="./intro.css?v=${style}">
+${data}
 </head>
 <body>
 <a class="skip" href="#main">${skip}</a>
 <header><a href="../${near === 'ko' ? 'index' : 'en'}.html" lang="en">Subpath Laboratory</a>
 <details><summary>${t.name}</summary><ul>${Object.keys(words).map((of) => `<li><a href="./${introPaths[of]}" lang="${words[of].tag}" hreflang="${words[of].tag}"${of === id ? ' aria-current="page"' : ''}>${words[of].name}</a></li>`).join('')}</ul></details></header>
-<main id="main" itemscope itemtype="https://schema.org/MobileApplication">
-<meta itemprop="applicationCategory" content="ProductivityApplication"><meta itemprop="operatingSystem" content="Android, iOS"><meta itemprop="inLanguage" content="${t.tag}">
+<main id="main">
 <section class="hero">
 <div class="hello">
-<h1><img src="./media/name.svg" width="710" height="100" alt="Bloom or Gloom" itemprop="name" content="Bloom or Gloom">${id === 'ko' ? '<small itemprop="alternateName">블룸 오어 글룸</small>' : ''}</h1>
-<div><p class="lead">${escape(t.lead)}</p><p itemprop="description">${escape(t.short)}</p>${stores.length ? `<p class="stores">${stores.map(([name, url]) => `<a href="${escape(url[near] ?? url)}">${name}</a>`).join('')}</p>` : `<p class="soon">${soon} · Android, iPhone</p>`}</div>
+<h1><img src="./media/name.svg" width="710" height="100" alt="Bloom or Gloom">${id === 'ko' ? '<small>블룸 오어 글룸</small>' : ''}</h1>
+<div><p class="lead">${escape(t.lead)}</p><p>${escape(t.short)}</p>${stores.length ? `<p class="stores">${stores.map(([name, url]) => `<a href="${escape(url[near] ?? url)}">${name}</a>`).join('')}</p>` : `<p class="soon">${soon} · Android, iPhone</p>`}</div>
 </div>
 <ul class="hours" tabindex="0" aria-label="${escape(Object.keys(latin).map((plant) => t.plants[plant]).join(', '))}">
 ${Object.keys(latin).map((plant) => `<li class="${plant}">${image(`hour-${plant}.webp`, 680, 1259, t.plants[plant], false)}<p>${escape(t.plants[plant])}<i lang="la">${latin[plant]}</i></p></li>`).join('\n')}

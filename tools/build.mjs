@@ -6,6 +6,7 @@ import { contentPolicy } from './security.mjs';
 import { preparePublish } from './publish.mjs';
 import { bloomIntro, introPaths, words } from './bloom-intro.mjs';
 import { bloomIntroPages, bloomPages } from './bloom-or-gloom.mjs';
+import { bloomData, companyData, llms } from './knowledge.mjs';
 import { robinPages } from './robin-black-hole.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -41,8 +42,16 @@ function shell(lang, body, { privacy = false, missing = false } = {}) {
   <meta property="og:title" content="${escape(title)}">
   <meta property="og:description" content="${escape(t.description)}">
   <meta property="og:url" content="${canonical}">
+  <meta property="og:locale" content="${lang === 'ko' ? 'ko_KR' : 'en_US'}">
+  <meta property="og:image" content="${origin}/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="${lang === 'ko' ? '병역핏, 의적 블랙홀, PENGULP, Bloom or Gloom 화면' : 'Byeongyeokfit, Robin Black Hole, PENGULP and Bloom or Gloom'}">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
-  <link rel="stylesheet" href="${missing ? '/' : './'}assets/styles.css?v=${styleVersion}">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="192x192" href="${missing ? '/' : './'}assets/icon.png">
+  <link rel="stylesheet" href="${missing ? '/' : './'}assets/styles.css?v=${styleVersion}">${privacy || missing ? '' : `\n  ${companyData(lang)}`}
 </head>
 <body>
   <a class="skip-link" href="#main">${t.skip}</a>
@@ -139,12 +148,21 @@ for (const lang of ['ko', 'en']) {
   await writeFile(`${root}${paths[lang]}`, home(lang));
   await writeFile(`${root}${privacyPaths[lang]}`, privacy(lang));
 }
-for (const id of Object.keys(words)) await writeFile(`${root}bloom-or-gloom/${introPaths[id]}`, bloomIntro(id, { domain, email, stores: links.bloom.stores }));
+for (const id of Object.keys(words)) await writeFile(`${root}bloom-or-gloom/${introPaths[id]}`, bloomIntro(id, { domain, email, stores: links.bloom.stores, data: bloomData(id) }));
+await writeFile(`${root}llms.txt`, llms());
 await writeFile(`${root}404.html`, shell('ko', `<main id="main" class="wrap document"><p class="eyebrow">404</p><h1>${content.ko.notFound}</h1><p>${content.ko.notFoundBody}</p><a class="text-link" href="/">${content.ko.back}</a><p lang="en">${content.en.notFoundBody}</p></main>`, { missing: true }));
 await writeFile(`${root}${indexNowKey}.txt`, `${indexNowKey}\n`);
 await writeFile(`${root}CNAME`, `${domain}\n`);
 await writeFile(`${root}robots.txt`, `# Search indexing and AI-assisted information retrieval are allowed.\n# Content use: ${origin}/privacy-en.html#content-use\nUser-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
-await writeFile(`${root}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'en.html', 'privacy.html', 'privacy-en.html', ...robinPages, ...bloomIntroPages.map((path) => path.replace(/index\.html$/, '')), ...bloomPages].map((path) => `  <url><loc>${origin}/${path}</loc></url>`).join('\n')}\n</urlset>\n`);
+// lastmod: the day a page's own content last changed (tools/lastmod.json, kept by the build; the styles' version does not count)
+const listed = ['', 'en.html', 'privacy.html', 'privacy-en.html', ...robinPages, ...bloomIntroPages.map((path) => path.replace(/index\.html$/, '')), ...bloomPages];
+const known = JSON.parse(await readFile(`${root}tools/lastmod.json`, 'utf8').catch(() => '{}')), dates = {}, today = new Date().toISOString().slice(0, 10);
+for (const path of listed) {
+  const page = await readFile(`${root}${path === '' || path.endsWith('/') ? `${path}index.html` : path}`, 'utf8'), hash = createHash('sha256').update(page.replace(/\?v=\w+/g, '')).digest('hex').slice(0, 12);
+  dates[path] = known[path]?.[0] === hash ? known[path] : [hash, today];
+}
+await writeFile(`${root}tools/lastmod.json`, `{\n${listed.map((path) => ` ${JSON.stringify(path)}: ${JSON.stringify(dates[path])}`).join(',\n')}\n}\n`);
+await writeFile(`${root}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${listed.map((path) => `  <url><loc>${origin}/${path}</loc><lastmod>${dates[path][1]}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 console.log(`Built ${5 + bloomIntroPages.length} pages for ${origin}`);
 await preparePublish(root, `${root}docs`);
 console.log('Prepared allowlisted GitHub Pages /docs output');

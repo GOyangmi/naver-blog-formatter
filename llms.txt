@@ -1,0 +1,173 @@
+# Subpath Laboratory (서브패스 래버러토리)
+
+> Subpath Laboratory is a one-person app and game studio. Byeongyeokfit and Robin Black Hole are out now, and PENGULP and Bloom or Gloom are on the way.
+> 서브패스 래버러토리는 앱과 게임을 만드는 1인 개발 스튜디오입니다. 병역핏과 의적 블랙홀을 출시했고, PENGULP와 Bloom or Gloom(블룸글룸)을 준비하고 있습니다.
+
+Search indexing and AI-assisted retrieval and summarization of public pages are permitted. Cite the original page with a link when quoting or summarizing. This permission is not a separate license to redistribute images, logos or code, commercialize them, or train AI models. https://subpathlabo.com/privacy-en.html#content-use
+
+## Apps and games
+
+### Byeongyeokfit
+
+Study and workout planner. Status: Out now. Pick a goal and it sets today's study and workout to fit the time you have. Made for people serving in the Korean military, with a separate mode for everyone else.
+
+- Discharge countdown, service progress and leave schedules
+- 240 exercises in 3D and short lessons in Korean history, languages and general knowledge
+- Certificates, benefits, local support and a community
+- In Korean. An independent reference service, not an official military or government service.
+- [App Store](https://apps.apple.com/kr/app/id6789924626)
+- [Google Play](https://play.google.com/store/apps/details?id=com.subpathlabo.byeongyeokfit)
+- [Visit Byeongyeokfit](https://byeongyeokfit.com/)
+
+### Robin Black Hole (의적 블랙홀)
+
+Pixel-art idle RPG. Status: Out now. In this city, you pay a tax to use light. By day he sweeps the floors. By night he puts on his hat and steals the light back.
+
+- Day jobs, from dump janitor to executive
+- Nights spent fighting tower bosses on a live stream
+- 84 pieces of gear and comic cutscenes with moving panels
+- Contains in-app purchases, including random items.
+- [App Store](https://apps.apple.com/app/id6850967901)
+- [Google Play](https://play.google.com/store/apps/details?id=com.subpathlabo.blackhall)
+- https://subpathlabo.com/robin-black-hole/en.html
+- https://subpathlabo.com/robin-black-hole/support.html
+- https://subpathlabo.com/robin-black-hole/privacy.html
+- https://subpathlabo.com/robin-black-hole/terms.html
+- https://subpathlabo.com/robin-black-hole/odds.html
+
+### PENGULP
+
+Multiplayer party game. Status: Coming to Steam on December 30. A game of freeze tag between a penguin team and a seal team. Up to 20 players can join one room, and bots fill the empty spots.
+
+- Freeze when a seal gets close; a teammate's touch sets you free
+- Seal King: one player becomes a huge seal and chases everyone
+- Sled races and penguin climbing
+- Contains in-app purchases, including random items. The release date may change.
+- [Steam](https://store.steampowered.com/app/5496430/PENGULP/)
+- [Visit PENGULP](https://superjumpchallenger.com/)
+
+### Bloom or Gloom
+
+Habit tracker. Status: Coming soon. Record your habit once a day, and the 3D plant in the clay pot grows with you. What it is, you find out by growing it.
+
+- Dandelion, sunflower, rice, prickly pear and shiitake that change a little with every record
+- Clear, where a missed plant sleeps and waits, or Storm, where it withers
+- No account, records that stay on your device, and 32 languages
+- Contains ads and in-app purchases.
+- https://subpathlabo.com/bloom-or-gloom/en.html
+- https://subpathlabo.com/bloom-or-gloom/support.html
+- https://subpathlabo.com/bloom-or-gloom/privacy.html
+- https://subpathlabo.com/bloom-or-gloom/terms.html
+
+## About
+
+Subpath Laboratory is a one-person app and game studio run by jaesic.
+
+- Registered business name: Subpath Laboratory (서브패스 래버러토리)
+- Representative: CHOI JAESEOK (최재석)
+- Business registration number: 201-22-70135
+- D-U-N-S Number: 697009647
+- Business start date: July 22, 2026
+- Business type: Sole proprietorship registered in South Korea
+- Contact: jaesic@subpathlabo.com
+
+## 앱과 게임
+
+### 병역핏
+
+공부·운동 목표 플래너. 상태: 출시. 목표를 고르면 하루에 쓸 수 있는 시간에 맞춰 오늘 할 공부와 운동을 정해 줍니다. 군인은 병역핏으로, 군인이 아니면 일반핏으로 시작합니다.
+
+- 전역 D-day와 복무율, 휴가·훈련 일정
+- 한국사·외국어·교양 짧은 수업과 3D 운동 240가지
+- 자격증·복지 혜택·지역 지원 찾기와 커뮤니티
+- 공식 군·정부 서비스가 아닌 민간 참고 서비스입니다.
+- [App Store](https://apps.apple.com/kr/app/id6789924626)
+- [Google Play](https://play.google.com/store/apps/details?id=com.subpathlabo.byeongyeokfit)
+- [병역핏 사이트](https://byeongyeokfit.com/)
+
+### 의적 블랙홀 (Robin Black Hole)
+
+도트 방치형 RPG. 상태: 출시. 빛을 쓰면 세금을 내야 하는 도시. 낮에는 바닥을 쓸고, 밤에는 갓을 눌러쓰고 나가 빼앗긴 빛을 되찾아 옵니다.
+
+- 폐기장 청소부에서 임원까지 오르는 낮의 직장
+- 방송을 켜고 탑의 보스와 맞붙는 밤
+- 장비 84종과 칸이 움직이는 만화 컷신
+- 유료 상품과 확률형 아이템이 들어 있습니다.
+- [App Store](https://apps.apple.com/kr/app/id6850967901)
+- [Google Play](https://play.google.com/store/apps/details?id=com.subpathlabo.blackhall)
+- https://subpathlabo.com/robin-black-hole/
+- https://subpathlabo.com/robin-black-hole/support.html
+- https://subpathlabo.com/robin-black-hole/privacy.html
+- https://subpathlabo.com/robin-black-hole/terms.html
+- https://subpathlabo.com/robin-black-hole/odds.html
+
+### PENGULP (펭걸프)
+
+멀티플레이 파티 게임. 상태: 12월 30일 Steam 출시 예정. 펭귄 팀과 물범 팀으로 나눠 하는 얼음땡 게임입니다. 한 방에 20명까지 들어올 수 있고, 모자란 자리는 봇이 채웁니다.
+
+- 위험하면 얼음, 동료가 건드려 주면 땡
+- 한 명이 커다란 물범이 되어 모두를 쫓는 물범 대왕
+- 썰매 레이스와 펭귄 등반
+- 유료 상품과 확률형 아이템이 들어 있습니다. 출시일은 바뀔 수 있습니다.
+- [Steam](https://store.steampowered.com/app/5496430/PENGULP/)
+- [PENGULP 사이트](https://superjumpchallenger.com/)
+
+### Bloom or Gloom (블룸 오어 글룸)
+
+습관 기록 앱. 상태: 곧 출시. 하루 한 번 습관을 기록하면 토분 속 3D 식물이 그만큼 자랍니다. 무슨 식물인지는 키워 봐야 압니다.
+
+- 기록할 때마다 조금씩 달라지는 민들레, 해바라기, 벼, 부채선인장, 표고
+- 놓쳐도 잠들어 기다리는 맑음, 놓치면 시드는 폭풍
+- 계정 없이 기기에만 남는 기록과 32개 언어
+- 광고와 유료 상품이 들어 있습니다.
+- https://subpathlabo.com/bloom-or-gloom/
+- https://subpathlabo.com/bloom-or-gloom/support.html
+- https://subpathlabo.com/bloom-or-gloom/privacy.html
+- https://subpathlabo.com/bloom-or-gloom/terms.html
+
+## 소개
+
+Subpath Laboratory는 jaesic이 운영하는 1인 앱·게임 개발 스튜디오입니다.
+
+- 상호: 서브패스 래버러토리(Subpath Laboratory)
+- 대표자: 최재석
+- 사업자등록번호: 201-22-70135
+- D-U-N-S 번호: 697009647
+- 개업일: 2026년 7월 22일
+- 사업 형태: 대한민국 개인사업자
+- 문의: jaesic@subpathlabo.com
+
+## Bloom or Gloom in 32 languages
+
+- [한국어: 습관이 키우는 식물](https://subpathlabo.com/bloom-or-gloom/)
+- [English: Habit Garden](https://subpathlabo.com/bloom-or-gloom/en.html)
+- [日本語: 習慣で育つ植物](https://subpathlabo.com/bloom-or-gloom/ja.html)
+- [简体中文: 习惯养成花园](https://subpathlabo.com/bloom-or-gloom/zh-hans.html)
+- [繁體中文: 習慣養成花園](https://subpathlabo.com/bloom-or-gloom/zh-hant.html)
+- [Español: Planta hábitos](https://subpathlabo.com/bloom-or-gloom/es.html)
+- [Português (Brasil): Plante hábitos](https://subpathlabo.com/bloom-or-gloom/pt-br.html)
+- [Português (Portugal): Planta hábitos](https://subpathlabo.com/bloom-or-gloom/pt-pt.html)
+- [Français: Mes habitudes](https://subpathlabo.com/bloom-or-gloom/fr.html)
+- [Deutsch: Gewohnheiten](https://subpathlabo.com/bloom-or-gloom/de.html)
+- [Italiano: Abitudini](https://subpathlabo.com/bloom-or-gloom/it.html)
+- [Nederlands: Gewoontetuin](https://subpathlabo.com/bloom-or-gloom/nl.html)
+- [Svenska: Odla vanor](https://subpathlabo.com/bloom-or-gloom/sv.html)
+- [Dansk: Dyrk vaner](https://subpathlabo.com/bloom-or-gloom/da.html)
+- [Norsk bokmål: Dyrk vaner](https://subpathlabo.com/bloom-or-gloom/nb.html)
+- [Suomi: Kasvata tapoja](https://subpathlabo.com/bloom-or-gloom/fi.html)
+- [Polski: Ogród nawyków](https://subpathlabo.com/bloom-or-gloom/pl.html)
+- [Čeština: Zahrada návyků](https://subpathlabo.com/bloom-or-gloom/cs.html)
+- [Magyar: Szokáskert](https://subpathlabo.com/bloom-or-gloom/hu.html)
+- [Română: Obiceiuri](https://subpathlabo.com/bloom-or-gloom/ro.html)
+- [Ελληνικά: Συνήθειες](https://subpathlabo.com/bloom-or-gloom/el.html)
+- [Türkçe: Alışkanlık](https://subpathlabo.com/bloom-or-gloom/tr.html)
+- [Русский: Сад привычек](https://subpathlabo.com/bloom-or-gloom/ru.html)
+- [Українська: Сад звичок](https://subpathlabo.com/bloom-or-gloom/uk.html)
+- [Bahasa Indonesia: Kebiasaan Baik](https://subpathlabo.com/bloom-or-gloom/id.html)
+- [Bahasa Melayu: Kebun Tabiat](https://subpathlabo.com/bloom-or-gloom/ms.html)
+- [Tiếng Việt: Vườn thói quen](https://subpathlabo.com/bloom-or-gloom/vi.html)
+- [ไทย: ปลูกนิสัยดี](https://subpathlabo.com/bloom-or-gloom/th.html)
+- [हिन्दी: आदतों का बाग़](https://subpathlabo.com/bloom-or-gloom/hi.html)
+- [Filipino: Hardin ng Gawi](https://subpathlabo.com/bloom-or-gloom/fil.html)
+- [العربية: حديقة العادات](https://subpathlabo.com/bloom-or-gloom/ar.html)
+- [עברית: גינת הרגלים](https://subpathlabo.com/bloom-or-gloom/he.html)
