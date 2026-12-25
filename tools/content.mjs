@@ -2,6 +2,7 @@ export const domain = 'subpathlabo.com';
 export const email = 'jaesic@subpathlabo.com';
 export const publicName = 'jaesic';
 export const bingSiteCode = '6CE3E5663AB270030FCA3D3478530369'; // Bing Webmaster Tools: shows who owns the site; public, and it has to stay there
+export const naverSiteCode = 'c81f3f7027fd690c8a6bd61ec1890f4c065b7213'; // Naver Search Advisor: the same, a tag in the home pages
 // IndexNow (Bing, Naver, Yandex and others): public by design, it only shows that who submits an address owns the site.
 export const indexNowKey = '2054f96f33002032c4a515270784d0ad';
 

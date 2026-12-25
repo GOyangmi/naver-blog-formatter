@@ -4,7 +4,7 @@ import { readFile, readdir, stat, mkdir, mkdtemp, rm, symlink, writeFile } from 
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import { content, domain, email, links, publicName } from '../tools/content.mjs';
+import { bingSiteCode, content, domain, email, links, naverSiteCode, publicName } from '../tools/content.mjs';
 import { contentPolicy, responseHeaders } from '../tools/security.mjs';
 import { listFiles, preparePublish, publicFiles } from '../tools/publish.mjs';
 import { companyData, llms } from '../tools/knowledge.mjs';
@@ -338,4 +338,9 @@ test('a shared link to the company shows a picture, and the site has an icon', a
     assert.ok(html.includes(`property="og:image" content="https://${domain}/assets/share.jpg"`), name);
     assert.ok(html.includes('rel="icon" href="/favicon.ico"'), name);
   }
+});
+
+test('the marks that show Bing and Naver who owns the site stay in place', async () => {
+  assert.ok((await read('BingSiteAuth.xml')).includes(`<user>${bingSiteCode}</user>`));
+  for (const name of ['index.html', 'en.html']) assert.ok((await read(name)).split('<body>')[0].includes(`<meta name="naver-site-verification" content="${naverSiteCode}">`), name);
 });

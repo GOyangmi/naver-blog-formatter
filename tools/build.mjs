@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { bingSiteCode, content, domain, email, indexNowKey, links } from './content.mjs';
+import { bingSiteCode, content, domain, email, indexNowKey, links, naverSiteCode } from './content.mjs';
 import { contentPolicy } from './security.mjs';
 import { preparePublish } from './publish.mjs';
 import { bloomIntro, introPaths, words } from './bloom-intro.mjs';
@@ -48,7 +48,7 @@ function shell(lang, body, { privacy = false, missing = false } = {}) {
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="${lang === 'ko' ? '병역핏, 의적 블랙홀, PENGULP, Bloom or Gloom 화면' : 'Byeongyeokfit, Robin Black Hole, PENGULP and Bloom or Gloom'}">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#ffffff">
+  ${privacy || missing ? '' : `<meta name="naver-site-verification" content="${naverSiteCode}">\n  `}<meta name="theme-color" content="#ffffff">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="192x192" href="${missing ? '/' : './'}assets/icon.png">
   <link rel="stylesheet" href="${missing ? '/' : './'}assets/styles.css?v=${styleVersion}">${privacy || missing ? '' : `\n  ${companyData(lang)}`}

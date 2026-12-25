@@ -27,7 +27,7 @@ The script-free site uses a restrictive CSP meta tag. `tools/security.mjs` also 
 
 The old blog is preserved in Git history. The operator also has a byte-verified local backup outside the public website repository. Do not publish backups, credentials, business identity documents or home-address information.
 
-`BingSiteAuth.xml` proves the site's owner to Bing Webmaster Tools and has to stay at the root.
+`BingSiteAuth.xml` proves the site's owner to Bing Webmaster Tools and has to stay at the root; the `naver-site-verification` tag in the home pages does the same for Naver Search Advisor.
 
 After a deployment that adds or changes pages, `node tools/indexnow.mjs` tells Bing, Naver, Yandex and the other IndexNow search engines about every address in the sitemap. Google does not take part: its way is the sitemap and URL inspection in Search Console.
 
